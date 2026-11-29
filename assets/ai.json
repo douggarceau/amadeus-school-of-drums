@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:24Z",
+ "updated": "2026-11-29T12:26Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -82,9 +82,9 @@
    "release": true
   },
   {
-   "title": "Suno Bridge takes AI music to DAWs \u2013 starting with Ableton Live",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWS1rRkZxbWt0TjBzT3pKQkd3QV9ueUhiMFZ2WXZ5ZlN0RGxBejdlWmg1TWtMZWItWUFDZG1mVmd3Y25BcTdkeGdNYXNOYkJMTUJxby0xQ19nTmFsWDdZOEdPcDhVbnRIdmIyNGxOQlhtZXVvdGl4YTdHZE5EUl9nTF94VHQxdzEybUN2dnlhcU1naGF4OGI1cE5kWQ?oc=5",
-   "source": "Music Ally",
+   "title": "Suno's 'Bridge' Promises DAW Integrations with Ableton On Board",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzdOVndjcTFKYV90a1l1TkY3OFMzYUZlclF4d19iM0VGMEYzNFhUMjUyNGdGenhfWTg5TklpNVNHYzVUcWM1T2ZrbDhjeUlEMUF6ajJRTWdTOVFJaFRQOUdBRndXaXQ4VVNrYkMtbGZCeWRxX0xLUlNGd3FuVzlfWkVLS2dfaXU1?oc=5",
+   "source": "Digital Music News",
    "date": "2026-11-16",
    "kind": "PRODUCT",
    "release": false
@@ -279,12 +279,12 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 42,
-  "Google News Suno+OR+Udio": 16,
+  "Google News %22AI+music%22": 41,
+  "Google News Suno+OR+Udio": 21,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 8,
-  "Google News %22AI%22+music+producer+plugin": 3,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
-  "Google News %22AI%22+stem+separation": 1,
+  "Google News %22AI%22+music+producer+plugin": 0,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
+  "Google News %22AI%22+stem+separation": 2,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
