@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:21Z",
+ "updated": "2026-11-29T20:22Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -88,6 +88,14 @@
    "date": "2026-11-06",
    "kind": "PRODUCT",
    "release": false
+  },
+  {
+   "title": "Apple Creator Studio gets powerful new AI features using OpenAI models [U: Now available]",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczlQRFVwLWZlSGl6VzR2VW56b1VTbE1jNmxWTTVaLWs1eVlXWF90LU40UnNDNWpSSV9RU3F4UWhXT0xqZndQVy1PX244RndkcUVVZVBhSTFheWpuRC0zNFFGbEtsS3RMenFvdVI0MWN6SjNjZ1Q3b0J2ekI3cVFnOGMwdWRQakp6c1VQdW91OHA4YmpERHRVSWZkaGUzTkFmY0p0TQ?oc=5",
+   "source": "9to5Mac",
+   "date": "2026-11-05",
+   "kind": "PRODUCT",
+   "release": true
   },
   {
    "title": "The Chicks, Willie Col\u00f3n and Carl Craig among the artists that have joined Suno class action",
@@ -184,14 +192,6 @@
    "date": "2026-11-22",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "More Than 80% of Americans Want an AI Music \u2018Kill Switch,\u2019 UMG Research Finds",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RY25UYlpNa1IydW9vcWhyUnV3OWhRZDR2NkY0R2ZhYy1Fdmd3UjlTS0phd1hETjNjYkpScVZ6OHk3Y052ZXItU003SmtGMVpoSkc5YXotaEJ3TDhPck1zQWc0NnJRbXB6SUVqWHQxeEpUTzN4MHhUSmt0S18?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-11-19",
-   "kind": "NEWS",
-   "release": false
   }
  ],
  "releases": [
@@ -277,15 +277,15 @@
   "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
-  "Google News %22AI%22+drums": 0,
+  "Google News %22AI%22+drums": 1,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 38,
+  "Google News %22AI+music%22": 39,
   "Google News Suno+OR+Udio": 16,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 14,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 15,
   "Google News %22AI%22+music+producer+plugin": 3,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
-  "Google News %22AI%22+stem+separation": 2,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 6,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
+  "Google News %22AI%22+stem+separation": 1,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
