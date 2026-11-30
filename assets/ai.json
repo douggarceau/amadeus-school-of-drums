@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:45Z",
+ "updated": "2026-11-30T04:26Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -82,9 +82,9 @@
    "release": true
   },
   {
-   "title": "Suno's 'Bridge' Promises DAW Integrations with Ableton On Board",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzdOVndjcTFKYV90a1l1TkY3OFMzYUZlclF4d19iM0VGMEYzNFhUMjUyNGdGenhfWTg5TklpNVNHYzVUcWM1T2ZrbDhjeUlEMUF6ajJRTWdTOVFJaFRQOUdBRndXaXQ4VVNrYkMtbGZCeWRxX0xLUlNGd3FuVzlfWkVLS2dfaXU1?oc=5",
-   "source": "Digital Music News",
+   "title": "Suno Bridge takes AI music to DAWs \u2013 starting with Ableton Live",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWS1rRkZxbWt0TjBzT3pKQkd3QV9ueUhiMFZ2WXZ5ZlN0RGxBejdlWmg1TWtMZWItWUFDZG1mVmd3Y25BcTdkeGdNYXNOYkJMTUJxby0xQ19nTmFsWDdZOEdPcDhVbnRIdmIyNGxOQlhtZXVvdGl4YTdHZE5EUl9nTF94VHQxdzEybUN2dnlhcU1naGF4OGI1cE5kWQ?oc=5",
+   "source": "Music Ally",
    "date": "2026-11-16",
    "kind": "PRODUCT",
    "release": false
@@ -109,6 +109,14 @@
    "title": "The Chicks, Willie Col\u00f3n and Carl Craig among the artists that have joined Suno class action",
    "link": "https://www.musicradar.com/music-industry/jason-isbells-suno-class-action-gathers-pace-as-16-more-artists-sign-up-to-suit",
    "source": "MusicRadar",
+   "date": "2026-11-28",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVg0dkt4YWhZMHhjekxwajNIYXlhZjJ3UFlad1pUMDlmZ0lHYWxab0xGdDgyS3RMVXU0RndOci1KN1ROeUxpTTBfSHQ5b0RQUk54bWZBblpfYWxKRUlOTmFSdjVNc1BuRWhVY1QtZFo1YzVfTUNLcGZTZzYwX0l1cS1fYkJna2hMeC1kZw?oc=5",
+   "source": "Complex",
    "date": "2026-11-28",
    "kind": "NEWS",
    "release": false
@@ -184,14 +192,6 @@
    "date": "2026-11-24",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "\u2018Bye AI music\u2019: Tidal announces full ban on AI-generated songs \u2014 as Deezer reveals 57% of people have AI tunes lurking in their playlists",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNR1VsXzFWdWpTQ3NfVzd5d1lKeVdOckhVNkpKU21OalJuQzgzVVd4RnRiR2JLRm1KQURHczFJSHM4QkxwTXNjd1BQSHNONWJuXzB5SjV4c3VGXy1jYjQyd2NmOUxwVzZvTkl5NUhaNE5ZN0FlLThFUmdiOGxXUG1KNnEyN0pUQmhYRUp2TE5VRnd1SU90XzZLLWxPVHB6Z2xpSVo0WnhYcUQxSmdnZ1NwMEd6X3pEWDNJUE1XNzB5dHRSQkkzU2hxSFFSRkVuR0dxX2VrdVRxc0w3eHdaSHVHTnZlX3B4d21qZzJXTURfMHhpeEtHRjMxcEVFWHdIOU91ejloNTQzc0cyZ1k2MlJSbHRVTHYycTBHaWN1YnR3TmwxYWV2d1E?oc=5",
-   "source": "TechRadar",
-   "date": "2026-11-24",
-   "kind": "PROBLEM",
-   "release": true
   }
  ],
  "releases": [
@@ -280,10 +280,10 @@
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
   "Google News %22AI+music%22": 41,
-  "Google News Suno+OR+Udio": 20,
+  "Google News Suno+OR+Udio": 14,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 15,
   "Google News %22AI%22+music+producer+plugin": 0,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
   "Google News %22AI%22+stem+separation": 1,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
