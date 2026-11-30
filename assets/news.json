@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-30T16:23Z",
+ "updated": "2026-11-30T20:22Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
   "Drummer's Review (8)",
   "Beat It (8)",
-  "Drumeo (8)",
   "Sick Drummer Magazine (8)",
   "The UK Drum Show (8)",
   "Drummerworld (8)",
   "Scott K Fish (5)",
+  "The Drum Ninja (8)",
   "Electronic Drum Advisor (8)",
   "drum-tec (8)",
   "The Drummer's Journal (8)",
   "MusicRadar (8)"
  ],
  "errors": {
-  "The Drum Ninja": "mismatched tag: line 93, column 2"
+  "Drumeo": "HTTP Error 520: <none>"
  },
- "raw_count": 57,
+ "raw_count": 65,
  "items": [
   {
    "title": "Kenny Aronoff\u2019s Hand-Painted Tama Starclassic Drum Kit Sells for $200,000 for Addiction Recovery Foundation",
@@ -78,6 +78,12 @@
    "title": "Todd Sucherman takes us on a kit tour",
    "link": "https://drummersreview.com/news/todd-sucherman-takes-us-on-a-kit-tour/",
    "source": "Drummer's Review",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Money Drum Transcription",
+   "link": "https://thedrumninja.com/money-drum-transcription/",
+   "source": "The Drum Ninja",
    "date": "2026-11-27"
   },
   {
@@ -195,9 +201,27 @@
    "date": "2026-11-02"
   },
   {
+   "title": "Roland TD-07KV2 Review",
+   "link": "https://thedrumninja.com/roland-td-07kv2-review/",
+   "source": "The Drum Ninja",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "EFNOTE PRO 501 Review",
+   "link": "https://thedrumninja.com/efnote-pro-501-review/",
+   "source": "The Drum Ninja",
+   "date": "2026-10-30"
+  },
+  {
    "title": "Meinl HCS Dark Cymbals",
    "link": "https://en.beatit.tv/meinl-hcs-dark-cymbals/",
    "source": "Beat It",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "By the Way Drum Transcription",
+   "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
+   "source": "The Drum Ninja",
    "date": "2026-10-29"
   },
   {
@@ -235,30 +259,6 @@
    "link": "https://www.electronicdrumadvisor.com/best-room-mics-for-drums/",
    "source": "Electronic Drum Advisor",
    "date": "2026-10-15"
-  },
-  {
-   "title": "Sabian mid-year and fall releases",
-   "link": "https://en.beatit.tv/sabian-mid-year-and-fall-releases/",
-   "source": "Beat It",
-   "date": "2026-10-14"
-  },
-  {
-   "title": "Medeli to make debut at The UK Drum Show",
-   "link": "https://theukdrumshow.com/show-news/medeli-to-make-debut-at-the-uk-drum-show/",
-   "source": "The UK Drum Show",
-   "date": "2026-10-13"
-  },
-  {
-   "title": "150 Only: Drumeo \u00d7 SABIAN Bundle Lands at The UK Drum Show",
-   "link": "https://theukdrumshow.com/show-news/150-only-drumeo-x-sabian-bundle-lands-at-the-uk-drum-show/",
-   "source": "The UK Drum Show",
-   "date": "2026-10-07"
-  },
-  {
-   "title": "SWISS DRUM WORLD IS COMING TO THE UK DRUM SHOW 2026!",
-   "link": "https://theukdrumshow.com/show-news/swiss-drum-world-is-coming-to-the-uk-drum-show-2026/",
-   "source": "The UK Drum Show",
-   "date": "2026-10-06"
   }
  ]
 }
