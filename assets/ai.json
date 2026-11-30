@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:26Z",
+ "updated": "2026-11-30T08:29Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -64,14 +64,6 @@
    "date": "2026-11-17",
    "kind": "PRODUCT",
    "release": true
-  },
-  {
-   "title": "80% of people want AI music labeled, says Deezer/Ipsos survey \u2013 as 37% of Americans now see AI as a \u2018valuable tool\u2019 for musicians, down from 54% in 2025",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSS0yZ1JBa01DRUhTWDBIUV8tOC1jcVJaS2cxN2ZrZENhbkEwNW1CQmdLNzltcG5sSTFMQWhUQk1vcU53dnlqLXczeFo0NnFRVnVVVjltbHdLdFZmMDZCcW1LUEtyRlAwWTlQTkowR01xSnNSeVUweXBnZUZTMUxKUkJfYWd1Yms2Yjh1czV5ak9JRUhYT0gyS2luSW1UQ2Mwa2RkbU51c0NZY1llbmJDWWZrY1Q2RDJ0RDJGTWJxMWpGUTR1YzYwS1VJX0RfdDRMMWQ5ZXhfTy1vYTVzU0lBcnMtQ0h4SlVoUXJnRWtPb2ttdmVIRHoyRFJsQ3lNdTk4VFUxbnRrUWtBV1p5RG1MSg?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-11-17",
-   "kind": "PRODUCT",
-   "release": false
   },
   {
    "title": "iZotope launches AI-powered stem separation and audio enhancement plug-in, Photon",
@@ -146,14 +138,6 @@
    "release": false
   },
   {
-   "title": "AI Companies Want Independent Music. This Time, They're Asking Permission.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlBzNEJxUFhTMXNLeWtsRmUyV00zRzNIN2t0c2lQUi1TemdIUVZ2ODl3anVfRVRZRklOX2FLVUN5S1VkUUFJQUZINk9xSWc5cjZFOS13RGhVSzE4MEw2X19xLWszQVMyWkV1U1E2SVZnbTB1RnZ4YmdBTnZEdmx3MFQ5NmVTUlRmcFNMQ3JSR0pvOFVjdkg4aGRYVQ?oc=5",
-   "source": "Hypebot",
-   "date": "2026-11-26",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2ZpZ1lfYVVFa1p5SXJCUU8xUlMxZmdqRXNxcEY3ZEFEckRmU2NjTDJFdjI5N0VfTmlkQnNTYklkMnU2OTAtLTRiRUszN3Fzcjk4UGd6T2hjZmRWQUYwLV9qRVBMMVUwVVhaMkUxTXE0eDhBZkdxOGg0RElZRHBWRHlQdTlUQWgyQ0p4dDFlNEZwQXpNQzBGSg?oc=5",
    "source": "The Guardian",
@@ -190,6 +174,22 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS3FNSlo5Vng4WnRRNE5leV80YlBBMk1uRi1maFZXdEwzRk9KTG5ZYmFiQmk2UG1GMHZfR0FGeWdFTjBnTzRCUlpQbFBjZUc1UmlKTER2S01pMVk3MlhKZndPcThOZ1JzT1hJU3QxV2J4T1M0czRKdGJocjVhaklaSzRZSUJyVmxhWGNV?oc=5",
    "source": "Hypebot",
    "date": "2026-11-24",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "\u2018Bye AI music\u2019: Tidal announces full ban on AI-generated songs \u2014 as Deezer reveals 57% of people have AI tunes lurking in their playlists",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNR1VsXzFWdWpTQ3NfVzd5d1lKeVdOckhVNkpKU21OalJuQzgzVVd4RnRiR2JLRm1KQURHczFJSHM4QkxwTXNjd1BQSHNONWJuXzB5SjV4c3VGXy1jYjQyd2NmOUxwVzZvTkl5NUhaNE5ZN0FlLThFUmdiOGxXUG1KNnEyN0pUQmhYRUp2TE5VRnd1SU90XzZLLWxPVHB6Z2xpSVo0WnhYcUQxSmdnZ1NwMEd6X3pEWDNJUE1XNzB5dHRSQkkzU2hxSFFSRkVuR0dxX2VrdVRxc0w3eHdaSHVHTnZlX3B4d21qZzJXTURfMHhpeEtHRjMxcEVFWHdIOU91ejloNTQzc0cyZ1k2MlJSbHRVTHYycTBHaWN1YnR3TmwxYWV2d1E?oc=5",
+   "source": "TechRadar",
+   "date": "2026-11-24",
+   "kind": "PROBLEM",
+   "release": true
+  },
+  {
+   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kTUhxOFMzQW5OWGtuMGo2TlZwLVNFT2dXWUp6QmI4cVNiZGt3NmFfajA4anVTV3RwVnE2bmpsWFZzbTFPR1VKMHBnZW9pMkZ0ZVk4YllrS2RNeWVhN19RRkdnU0hoUHVKNzlaam5na0FzQQ?oc=5",
+   "source": "The Verge",
+   "date": "2026-11-22",
    "kind": "NEWS",
    "release": false
   }
@@ -280,12 +280,12 @@
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
   "Google News %22AI+music%22": 41,
-  "Google News Suno+OR+Udio": 14,
+  "Google News Suno+OR+Udio": 13,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 15,
-  "Google News %22AI%22+music+producer+plugin": 0,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
+  "Google News %22AI%22+music+producer+plugin": 3,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 1,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 5,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
