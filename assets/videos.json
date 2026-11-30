@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-30T12:28Z",
+ "updated": "2026-11-30T16:24Z",
  "items": [
+  {
+   "id": "OP23asr9lJE",
+   "title": "Brandon Toews \u2013 Live At The UK Drum Show 2026 (FULL SET)",
+   "source": "Drumeo",
+   "date": "2026-11-30",
+   "kind": "EVENT"
+  },
   {
    "id": "w6b24x_lEp8",
    "title": "Meinl Cymbals - Classics Custom Dark - Jeeves \"Plant Boy\" Demo",
@@ -105,13 +112,6 @@
    "source": "Tama",
    "date": "2026-10-02",
    "kind": "DEMO"
-  },
-  {
-   "id": "OfX-I8nj23E",
-   "title": "Classic Oak 6.5x14 Snare | Tuning and Head Comparison",
-   "source": "Ludwig",
-   "date": "2026-08-27",
-   "kind": "DEMO"
   }
  ],
  "log": {
@@ -120,7 +120,7 @@
   "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (6)",
   "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
   "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
-  "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
+  "Drumeo": "UCBiJBaDaM3K6vPVggLhTyWA UCBiJBaDaM3K6vPVggLhTyWA Drumeo (1)",
   "Tama": "UCTSkpJG7QWeungk9q6Je2_g UCTSkpJG7QWeungk9q6Je2_g TAMA Drums Official (4)",
   "Pearl": "UCmGi7DMBXl7aTOG1HDbRWoQ UCmGi7DMBXl7aTOG1HDbRWoQ Pearl Drums (1)",
   "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (2)",
@@ -131,11 +131,11 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCrg-H106d-Xe_qvnSR6vRXQ Namm (0)",
-  "NAMM skip UC9aMx0tacVOH6VrxyZrVzVQ": "Grupo Namm",
+  "NAMM": "search UCX3fUzrQNiHboLiWvQlrTFg Namm (0)",
+  "NAMM skip UCxACdc7GLM33Fdxf0NruP7g": " @namm",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
   "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
-  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer",
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
   "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu"
  }
 }
