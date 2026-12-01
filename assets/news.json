@@ -1,10 +1,11 @@
 {
- "updated": "2026-11-30T20:22Z",
+ "updated": "2026-12-01T00:57Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
   "Drummer's Review (8)",
   "Beat It (8)",
+  "Drumeo (8)",
   "Sick Drummer Magazine (8)",
   "The UK Drum Show (8)",
   "Drummerworld (8)",
@@ -15,9 +16,7 @@
   "The Drummer's Journal (8)",
   "MusicRadar (8)"
  ],
- "errors": {
-  "Drumeo": "HTTP Error 520: <none>"
- },
+ "errors": {},
  "raw_count": 65,
  "items": [
   {
@@ -30,6 +29,18 @@
    "title": "BeatIt Report: Silesia Drum Festival 2026",
    "link": "https://en.beatit.tv/beatit-report-silesia-drum-festival-2026/",
    "source": "Beat It",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Starlight Drum Transcription",
+   "link": "https://thedrumninja.com/starlight-drum-transcription/",
+   "source": "The Drum Ninja",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "\u201cPunches well above its weight\u201d: Millenium Drums MPS-1500 Hybrid X review",
+   "link": "https://www.musicradar.com/drums/electronic-drums/millenium-drums-mps-1500-hybrid-x-review",
+   "source": "MusicRadar",
    "date": "2026-11-30"
   },
   {
@@ -247,18 +258,6 @@
    "link": "https://en.beatit.tv/dw-design-mapa-burl-over-european-birch/",
    "source": "Beat It",
    "date": "2026-10-19"
-  },
-  {
-   "title": "Give The Drummer Some: Roland announce they\u2019re updating their TD-07 series",
-   "link": "https://www.musicradar.com/drums/electronic-drums/roland-updates-its-best-selling-td-07-electronic-drum-kit-series",
-   "source": "MusicRadar",
-   "date": "2026-10-16"
-  },
-  {
-   "title": "The 6 Best Room Mics for Drums of 2026",
-   "link": "https://www.electronicdrumadvisor.com/best-room-mics-for-drums/",
-   "source": "Electronic Drum Advisor",
-   "date": "2026-10-15"
   }
  ]
 }

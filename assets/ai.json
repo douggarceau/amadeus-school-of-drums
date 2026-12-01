@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:22Z",
+ "updated": "2026-12-01T00:58Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -138,14 +138,6 @@
    "release": false
   },
   {
-   "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVg0dkt4YWhZMHhjekxwajNIYXlhZjJ3UFlad1pUMDlmZ0lHYWxab0xGdDgyS3RMVXU0RndOci1KN1ROeUxpTTBfSHQ5b0RQUk54bWZBblpfYWxKRUlOTmFSdjVNc1BuRWhVY1QtZFo1YzVfTUNLcGZTZzYwX0l1cS1fYkJna2hMeC1kZw?oc=5",
-   "source": "Complex",
-   "date": "2026-11-28",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "\u201cWhy do they want me? I'm just a human being\u201d: Guitarist George Lynch on his \u201cvery strange\u201d AI session",
    "link": "https://www.musicradar.com/artists/guitarists/guitarist-george-lynch-on-his-very-strange-session-for-an-ai-track-i-was-like-why-do-they-want-me-i-mean-im-just-a-human-being-machines-do-it-way-better",
    "source": "MusicRadar",
@@ -178,18 +170,26 @@
    "release": false
   },
   {
-   "title": "AI music banned on TIDAL as they delete 29million songs",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3VEUWlQMjE0WEthVUNPNUhVT0tidF9QQV9EYXYyd1libklVNjhnZV9NM0FfUUU1WktzQUxJY2pfSnhpTkpyNTRZaldMWV9RMXRMcHo2NkladjJkMHd4QnRSQ3RsSmMzSGV6OG0xTVlsUXRMSnVtLVlyRTktUXhON1pVLWJ2VHFBVnNjekxBSTYwOXdWdVk0SzFR?oc=5",
-   "source": "NME",
-   "date": "2026-11-25",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
    "title": "How To Tell If Your Favorite Music Artist Is AI-Generated",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44cTBhUlJnRGVqRFZ1dTA1VUtYa1BIUV84WV9JaHJPeGNIX1pIUHl1RXN3bHVmSHo0aEtidXVUU0ZPLVFTeEtjR21NeXFydDlUcnVwZGg0aUtWYUZTbFdGckVpNnZVUF9kOUUyTVBzQzV2V25uNVVv?oc=5",
    "source": "Forbes",
    "date": "2026-11-24",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kTUhxOFMzQW5OWGtuMGo2TlZwLVNFT2dXWUp6QmI4cVNiZGt3NmFfajA4anVTV3RwVnE2bmpsWFZzbTFPR1VKMHBnZW9pMkZ0ZVk4YllrS2RNeWVhN19RRkdnU0hoUHVKNzlaam5na0FzQQ?oc=5",
+   "source": "The Verge",
+   "date": "2026-11-22",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Suno now lets you make AI videos for your AI music",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVh3djJ4NHdxd01DeUpybHdQejBaYUpoYzJ0UG5yOUVZbkVIdjk4N3oxNU84UUs4S2xyMURRamVYX2E4ek9NQXhSQU9nV1c4MmtSUTFkODRpVFU0RHZpWGlrZi1ZakY0R3dDYXA4aVRCN2VHQ2JPcnN1ZXNpTmN4QUVfNGJ6dzIyZGJzOTQzUlQxRi10ZWh3TVR0M0Z2dTJOLXNzWEp3M1lfUQ?oc=5",
+   "source": "The Verge",
+   "date": "2026-11-18",
    "kind": "NEWS",
    "release": false
   }
@@ -271,13 +271,13 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 37,
+  "Google News %22AI+music%22": 35,
   "Google News Suno+OR+Udio": 17,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 15,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 7,
   "Google News %22AI%22+music+producer+plugin": 2,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 5,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 4,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
