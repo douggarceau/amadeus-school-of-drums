@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T00:58Z",
+ "updated": "2026-12-01T22:41Z",
  "items": [
+  {
+   "id": "nVdlSHWJTOk",
+   "title": "Meinl Cymbals - Xavier Ware - \"Ekhaya\" Meinl Drum Festival 2026",
+   "source": "Meinl",
+   "date": "2026-12-01",
+   "kind": "EVENT"
+  },
   {
    "id": "OP23asr9lJE",
    "title": "Brandon Toews \u2013 Live At The UK Drum Show 2026",
@@ -20,13 +27,6 @@
    "title": "Meinl Cymbals - Isac Jamba - \"\u2060Virando a Esquina\" - Meinl Drum Festival 2026",
    "source": "Meinl",
    "date": "2026-11-27",
-   "kind": "EVENT"
-  },
-  {
-   "id": "gUghs3GN9r8",
-   "title": "Meinl Cymbals - Jay Kalo, Alberto Garcia - Drum + Percussion Solo - Meinl Drum Festival 2026",
-   "source": "Meinl",
-   "date": "2026-11-24",
    "kind": "EVENT"
   },
   {
@@ -131,11 +131,11 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCKDTw8myziWbkT3R2dh9vKQ Namm (0)",
+  "NAMM": "search UCvp7nLHT_oIKUX5t9YSa2oA NAMM Foundation (0)",
   "NAMM skip UC9aMx0tacVOH6VrxyZrVzVQ": "Grupo Namm",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
   "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
-  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
+  "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu"
  }
 }

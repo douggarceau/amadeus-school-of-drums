@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-01T00:57Z",
+ "updated": "2026-12-01T22:41Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
   "Drummer's Review (8)",
   "Beat It (8)",
   "Drumeo (8)",
-  "Sick Drummer Magazine (8)",
   "The UK Drum Show (8)",
   "Drummerworld (8)",
   "Scott K Fish (5)",
@@ -16,9 +15,23 @@
   "The Drummer's Journal (8)",
   "MusicRadar (8)"
  ],
- "errors": {},
- "raw_count": 65,
+ "errors": {
+  "Sick Drummer Magazine": "<urlopen error timed out>"
+ },
+ "raw_count": 61,
  "items": [
+  {
+   "title": "Yamaha Promotes Chris Dolson to Director of Sales of the newly formed Band & Orchestral Division",
+   "link": "https://www.drummingnewsnetwork.com/yamaha-promotes-chris-dolson-to-director-of-sales-of-the-newly-formed-band-orchestral-division/",
+   "source": "Drumming News Network",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno",
+   "link": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
+   "source": "MusicRadar",
+   "date": "2026-12-01"
+  },
   {
    "title": "Kenny Aronoff\u2019s Hand-Painted Tama Starclassic Drum Kit Sells for $200,000 for Addiction Recovery Foundation",
    "link": "https://www.drummingnewsnetwork.com/kenny-aronoffs-hand-painted-tama-starclassic-drum-kit-sells-for-200000-for-addiction-recovery-foundation/",
@@ -108,12 +121,6 @@
    "link": "https://www.musicradar.com/guitars/got-gas-the-7-key-stages-of-gear-acquisition-syndrome",
    "source": "MusicRadar",
    "date": "2026-11-25"
-  },
-  {
-   "title": "SABIAN Introduces ToneRoll, an Adjustable Cymbal Dampener That Lets Drummers Reshape Any Cymbal\u2019s Sound",
-   "link": "https://www.drummingnewsnetwork.com/sabian-introduces-toneroll-an-adjustable-cymbal-dampener-that-lets-drummers-reshape-any-cymbals-sound/",
-   "source": "Drumming News Network",
-   "date": "2026-11-24"
   },
   {
    "title": "Mike Terrana: Metal, Mayhem, Malmsteen & More",
@@ -252,12 +259,6 @@
    "link": "https://www.musicradar.com/drums/electronic-drums/less-time-navigating-technology-and-more-time-doing-what-they-love-playing-drums-gretschs-first-electronic-drum-kit-revealed",
    "source": "MusicRadar",
    "date": "2026-10-22"
-  },
-  {
-   "title": "DW Design Mapa Burl over European Birch",
-   "link": "https://en.beatit.tv/dw-design-mapa-burl-over-european-birch/",
-   "source": "Beat It",
-   "date": "2026-10-19"
   }
  ]
 }
