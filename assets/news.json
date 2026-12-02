@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-01T22:41Z",
+ "updated": "2026-12-02T21:35Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
   "Drummer's Review (8)",
   "Beat It (8)",
   "Drumeo (8)",
+  "Sick Drummer Magazine (8)",
   "The UK Drum Show (8)",
   "Drummerworld (8)",
   "Scott K Fish (5)",
@@ -15,11 +16,39 @@
   "The Drummer's Journal (8)",
   "MusicRadar (8)"
  ],
- "errors": {
-  "Sick Drummer Magazine": "<urlopen error timed out>"
- },
- "raw_count": 61,
+ "errors": {},
+ "raw_count": 65,
  "items": [
+  {
+   "title": "GroovePilot Launches on Android, Bringing Song Organization, Practice, and Performance Tools Together for Drummers",
+   "link": "https://www.drummingnewsnetwork.com/groovepilot-launches-on-android-bringing-song-organization-practice-and-performance-tools-together-for-drummers/",
+   "source": "Drumming News Network",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Mastodon\u2019s Brann Dailor Shares Scary Health Update After Open-Heart Surgery",
+   "link": "https://www.drummingnewsnetwork.com/mastodons-brann-dailor-shares-scary-health-update-after-open-heart-surgery/",
+   "source": "Drumming News Network",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "New drum kits from Rogers",
+   "link": "https://en.beatit.tv/new-drum-kits-from-rogers/",
+   "source": "Beat It",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Meinl Chris Coleman Cymbal Set Review",
+   "link": "https://thedrumninja.com/meinl-chris-coleman-cymbal-set-review/",
+   "source": "The Drum Ninja",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Gretsch Catalina EVO Review",
+   "link": "https://thedrumninja.com/gretsch-catalina-evo-review/",
+   "source": "The Drum Ninja",
+   "date": "2026-12-02"
+  },
   {
    "title": "Yamaha Promotes Chris Dolson to Director of Sales of the newly formed Band & Orchestral Division",
    "link": "https://www.drummingnewsnetwork.com/yamaha-promotes-chris-dolson-to-director-of-sales-of-the-newly-formed-band-orchestral-division/",
@@ -93,12 +122,6 @@
    "date": "2026-11-28"
   },
   {
-   "title": "Black Friday Drum Deals 2026: Save Big on Gear from Top Drum Manufacturers",
-   "link": "https://www.drummingnewsnetwork.com/black-friday-drum-deals-2026-save-big-on-gear-from-top-drum-manufacturers/",
-   "source": "Drumming News Network",
-   "date": "2026-11-27"
-  },
-  {
    "title": "Todd Sucherman takes us on a kit tour",
    "link": "https://drummersreview.com/news/todd-sucherman-takes-us-on-a-kit-tour/",
    "source": "Drummer's Review",
@@ -109,12 +132,6 @@
    "link": "https://thedrumninja.com/money-drum-transcription/",
    "source": "The Drum Ninja",
    "date": "2026-11-27"
-  },
-  {
-   "title": "Duff McKagan Joins The Chad Smith Foundation Advisory Board And New City Added",
-   "link": "https://www.drummingnewsnetwork.com/duff-mckagan-joins-the-chad-smith-foundation-advisory-board-and-new-city-added/",
-   "source": "Drumming News Network",
-   "date": "2026-11-25"
   },
   {
    "title": "Got GAS? The 7 key stages of Gear Acquisition Syndrome",
@@ -241,24 +258,6 @@
    "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
    "source": "The Drum Ninja",
    "date": "2026-10-29"
-  },
-  {
-   "title": "\u201cTicks all the right boxes for budding drummers\u201d: Roland TD-07DMK2 review",
-   "link": "https://www.musicradar.com/drums/electronic-drums/roland-td-07dmk2-review",
-   "source": "MusicRadar",
-   "date": "2026-10-28"
-  },
-  {
-   "title": "Roland Updates the Popular TD-07 Series V-Drums Lineup",
-   "link": "https://en.beatit.tv/roland-updates-the-popular-td-07-series-v-drums-lineup/",
-   "source": "Beat It",
-   "date": "2026-10-22"
-  },
-  {
-   "title": "\u201cLess time navigating technology, more time playing drums\u201d: Gretsch launch new electronic drum kit",
-   "link": "https://www.musicradar.com/drums/electronic-drums/less-time-navigating-technology-and-more-time-doing-what-they-love-playing-drums-gretschs-first-electronic-drum-kit-revealed",
-   "source": "MusicRadar",
-   "date": "2026-10-22"
   }
  ]
 }
