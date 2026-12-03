@@ -8,7 +8,7 @@
  * Setup steps are in worker/README.md.
  */
 
-const MODEL = "claude-haiku-4-5";
+const MODEL = "claude-haiku-5-5";
 const MAX_TOKENS = 600;
 const MAX_TURNS = 12;          // how much of the conversation is sent each time
 const MAX_CHARS = 1200;        // longest single message accepted
@@ -16,9 +16,10 @@ const PER_MINUTE = 8;          // messages per visitor per minute (best effort)
 
 const ALLOWED_ORIGINS = [
   "https://amadeusschoolofdrums.com",
-  "https://amadeusschoolofdrums.com",
-  "https://amadeusschoolofdrums.com",
   "https://www.amadeusschoolofdrums.com",
+  "http://amadeusschoolofdrums.com",
+  "http://www.amadeusschoolofdrums.com",
+  "https://douggarceau.com",
   "http://localhost:8000",
   "http://127.0.0.1:8000",
 ];
