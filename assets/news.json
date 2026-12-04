@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:35Z",
+ "updated": "2026-12-04T01:06Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -19,6 +19,18 @@
  "errors": {},
  "raw_count": 65,
  "items": [
+  {
+   "title": "DARKER WAVES FESTIVAL",
+   "link": "https://www.moderndrummer.com/2026/12/darker-waves-festival/",
+   "source": "Modern Drummer",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Boutique Audio Plugin Developer RC MIX Introduces RC KICK and RC SNARE 2.0",
+   "link": "https://drummersreview.com/news/boutique-audio-plugin-developer-rc-mix-introduces-rc-kick-and-rc-snare-2-0/",
+   "source": "Drummer's Review",
+   "date": "2026-12-03"
+  },
   {
    "title": "GroovePilot Launches on Android, Bringing Song Organization, Practice, and Performance Tools Together for Drummers",
    "link": "https://www.drummingnewsnetwork.com/groovepilot-launches-on-android-bringing-song-organization-practice-and-performance-tools-together-for-drummers/",
@@ -218,12 +230,6 @@
    "date": "2026-11-06"
   },
   {
-   "title": "Gretsch Drums Launches E-Drum Series Catalina EVO",
-   "link": "https://drummersreview.com/news/gretsch-drums-launches-e-drum-series-catalina-evo/",
-   "source": "Drummer's Review",
-   "date": "2026-11-04"
-  },
-  {
    "title": "Troy Van Leeuwen and Jon Theodore on learning to love mistakes and the making of QOTSA\u2019s Perfecth album",
    "link": "https://www.musicradar.com/artists/queens-of-the-stone-age-perfecth-",
    "source": "MusicRadar",
@@ -251,12 +257,6 @@
    "title": "Meinl HCS Dark Cymbals",
    "link": "https://en.beatit.tv/meinl-hcs-dark-cymbals/",
    "source": "Beat It",
-   "date": "2026-10-29"
-  },
-  {
-   "title": "By the Way Drum Transcription",
-   "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
-   "source": "The Drum Ninja",
    "date": "2026-10-29"
   }
  ]

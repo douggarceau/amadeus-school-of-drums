@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:36Z",
+ "updated": "2026-12-04T01:07Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -11,7 +11,7 @@
   },
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KVmRBU19FYzhjVVpsRzl6S2V5YmJGblEtbl8teG8wMUU1TDdDZEx1QjNjOU85dTZDOGgycGxqYWYyS3VCdkFGWWd3ZVYxa1diQlA3OW03OFp3UkNsVE9PZ213RlFoX1Y0RGtJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdnJDSC1zQlBRQUk4VTR4c2FfS190VWdUOThPS3M0RnVILWZ0amI4TU9ZbW12YXZzSC1kYWlCbExCU0trZWExcENqaUFxTW5PLTJCT2VmRlh3YWV0MmsxcFJwdFEwbS05?oc=5",
    "source": "BBC",
    "date": "2026-11-26",
    "kind": "DRUMS",
@@ -26,18 +26,18 @@
    "release": true
   },
   {
-   "title": "Suno Launches AI Remixing for Holiday Music",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-02",
+   "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+   "link": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-03",
    "kind": "PRODUCT",
    "release": true
   },
   {
-   "title": "Deezer to launch AI music filter as survey finds user demand for transparency",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkRweXczQ0kxZkJMSEZPSGE1cElXRTdyZENySGxja2RkWG5oRWFiNGRjaG5EUHZNYlNJNEhLVFV3T1FEbEw4OVlhT3R0RGNqZDJRb0tsWUtERmlRMXItTjZrNVFyWXBkeFh2b2lTUDdoN3kyUEVqeVh3M2tDQ2FUaG1TaVVRdWVwNC1VeEhaNDRGSS1VQ3VjMUU0YU1KRXN5YUEtcHdOVWtOX3pScWdKeVlwYlI1MkpBa0lvM2RrQ3Znd1pM?oc=5",
-   "source": "Reuters",
-   "date": "2026-11-17",
+   "title": "Suno Launches AI Remixing for Holiday Music",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
   },
@@ -74,33 +74,97 @@
    "release": false
   },
   {
-   "title": "Udio ordered to hand Sony Music a sample of its \u2018prompt and output logs\u2019 by December 18",
-   "link": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-02",
-   "kind": "NEWS",
-   "release": false
+   "title": "Apple Creator Studio gets powerful new AI features using OpenAI models [U: Now available]",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczlQRFVwLWZlSGl6VzR2VW56b1VTbE1jNmxWTTVaLWs1eVlXWF90LU40UnNDNWpSSV9RU3F4UWhXT0xqZndQVy1PX244RndkcUVVZVBhSTFheWpuRC0zNFFGbEtsS3RMenFvdVI0MWN6SjNjZ1Q3b0J2ekI3cVFnOGMwdWRQakp6c1VQdW91OHA4YmpERHRVSWZkaGUzTkFmY0p0TQ?oc=5",
+   "source": "9to5Mac",
+   "date": "2026-11-05",
+   "kind": "PRODUCT",
+   "release": true
   },
   {
-   "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
-   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "source": "The Verge",
-   "date": "2026-12-02",
+   "title": "PRS for Music joins Koda\u2019s copyright lawsuit against Suno in Denmark, citing songs by a-ha, Coldplay, Oasis and Wham!",
+   "link": "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-03",
    "kind": "PROBLEM",
    "release": false
   },
   {
-   "title": "Taylor Swift Is Playing 'Whack-a-Mole' Against AI Music and the Wedding Details She Won't Share",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1dyYWFCbTk4RVp5UW5QZTlhZG9PRmgtQ2JMR1lHeTJLY2oxaWtXS0VMRTQzR1lCX1NiY3BFMnBQeV9MOTRDOGtXMXA5dGtjUWpyUm51WVNPS2N0M3V5dkhXQ1BNT2lZVzQtckZNWkFveDA4MGdlbEY4UDI1UHNhOExPTmpJSFNKTzJuNUtBeEwxTHRaWlg5WVVXNXYzZjNTR3c?oc=5",
-   "source": "Rolling Stone",
+   "title": "\u2018Future of Jobs\u2019 report predicts which roles will be most impacted by AI",
+   "link": "https://musically.com/2026/12/03/future-of-jobs-report-predicts-which-roles-will-be-most-impacted-by-ai/",
+   "source": "Music Ally",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Instagram won\u2019t recommend \u2018unlabelled realistic AI content\u2019",
+   "link": "https://musically.com/2026/12/03/instagram-wont-recommend-unlabelled-realistic-ai-content/",
+   "source": "Music Ally",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Christmas carols on the festive menu for Apple Music\u2026 and Suno",
+   "link": "https://musically.com/2026/12/03/christmas-carols-on-the-festive-menu-for-apple-music-and-suno/",
+   "source": "Music Ally",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Taylor Swift talks AI music: \u2018We still need guardrails and gatekeeping\u2019",
+   "link": "https://musically.com/2026/12/03/taylor-swift-talks-ai-music-we-still-need-guardrails-and-gatekeeping/",
+   "source": "Music Ally",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Hans Zimmer Talks \u2018Dune: Part Three,\u2019 \u2018Harry Potter\u2019 & AI: \u2018Music Is Such a Human\u00a0Endeavor\u2019",
+   "link": "https://www.billboard.com/pro/hans-zimmer-dune-3-harry-potter-ai-interview/",
+   "source": "Billboard",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "The 10 Biggest AI Music Stories of 2026",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEtVVHgzQjIxdjIxdnVsbjF0YTZjeFdBTWNydHpHU0xwLU1jdWJ0eWgzR2ZkUjBFWFd0MFREODVZVTFIRUxPcHBnX0lJVlJlMVdkZXk3Q1VVLUpIUFBjNlVrZEJmY3NvNWJDbEpRdEEtTkZqSXVTZy0ta2tNd3BaeGx1YWtZdnFHZWR3QnZjTjAyZVRE?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkE0LWNqazdfZEI2YXUtOFB4c0pGREtDTi1VdnJvbV94VkRVblJnOEpjUzU4ZndpU2NyOTFMTGdBYXZxY1RQVWdHaDhLclJEbTZ4MVBCN3JMMUZld2pJaTVMdVVsUmZjUDdwWjAyUHJDaFlWVzNFR0VJcXlzU1ZaZGhLNktNTXl2d2tkYmRJLTRZRGM5dUw1WWltclh2bTJ2?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-03",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmNNMTFKVG14U0tiT3B1OTJZRHI2emM5eFo2VjV4STlYSWxDd2J2akxaZkdSZ1hfV3lkYmQ3ZjhuMU1vRHBlZTlXaEs3ZDJENnFFQnNxTEVsREpPQ2c0WTlpVWtKUER2UGNnR0Vqem9IWjV0MDZ6RGQ0aXFOb2gtbzU3aFVwb1p5OHNUSQ?oc=5",
+   "source": "Hypebot",
    "date": "2026-12-02",
    "kind": "NEWS",
    "release": false
   },
   {
-   "title": "K-pop music show defends awarding AI-generated song",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkZHYV9SQkFJNV9LUkJMbmNGU2JINEV2bDNtcGVnbE5XNWRXbG56U0lNY0Rhc0s2azZUcFdYZnR3WXVfay1KRWFLV2VvLU9Ldl85RkdOLS1DNzdiZFEtRC13SVFxUW9DRkdkWDFFdk03TTZRZFdzSG5wQm9LYUFjVVVMOGVrcGFDeUE?oc=5",
-   "source": "Mashable",
+   "title": "Federal Judge Orders Udio to Produce \u2018Prompt and Output Logs\u2019 by December 18th in Sony Music Legal Battle",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0R5dWxaT1VBcDBPc0tYeUx3VFd0cFlyY3ZoUS1FSzF4RGtuaXRUWkQ2T2VzYXB5T1FjRnVaWmZwM1I4OXZvVkl3ZmdFWVJlaUVnN2pRYVo2WmJsdkpieXhtbVVNUlZkdFpPaXFWMm9IWVdDQnZRSUQ5REh2NEN2SFp3bGlyZ2gyZ3Y0M1pwMWxsNWM?oc=5",
+   "source": "Digital Music News",
+   "date": "2026-12-02",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "AI-Generated Track Wins South Korean TV Music Competition, Beating New Singles From ILLIT and TXT",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeF9IUmloSFl1VDRhbHBnZm5MY1k2bTdReDFObHJNWDBvcnEzWk8xVjdwZ1QyYVg0c3lzck5XbFVBMGZNZUpCNm03VU40VDg1OFV1NFVIRWxJT1J1dUo0cUVmN1hEdWZ4RFU4ZHpKSDFiV3pGeFQ1eU8xSlQyaFljVTRxdHMtRHFoWGc?oc=5",
+   "source": "Complex",
    "date": "2026-12-02",
    "kind": "NEWS",
    "release": false
@@ -128,73 +192,17 @@
    "date": "2026-11-30",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGw1VldnUDJQNG0ySjFDa3RRWmpxMGNWOTdkZnI0ZnpVSGllTjAycGNBR2dFUlRjNHZfNnpFQjJTZ2xXb3FzM1U1RVh5X2JNUndhcWpmR3dRcTVYUGV6U2xtUDNBbDlrVHJJaFhRTWpseVUyRll4M2NfUWZ3V2V0NkNfNG13LWttTklfekZ5eHI1b3VWbEFGRGFLRQ?oc=5",
-   "source": "Variety",
-   "date": "2026-11-30",
-   "kind": "NEWS",
-   "release": true
-  },
-  {
-   "title": "Outcry after AI-generated song wins South Korea\u2019s Top of the Pops",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFoOVl2OHVJekpzZmZFcWNBOGgyTUx3cnM3Tzd0SkhmZjVzakl0eVVxVW95cFpLS3B2OG03bXlBWTc1RWVmbFZxQVlZWU55Z3BKaTR4YlFWZnlxbmZzTm1pMnpwTGhkRDNlZ2dHRFlfMFRQSTRTQ3lPZkZMbU8tWFFNU29QR0s2a1ZXNXJsMDE5RW9MektRbUNMeDZ1WnpHYnRrQVhpQQ?oc=5",
-   "source": "The Independent",
-   "date": "2026-11-30",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "16 Artists Join Suno Class Action As Judge Denies Dismissal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVkRlWGFZSl9mM3FBSTdSZ0Z4NVhpdGYxUXI0SzJJVDlPZEIwVHZ5NGg0MHdUWWdfa3kzb3ZVeFZNMG12MmFpNE5PUW5SdW5XMDhEdkVWQUhEU0tLSlZYa2JkejV0T2dtUnZhWjItWEVQRFpXdGhSenJOSUVadWJUMnZsR3VheGtIamtVMw?oc=5",
-   "source": "Hypebot",
-   "date": "2026-11-30",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Tidal Will Now Delete and Reject Any Fully AI-Generated Music",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEZnckxpWDdTN3YtaGhSM01kdkp5SEJ0dk1XZEp1QW1ZaVRmbmhVaEl5RExsZmxQU0dKNkI0M2N6RkFoeHNIQUR5SWdpYlFvV0dJaDlxdHFKRjFoa2ExSndSRGd6Q0lsM01uT1AwdEFBaUdObFNOQVRaampOMjlWN1FfQVZHR3FrYlI4LWlqWExVVVJGVHBCdlhvYw?oc=5",
-   "source": "Yahoo",
-   "date": "2026-11-29",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVg0dkt4YWhZMHhjekxwajNIYXlhZjJ3UFlad1pUMDlmZ0lHYWxab0xGdDgyS3RMVXU0RndOci1KN1ROeUxpTTBfSHQ5b0RQUk54bWZBblpfYWxKRUlOTmFSdjVNc1BuRWhVY1QtZFo1YzVfTUNLcGZTZzYwX0l1cS1fYkJna2hMeC1kZw?oc=5",
-   "source": "Complex",
-   "date": "2026-11-28",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Warner Music\u2019s $1B YouTube windfall, Tidal banning AI music\u2026 it\u2019s MBW\u2019s Weekly Round-Up",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTlZ6UVA0bFd2a3M5UTNwV190RGdQS21sRzRILTM3VU9vLUU1cDlhdHJTcTRLWEZZT2VpcWFZemlEZjlsQkppellyV1F5dUgydU5wX0k3c0F4ZS1ZbnV6RXJLRzlpd3VURkhyZ3pMZTI1ZUFHeDlWbVFWbHBscVN5LU9LamgwMjF1UEstTUpqUS1yNjc4Q01uOC1iTUdLOHRoUjRTWnFHdmJKNU1nSHNLalVUUVB5aHAtb0NJLXZ5bWVtN2taRTk1OUF1RE42aXlPV0VOcVJvZ19pSmhVSHc?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-11-27",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "ElevenLabs in early talks to raise at $33B valuation \u2013 more than six times that of AI music rival Suno (report)",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObmJBOWg1MHg5TVoyTUotUGxDbGIxeUNSMXhFa2x1MUloTW9CdURCaWlRaWJDd0xKTi1hUXZfZDctTXkzR25PQWRBQjNPSnNwbUVvUFM2azlKWFhwbzFLNEpRTnVxSHlOTDU0cXJzZm1OaEpmbzNManljbjFFSmt2QjctUGhjODhQT2hmSDZXWENncXZHdXVJT2Jmbi16MWhncENwOThSa0lkbTJDYnRxblp4ZTQ5eklRbU9YLVZubTFFRTh0UjlueGt4WmVXcVQ5c0Q2WjBDRTR0T0tybUg0?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-11-26",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "TIDAL Bans 100% AI Music, Deleting 29 Million Tracks",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODl2S3FKdWotc2hzM2l3cERNRDRyMWhtUHdjQ0tXZFkxdHJQN0gwTHgyenVZbUhHTUNubGk5aThNTVlNSS0zbHJBRndRVW00U3d1cTY2YWliR2FuNUNHN3Z5N3N4YU1lS0xHOVozR0pSeXF0R1V6UkxTZFp1YUlNdQ?oc=5",
-   "source": "Hypebot",
-   "date": "2026-11-25",
-   "kind": "PROBLEM",
-   "release": false
   }
  ],
  "releases": [
+  {
+   "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+   "link": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-03",
+   "kind": "PRODUCT",
+   "release": true
+  },
   {
    "title": "Suno Launches AI Remixing for Holiday Music",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
@@ -209,14 +217,6 @@
    "source": "Variety",
    "date": "2026-11-30",
    "kind": "NEWS",
-   "release": true
-  },
-  {
-   "title": "Deezer to launch AI music filter as survey finds user demand for transparency",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkRweXczQ0kxZkJMSEZPSGE1cElXRTdyZENySGxja2RkWG5oRWFiNGRjaG5EUHZNYlNJNEhLVFV3T1FEbEw4OVlhT3R0RGNqZDJRb0tsWUtERmlRMXItTjZrNVFyWXBkeFh2b2lTUDdoN3kyUEVqeVh3M2tDQ2FUaG1TaVVRdWVwNC1VeEhaNDRGSS1VQ3VjMUU0YU1KRXN5YUEtcHdOVWtOX3pScWdKeVlwYlI1MkpBa0lvM2RrQ3Znd1pM?oc=5",
-   "source": "Reuters",
-   "date": "2026-11-17",
-   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -242,34 +242,42 @@
    "date": "2026-11-11",
    "kind": "DRUMS",
    "release": true
+  },
+  {
+   "title": "Apple Creator Studio gets powerful new AI features using OpenAI models [U: Now available]",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczlQRFVwLWZlSGl6VzR2VW56b1VTbE1jNmxWTTVaLWs1eVlXWF90LU40UnNDNWpSSV9RU3F4UWhXT0xqZndQVy1PX244RndkcUVVZVBhSTFheWpuRC0zNFFGbEtsS3RMenFvdVI0MWN6SjNjZ1Q3b0J2ekI3cVFnOGMwdWRQakp6c1VQdW91OHA4YmpERHRVSWZkaGUzTkFmY0p0TQ?oc=5",
+   "source": "9to5Mac",
+   "date": "2026-11-05",
+   "kind": "PRODUCT",
+   "release": true
   }
  ],
  "log": {
   "MusicRadar www.musicradar.com": 0,
-  "Music Business Worldwide www.musicbusinessworldwide.com": 1,
+  "Music Business Worldwide www.musicbusinessworldwide.com": 2,
   "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
   "MusicTech musictech.com": 0,
   "Rekkerd rekkerd.org": 1,
-  "Music Ally musically.com": 0,
+  "Music Ally musically.com": 5,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 0,
+  "Billboard www.billboard.com": 1,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
-  "The Verge www.theverge.com": 1,
+  "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 40,
-  "Google News Suno+OR+Udio": 18,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 16,
+  "Google News %22AI+music%22": 39,
+  "Google News Suno+OR+Udio": 27,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 14,
   "Google News %22AI%22+music+producer+plugin": 2,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
-  "Google News %22AI%22+stem+separation": 1,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 6,
-  "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
+  "Google News %22AI%22+stem+separation": 3,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
+  "Google News news.google.com/rss/search?q=%22AI%22+MIDI+generator": "error: HTTP Error 429: Too Many Requests"
  }
 }
