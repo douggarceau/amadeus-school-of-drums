@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T01:06Z",
+ "updated": "2026-12-04T13:53Z",
  "items": [
+  {
+   "id": "sY494hxQRo0",
+   "title": "Meinl Cymbals - Matt Garstka - Solo #2 Meinl Drum Festival 2026",
+   "source": "Meinl",
+   "date": "2026-12-04",
+   "kind": "EVENT"
+  },
+  {
+   "id": "Oy7krWL0acs",
+   "title": "Ellis Gates plays FESTIVAL DE RITMO by Dave Weckl live @ The UK Drum Show 2026",
+   "source": "Gretsch",
+   "date": "2026-12-04",
+   "kind": "EVENT"
+  },
   {
    "id": "ovZzLv1WOro",
    "title": "ASH SOAN Interview || The Hang \u2013 with Nick D\u2019Virgilio",
@@ -28,13 +42,6 @@
    "source": "Meinl",
    "date": "2026-11-29",
    "kind": "DEMO"
-  },
-  {
-   "id": "FMYBJQYs64w",
-   "title": "Meinl Cymbals - Isac Jamba - \"\u2060Virando a Esquina\" - Meinl Drum Festival 2026",
-   "source": "Meinl",
-   "date": "2026-11-27",
-   "kind": "EVENT"
   },
   {
    "id": "jSInZHpBW4E",
@@ -105,25 +112,18 @@
    "source": "Modern Drummer",
    "date": "2026-10-28",
    "kind": "INTERVIEW"
-  },
-  {
-   "id": "85OoO1xwMVk",
-   "title": "Dan Wilding (CARCASS) Soundcheck @Daikanyama Space ODD",
-   "source": "Tama",
-   "date": "2026-10-02",
-   "kind": "DEMO"
   }
  ],
  "log": {
   "DW Drums": "@DWDrums UC2OQnpI3N1yWsgFMSN_sekA dw drums (0)",
   "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (3)",
-  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (3)",
+  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (4)",
   "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
   "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
   "Drumeo": "UCBiJBaDaM3K6vPVggLhTyWA UCBiJBaDaM3K6vPVggLhTyWA Drumeo (1)",
   "Tama": "UCTSkpJG7QWeungk9q6Je2_g UCTSkpJG7QWeungk9q6Je2_g TAMA Drums Official (4)",
   "Pearl": "UCmGi7DMBXl7aTOG1HDbRWoQ UCmGi7DMBXl7aTOG1HDbRWoQ Pearl Drums (1)",
-  "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (2)",
+  "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (3)",
   "Sabian skip UCJbu6KNGcKK5KsVAxLoh2xA": "sabiancymbals",
   "Sabian skip UCNmSiKDIL1GKy71hbnSMUvQ": "SabianOfficial",
   "Sabian": "search UCYMHPzMObdBSSjkhyk_P_nQ SABIAN Cymbals (1)",
@@ -131,10 +131,10 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCCGV1H6J0OScDmGATksXjig Namm (0)",
+  "NAMM": "search UCTv8tMyrYhWR29Zu2W-3hfg NAMM GENS (0)",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
   "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
-  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer"
+  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer",
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
  }
 }

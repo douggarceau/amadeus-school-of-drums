@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:06Z",
+ "updated": "2026-12-04T13:53Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -29,6 +29,12 @@
    "title": "Boutique Audio Plugin Developer RC MIX Introduces RC KICK and RC SNARE 2.0",
    "link": "https://drummersreview.com/news/boutique-audio-plugin-developer-rc-mix-introduces-rc-kick-and-rc-snare-2-0/",
    "source": "Drummer's Review",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Brann Dailor hospitalized",
+   "link": "https://en.beatit.tv/brann-dailor-hospitalized/",
+   "source": "Beat It",
    "date": "2026-12-03"
   },
   {
@@ -252,12 +258,6 @@
    "link": "https://thedrumninja.com/efnote-pro-501-review/",
    "source": "The Drum Ninja",
    "date": "2026-10-30"
-  },
-  {
-   "title": "Meinl HCS Dark Cymbals",
-   "link": "https://en.beatit.tv/meinl-hcs-dark-cymbals/",
-   "source": "Beat It",
-   "date": "2026-10-29"
   }
  ]
 }
