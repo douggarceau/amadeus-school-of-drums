@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T13:53Z",
+ "updated": "2026-12-04T23:16Z",
  "items": [
+  {
+   "id": "1wgVdaPtH5M",
+   "title": "Ludwig Classic Maple Exotic | Waterfall Bubinga Drum Kit Demo",
+   "source": "Ludwig",
+   "date": "2026-12-04",
+   "kind": "DEMO"
+  },
   {
    "id": "sY494hxQRo0",
    "title": "Meinl Cymbals - Matt Garstka - Solo #2 Meinl Drum Festival 2026",
@@ -16,6 +23,13 @@
    "kind": "EVENT"
   },
   {
+   "id": "mOROgjPT1cc",
+   "title": "Spotify Wrapped, YouTube Recap & More - Drum Talk TV News Desk Report - December 4, 2026",
+   "source": "Drumtalk TV",
+   "date": "2026-12-04",
+   "kind": "TALK"
+  },
+  {
    "id": "ovZzLv1WOro",
    "title": "ASH SOAN Interview || The Hang \u2013 with Nick D\u2019Virgilio",
    "source": "Gretsch",
@@ -27,13 +41,6 @@
    "title": "Meinl Cymbals - Xavier Ware - \"Ekhaya\" Meinl Drum Festival 2026",
    "source": "Meinl",
    "date": "2026-12-01",
-   "kind": "EVENT"
-  },
-  {
-   "id": "OP23asr9lJE",
-   "title": "Brandon Toews \u2013 Live At The UK Drum Show 2026",
-   "source": "Drumeo",
-   "date": "2026-11-30",
    "kind": "EVENT"
   },
   {
@@ -69,13 +76,6 @@
    "title": "The SABIAN Podcast | S1E6: Billy Cobham on His Legendary Career, Miles Davis & Spectrum",
    "source": "Sabian",
    "date": "2026-11-17",
-   "kind": "TALK"
-  },
-  {
-   "id": "c_k_jffTYPI",
-   "title": "Drumming Injury Talk - November 13, 2026",
-   "source": "Drumtalk TV",
-   "date": "2026-11-14",
    "kind": "TALK"
   },
   {
@@ -116,11 +116,11 @@
  ],
  "log": {
   "DW Drums": "@DWDrums UC2OQnpI3N1yWsgFMSN_sekA dw drums (0)",
-  "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (3)",
+  "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (4)",
   "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (4)",
   "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
   "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
-  "Drumeo": "UCBiJBaDaM3K6vPVggLhTyWA UCBiJBaDaM3K6vPVggLhTyWA Drumeo (1)",
+  "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
   "Tama": "UCTSkpJG7QWeungk9q6Je2_g UCTSkpJG7QWeungk9q6Je2_g TAMA Drums Official (4)",
   "Pearl": "UCmGi7DMBXl7aTOG1HDbRWoQ UCmGi7DMBXl7aTOG1HDbRWoQ Pearl Drums (1)",
   "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (3)",
@@ -131,10 +131,11 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCTv8tMyrYhWR29Zu2W-3hfg NAMM GENS (0)",
+  "NAMM": "search UCAZbQF3vH1ZLnTaUMMc8vVA Namm lama (0)",
+  "NAMM skip UCzunM4uq8GC3wNrBVhrur2w": "N A M M",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
-  "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
-  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
+  "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
+  "Percussive Arts Society skip UCz06PVOhdjBL6R0-aZ7cA3g": "Liberty HS Percussion"
  }
 }
