@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:16Z",
+ "updated": "2026-12-05T07:49Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -74,6 +74,14 @@
    "release": false
   },
   {
+   "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVV4WmFJSEc0Q3pVbmEzZHJTbmJsd1lOcmdRRmNlaUR0dEpnY01wbFZtSDNGZXhaMDczSzFpZXlmWEVPS0QzZm9mLThkeUtWY2RzeV83anFkQ0RSWkZ2UkxnTlY2N3FqSUVVSWRtWTk4MmdmRlhhMVpwMEFtcEFZX20wMTY?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-05",
+   "kind": "PROBLEM",
+   "release": true
+  },
+  {
    "title": "DistroKid asks court to throw out UMG\u2019s \u2018AI slop\u2019 lawsuit, claiming Universal filed it to \u2018hobble\u2019 a rival",
    "link": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
    "source": "Music Business Worldwide",
@@ -106,12 +114,12 @@
    "release": false
   },
   {
-   "title": "YouTube Plans to Demonetize AI Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmZyWU1ySzRyMTFKUVpYTFZ6UGFlLWpKNnRGaC1WZGFqSEh3bnV0bEtPY1ZoTEVXWThJNmcxWVgwVmdaYkZKczF2bGZnc1BuOTN0bU5BOE9NUWJ1NWV1dEFkQ3lmd3hoVkYwTHB6WkY1UEh4TnhyVmRLZk1sZG5LXw?oc=5",
-   "source": "Variety",
+   "title": "YouTube Is Cutting Off AI Music From Subscription Revenue",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHN2aXl2QUpvMk5XZEVJTkdsY3VRVGVLTENlYXNfc2hVX05IamxHRHNtMWZ2VTBabWxRcHRXT2pDZU0tRGRwdXhWXzdzVW9QVEVjU3pqVnEzYWRjVWZOc2NNVTVmTEtrTm5MS3pKSTR6YlZCSWFHSDEtUld3dUxxRHdoWW9ENFRzYkROZmdmSHExel9WOXc?oc=5",
+   "source": "Engadget",
    "date": "2026-12-04",
-   "kind": "PROBLEM",
-   "release": true
+   "kind": "NEWS",
+   "release": false
   },
   {
    "title": "A New Podcast Explores the Growing Crisis of AI Music in Movies",
@@ -178,14 +186,6 @@
    "release": false
   },
   {
-   "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmNNMTFKVG14U0tiT3B1OTJZRHI2emM5eFo2VjV4STlYSWxDd2J2akxaZkdSZ1hfV3lkYmQ3ZjhuMU1vRHBlZTlXaEs3ZDJENnFFQnNxTEVsREpPQ2c0WTlpVWtKUER2UGNnR0Vqem9IWjV0MDZ6RGQ0aXFOb2gtbzU3aFVwb1p5OHNUSQ?oc=5",
-   "source": "Hypebot",
-   "date": "2026-12-02",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Udio ordered to hand Sony Music a sample of its \u2018prompt and output logs\u2019 by December 18",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFpWQ0l4Y21XU19RMGd5SWp0M3F6R2JYWG45aUk0eHFyUWJrYzBweW15RExpV19DeU5aUmdqQ0dscGZyRXcwRU0za2IwZlJaQVVsbE9fTmhMaHR4S0tTTU9sbnhkb01EbUZLX3FiRzJHb096R2JEX2g2N2NjOWktMEVnTEZSVmxWbWxWSzlVbFVkMmNQVUFwRkRTQzBONkhBVUNXUzVnalZycUMwa3c3WTZpZGNmcU1pbTlfSmU3QkFxZ1E?oc=5",
    "source": "Music Business Worldwide",
@@ -196,10 +196,10 @@
  ],
  "releases": [
   {
-   "title": "YouTube Plans to Demonetize AI Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmZyWU1ySzRyMTFKUVpYTFZ6UGFlLWpKNnRGaC1WZGFqSEh3bnV0bEtPY1ZoTEVXWThJNmcxWVgwVmdaYkZKczF2bGZnc1BuOTN0bU5BOE9NUWJ1NWV1dEFkQ3lmd3hoVkYwTHB6WkY1UEh4TnhyVmRLZk1sZG5LXw?oc=5",
-   "source": "Variety",
-   "date": "2026-12-04",
+   "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVV4WmFJSEc0Q3pVbmEzZHJTbmJsd1lOcmdRRmNlaUR0dEpnY01wbFZtSDNGZXhaMDczSzFpZXlmWEVPS0QzZm9mLThkeUtWY2RzeV83anFkQ0RSWkZ2UkxnTlY2N3FqSUVVSWRtWTk4MmdmRlhhMVpwMEFtcEFZX20wMTY?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-05",
    "kind": "PROBLEM",
    "release": true
   },
@@ -263,7 +263,7 @@
   "Music Ally musically.com": 2,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 0,
+  "Billboard www.billboard.com": 2,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 0,
@@ -271,9 +271,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 41,
+  "Google News %22AI+music%22": 40,
   "Google News Suno+OR+Udio": 22,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 17,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 16,
   "Google News %22AI%22+music+producer+plugin": 2,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 3,

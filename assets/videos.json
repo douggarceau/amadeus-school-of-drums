@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T23:16Z",
+ "updated": "2026-12-05T07:49Z",
  "items": [
+  {
+   "id": "mOROgjPT1cc",
+   "title": "Spotify Wrapped, YouTube Recap & More - Drum Talk TV News Desk Report - December 4, 2026",
+   "source": "Drumtalk TV",
+   "date": "2026-12-05",
+   "kind": "TALK"
+  },
   {
    "id": "1wgVdaPtH5M",
    "title": "Ludwig Classic Maple Exotic | Waterfall Bubinga Drum Kit Demo",
@@ -21,13 +28,6 @@
    "source": "Gretsch",
    "date": "2026-12-04",
    "kind": "EVENT"
-  },
-  {
-   "id": "mOROgjPT1cc",
-   "title": "Spotify Wrapped, YouTube Recap & More - Drum Talk TV News Desk Report - December 4, 2026",
-   "source": "Drumtalk TV",
-   "date": "2026-12-04",
-   "kind": "TALK"
   },
   {
    "id": "ovZzLv1WOro",
@@ -72,13 +72,6 @@
    "kind": "TALK"
   },
   {
-   "id": "yxpo1R2WI_4",
-   "title": "The SABIAN Podcast | S1E6: Billy Cobham on His Legendary Career, Miles Davis & Spectrum",
-   "source": "Sabian",
-   "date": "2026-11-17",
-   "kind": "TALK"
-  },
-  {
    "id": "pom6mHZhSe4",
    "title": "Pearl Export Series + Sabian Cymbal Pack",
    "source": "Pearl",
@@ -112,6 +105,13 @@
    "source": "Modern Drummer",
    "date": "2026-10-28",
    "kind": "INTERVIEW"
+  },
+  {
+   "id": "85OoO1xwMVk",
+   "title": "Dan Wilding (CARCASS) Soundcheck @Daikanyama Space ODD",
+   "source": "Tama",
+   "date": "2026-10-02",
+   "kind": "DEMO"
   }
  ],
  "log": {
@@ -124,18 +124,17 @@
   "Tama": "UCTSkpJG7QWeungk9q6Je2_g UCTSkpJG7QWeungk9q6Je2_g TAMA Drums Official (4)",
   "Pearl": "UCmGi7DMBXl7aTOG1HDbRWoQ UCmGi7DMBXl7aTOG1HDbRWoQ Pearl Drums (1)",
   "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (3)",
+  "Sabian search": "error: HTTP Error 302: The HTTP server returned a redirect error th",
   "Sabian skip UCJbu6KNGcKK5KsVAxLoh2xA": "sabiancymbals",
   "Sabian skip UCNmSiKDIL1GKy71hbnSMUvQ": "SabianOfficial",
-  "Sabian": "search UCYMHPzMObdBSSjkhyk_P_nQ SABIAN Cymbals (1)",
+  "Sabian": "not found",
   "Paiste": "UC1F5S6gl2-dTch-TZ2q4b9Q UC1F5S6gl2-dTch-TZ2q4b9Q Paiste Cymbals (1)",
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCAZbQF3vH1ZLnTaUMMc8vVA Namm lama (0)",
-  "NAMM skip UCzunM4uq8GC3wNrBVhrur2w": "N A M M",
-  "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
-  "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
-  "Percussive Arts Society skip UCz06PVOhdjBL6R0-aZ7cA3g": "Liberty HS Percussion"
+  "NAMM search": "error: HTTP Error 302: The HTTP server returned a redirect error th",
+  "NAMM": "@NAMMvideos UCbkzeiu-r47PhCTNaPsUu-A nammvideos (0)",
+  "Percussive Arts Society search": "error: HTTP Error 302: The HTTP server returned a redirect error th",
+  "Percussive Arts Society": "@PercussiveArtsSociety UCuYb7irDBJx-ep94c9b2qMw Percussive Arts Society (0)"
  }
 }
