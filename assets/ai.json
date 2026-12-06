@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:32Z",
+ "updated": "2026-12-06T22:48Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -74,9 +74,25 @@
    "release": false
   },
   {
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "date": "2026-12-06",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJDVlhzWUF5WEMzTzBIUTVRVllhX3VDNzJ0Mkt0R2RabjRXREtuQUxtVXRUNUxNZW5oTUFLeU5MdVJyYS1TWE02dExZSjRUNTRGM3JSeG5CbEpzRllvTEhJMzhCb1FLQWtaVWlQaTUwRWhMMzlEbmQ1VXljbUlQeW92Tnc?oc=5",
    "source": "WIRED",
+   "date": "2026-12-06",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "YouTube Demonetizes Users' AI-Generated Music",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sUmVuWjVtRDNNY2F0X0ZXd0RSbkFVOU9uc01rM1dCSU5XUGhNYVRDTFRfWUx5ZzJDdjZyYTVEblJtYUJZUnpTOXJGOU8xWTFpVnE0TFBwaFdpSEY1V0VqM2RsdFdDOF9kTGN2VnVtdlVxVEhoOEQxeHZCaWQ?oc=5",
+   "source": "Gizmodo",
    "date": "2026-12-06",
    "kind": "NEWS",
    "release": false
@@ -86,14 +102,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkswbGNfRGJKd2VtWjEwSFFGVnBOdkNKbE1IV2dDOE4tWkUzWkhYdVlPT1lVZk9UZ2lwWDVpUURIeVZ3Y3BwN3VBLXJFMzZOdk5ZMTFHbnJld2piTGF4WnJDcXkxTVBOLVVNbjNzbFI0T3I5a3ZXT3d1M0J2dEhyaVVac3dZY2s2eGs0ZElQanhVZHA1blhIU3pWMUViZw?oc=5",
    "source": "Yahoo",
    "date": "2026-12-06",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "YouTube Demonetizes AI Music",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ObGdLS2x2U1NiUkt5UDUtT0RuUUVjQ1VuR3Uwb1pKU2RXeHdwUWhheldfZy1PYjMzakFHbnlUMGdZaXBGdWxnUE5uaVJ1Rmd0c21BRkNuYU5VTklNOEpjaTVvSjRBbFlLTXNNZ2NoTjg?oc=5",
-   "source": "Stereogum",
-   "date": "2026-12-05",
    "kind": "NEWS",
    "release": false
   },
@@ -170,14 +178,6 @@
    "release": false
   },
   {
-   "title": "Taylor Swift talks AI music: \u2018We still need guardrails and gatekeeping\u2019",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc19fYmdUUHFTaFdnd0dkV0t0ZEkwcDlRc0xjYXY0S1lGdGlkR242OFYzOTl3MUJBM1ZXYmdNYUk1NW84cWF4MEFxd1A3M0RLM1NrMlNnUzlvV3JsdDlqallHZEo3ZHMyRDBFMUtoNEVCa2g2QS1xMG95Qkl3ekxqblFjWW5nTTJDeDRacXFsNU5Pc3VvNjFoM2JZX2hNVjg1V0dfVA?oc=5",
-   "source": "Music Ally",
-   "date": "2026-12-03",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkE0LWNqazdfZEI2YXUtOFB4c0pGREtDTi1VdnJvbV94VkRVblJnOEpjUzU4ZndpU2NyOTFMTGdBYXZxY1RQVWdHaDhLclJEbTZ4MVBCN3JMMUZld2pJaTVMdVVsUmZjUDdwWjAyUHJDaFlWVzNFR0VJcXlzU1ZaZGhLNktNTXl2d2tkYmRJLTRZRGM5dUw1WWltclh2bTJ2?oc=5",
    "source": "Yahoo",
@@ -186,9 +186,9 @@
    "release": false
   },
   {
-   "title": "Hypebot Bottom Line: Spotify Wrapped, AI Suits & Live Music",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdS1wNXkyaFNHY0c5Y1A3eS14VkJkYmY1NmpEOVdYOEJJQXo1VHcwU0VncGc3UldydjRCUHQtV3B0MzE5bkxRMEQwcFRweTVFNmRyelZHTjJCaFEzMkZud0ZIY1RGV3Z3N0hXUDBQb0VfMk1pTzFERW8wb2JxYjNpc2tGS2wtdUU?oc=5",
-   "source": "Hypebot",
+   "title": "Hans Zimmer Talks \u2018Dune: Part Three,\u2019 \u2018Harry Potter\u2019 & AI: \u2018Music Is Such a Human Endeavor\u2019",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcG92eG9XS1duakxKclRSc0phWWhDRkxyNFoxLXZLQ0ktQWw2ZGR6d3laOFZYM19sNm5fUFZfeUlrQ0FHa1EtN3IxaFpQQ19aa1Q0RS1xZy1nWHVud2NDTTdiYmJLbTlXd2g3ODBnUWhvNG1seWN5Zm0xTjlWdVg5dw?oc=5",
+   "source": "Billboard",
    "date": "2026-12-03",
    "kind": "NEWS",
    "release": false
@@ -266,15 +266,15 @@
   "Billboard www.billboard.com": 0,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
-  "The Verge www.theverge.com": 0,
+  "The Verge www.theverge.com": 1,
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 43,
-  "Google News Suno+OR+Udio": 23,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 20,
-  "Google News news.google.com/rss/search?q=%22AI%22+music+producer": "error: HTTP Error 429: Too Many Requests",
+  "Google News %22AI+music%22": 40,
+  "Google News Suno+OR+Udio": 24,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
+  "Google News %22AI%22+music+producer+plugin": 1,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
