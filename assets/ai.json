@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:42Z",
+ "updated": "2026-12-06T13:32Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -50,6 +50,14 @@
    "release": true
   },
   {
+   "title": "80% of people want AI music labeled, says Deezer/Ipsos survey \u2013 as 37% of Americans now see AI as a \u2018valuable tool\u2019 for musicians, down from 54% in 2025",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSS0yZ1JBa01DRUhTWDBIUV8tOC1jcVJaS2cxN2ZrZENhbkEwNW1CQmdLNzltcG5sSTFMQWhUQk1vcU53dnlqLXczeFo0NnFRVnVVVjltbHdLdFZmMDZCcW1LUEtyRlAwWTlQTkowR01xSnNSeVUweXBnZUZTMUxKUkJfYWd1Yms2Yjh1czV5ak9JRUhYT0gyS2luSW1UQ2Mwa2RkbU51c0NZY1llbmJDWWZrY1Q2RDJ0RDJGTWJxMWpGUTR1YzYwS1VJX0RfdDRMMWQ5ZXhfTy1vYTVzU0lBcnMtQ0h4SlVoUXJnRWtPb2ttdmVIRHoyRFJsQ3lNdTk4VFUxbnRrUWtBV1p5RG1MSg?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-11-17",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
    "title": "iZotope launches AI-powered stem separation and audio enhancement plug-in, Photon",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONF9BbXdjeVBoS2ZpcWVCYXNkV1UxeDFOdGhYeE9uZ3AwMWRkZmlsa3g3TEMxTmFxTlM1X0U2UkZuU0FuNXFpZFJoMjBmZU1aSkdrZl90cmlkUmdyelNmTE9qQXBwOUdmU2hXaFVJMExDZlhjQlJwY05jWG1EWm03UzM0MXhiOWE2VkVPX1Rhdld4NzEtc3ZTRmkybFktb0lIZkE?oc=5",
    "source": "DJ Mag",
@@ -63,6 +71,22 @@
    "source": "Digital Music News",
    "date": "2026-11-16",
    "kind": "PRODUCT",
+   "release": false
+  },
+  {
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJDVlhzWUF5WEMzTzBIUTVRVllhX3VDNzJ0Mkt0R2RabjRXREtuQUxtVXRUNUxNZW5oTUFLeU5MdVJyYS1TWE02dExZSjRUNTRGM3JSeG5CbEpzRllvTEhJMzhCb1FLQWtaVWlQaTUwRWhMMzlEbmQ1VXljbUlQeW92Tnc?oc=5",
+   "source": "WIRED",
+   "date": "2026-12-06",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Kenny Beats Challenges Suno CEO to a Fight",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkswbGNfRGJKd2VtWjEwSFFGVnBOdkNKbE1IV2dDOE4tWkUzWkhYdVlPT1lVZk9UZ2lwWDVpUURIeVZ3Y3BwN3VBLXJFMzZOdk5ZMTFHbnJld2piTGF4WnJDcXkxTVBOLVVNbjNzbFI0T3I5a3ZXT3d1M0J2dEhyaVVac3dZY2s2eGs0ZElQanhVZHA1blhIU3pWMUViZw?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-06",
+   "kind": "NEWS",
    "release": false
   },
   {
@@ -168,30 +192,6 @@
    "date": "2026-12-03",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "K-pop music show defends awarding AI-generated song",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkZHYV9SQkFJNV9LUkJMbmNGU2JINEV2bDNtcGVnbE5XNWRXbG56U0lNY0Rhc0s2azZUcFdYZnR3WXVfay1KRWFLV2VvLU9Ldl85RkdOLS1DNzdiZFEtRC13SVFxUW9DRkdkWDFFdk03TTZRZFdzSG5wQm9LYUFjVVVMOGVrcGFDeUE?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-02",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Could AI Save Small Music Venues From Bad Booking Decisions?",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmNNMTFKVG14U0tiT3B1OTJZRHI2emM5eFo2VjV4STlYSWxDd2J2akxaZkdSZ1hfV3lkYmQ3ZjhuMU1vRHBlZTlXaEs3ZDJENnFFQnNxTEVsREpPQ2c0WTlpVWtKUER2UGNnR0Vqem9IWjV0MDZ6RGQ0aXFOb2gtbzU3aFVwb1p5OHNUSQ?oc=5",
-   "source": "Hypebot",
-   "date": "2026-12-02",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Udio ordered to hand Sony Music a sample of its \u2018prompt and output logs\u2019 by December 18",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFpWQ0l4Y21XU19RMGd5SWp0M3F6R2JYWG45aUk0eHFyUWJrYzBweW15RExpV19DeU5aUmdqQ0dscGZyRXcwRU0za2IwZlJaQVVsbE9fTmhMaHR4S0tTTU9sbnhkb01EbUZLX3FiRzJHb096R2JEX2g2N2NjOWktMEVnTEZSVmxWbWxWSzlVbFVkMmNQVUFwRkRTQzBONkhBVUNXUzVnalZycUMwa3c3WTZpZGNmcU1pbTlfSmU3QkFxZ1E?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-02",
-   "kind": "NEWS",
-   "release": false
   }
  ],
  "releases": [
@@ -269,12 +269,12 @@
   "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
-  "Google News %22AI%22+drums": 1,
+  "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 45,
+  "Google News %22AI+music%22": 43,
   "Google News Suno+OR+Udio": 23,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
-  "Google News %22AI%22+music+producer+plugin": 1,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 20,
+  "Google News news.google.com/rss/search?q=%22AI%22+music+producer": "error: HTTP Error 429: Too Many Requests",
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
