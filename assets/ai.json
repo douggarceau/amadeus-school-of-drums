@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:48Z",
+ "updated": "2026-12-07T08:16Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -18,20 +18,20 @@
    "release": false
   },
   {
-   "title": "Berlin company launches AI kick drum generator trained on its own audio dataset \u00b7 News \u27cb RA",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5UUGNhQ21LUUN5N3J4d0NPU0FZREJudGlLWmUwRTc3T1FYS090UDY3LV82SUFqU0JBUWdsRw?oc=5",
-   "source": "Resident Advisor",
-   "date": "2026-11-11",
-   "kind": "DRUMS",
-   "release": true
-  },
-  {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
    "link": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
    "source": "Music Business Worldwide",
    "date": "2026-12-05",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
+   "source": "Mixmag Asia",
+   "date": "2026-12-04",
+   "kind": "PRODUCT",
+   "release": false
   },
   {
    "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
@@ -50,14 +50,6 @@
    "release": true
   },
   {
-   "title": "80% of people want AI music labeled, says Deezer/Ipsos survey \u2013 as 37% of Americans now see AI as a \u2018valuable tool\u2019 for musicians, down from 54% in 2025",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSS0yZ1JBa01DRUhTWDBIUV8tOC1jcVJaS2cxN2ZrZENhbkEwNW1CQmdLNzltcG5sSTFMQWhUQk1vcU53dnlqLXczeFo0NnFRVnVVVjltbHdLdFZmMDZCcW1LUEtyRlAwWTlQTkowR01xSnNSeVUweXBnZUZTMUxKUkJfYWd1Yms2Yjh1czV5ak9JRUhYT0gyS2luSW1UQ2Mwa2RkbU51c0NZY1llbmJDWWZrY1Q2RDJ0RDJGTWJxMWpGUTR1YzYwS1VJX0RfdDRMMWQ5ZXhfTy1vYTVzU0lBcnMtQ0h4SlVoUXJnRWtPb2ttdmVIRHoyRFJsQ3lNdTk4VFUxbnRrUWtBV1p5RG1MSg?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-11-17",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "iZotope launches AI-powered stem separation and audio enhancement plug-in, Photon",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONF9BbXdjeVBoS2ZpcWVCYXNkV1UxeDFOdGhYeE9uZ3AwMWRkZmlsa3g3TEMxTmFxTlM1X0U2UkZuU0FuNXFpZFJoMjBmZU1aSkdrZl90cmlkUmdyelNmTE9qQXBwOUdmU2hXaFVJMExDZlhjQlJwY05jWG1EWm03UzM0MXhiOWE2VkVPX1Rhdld4NzEtc3ZTRmkybFktb0lIZkE?oc=5",
    "source": "DJ Mag",
@@ -71,6 +63,22 @@
    "source": "Digital Music News",
    "date": "2026-11-16",
    "kind": "PRODUCT",
+   "release": false
+  },
+  {
+   "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule\u00a0Changes",
+   "link": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+   "source": "Billboard",
+   "date": "2026-12-07",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGRveGlLaGtWUjRIX01iQ3kxOVV5c05FTEJTeXVyUWhiTExoaERCLUMyRGUxYXJaNmVwWEZJVlhXcUxMYVJJOWo2bW56b1d3NjkxcEN1bmRUN3pKcVFRR3d3OERuMTgzVGhfRjRoMmRTSkZaUkJTTHkwUl9EdnBjVXU5bmk0ejJGX29DdEhxUWlfYmJMYkkyVTlGclBaLUNXN3VzUV9iRFdMdXY1aVFtMXlXWldnRGg0OGxtYjB0VDVGeDg?oc=5",
+   "source": "The Guardian",
+   "date": "2026-12-07",
+   "kind": "NEWS",
    "release": false
   },
   {
@@ -154,14 +162,6 @@
    "release": false
   },
   {
-   "title": "PRS for Music Joins Koda Copyright Suit Against 'Parasitic' Suno",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCQzVILWhCQTVVTnBaeHZYUkdsV2xBSFlaRk95dGRpNm9pZUVqQ3Rsak9qNks1dXhoc1c4OG9rRjlCbFRnRThkY3ctRlVEdTVzZmhqYk5EQUl3b3R6RFhaSEJSN0dGdnFuWno4UlpfYlFuOVM3eEtXTDFQRDhIUQ?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-04",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
    "title": "\u2018Future of Jobs\u2019 report predicts which roles will be most impacted by AI",
    "link": "https://musically.com/2026/12/03/future-of-jobs-report-predicts-which-roles-will-be-most-impacted-by-ai/",
    "source": "Music Ally",
@@ -178,17 +178,17 @@
    "release": false
   },
   {
-   "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkE0LWNqazdfZEI2YXUtOFB4c0pGREtDTi1VdnJvbV94VkRVblJnOEpjUzU4ZndpU2NyOTFMTGdBYXZxY1RQVWdHaDhLclJEbTZ4MVBCN3JMMUZld2pJaTVMdVVsUmZjUDdwWjAyUHJDaFlWVzNFR0VJcXlzU1ZaZGhLNktNTXl2d2tkYmRJLTRZRGM5dUw1WWltclh2bTJ2?oc=5",
-   "source": "Yahoo",
+   "title": "Taylor Swift talks AI music: \u2018We still need guardrails and gatekeeping\u2019",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc19fYmdUUHFTaFdnd0dkV0t0ZEkwcDlRc0xjYXY0S1lGdGlkR242OFYzOTl3MUJBM1ZXYmdNYUk1NW84cWF4MEFxd1A3M0RLM1NrMlNnUzlvV3JsdDlqallHZEo3ZHMyRDBFMUtoNEVCa2g2QS1xMG95Qkl3ekxqblFjWW5nTTJDeDRacXFsNU5Pc3VvNjFoM2JZX2hNVjg1V0dfVA?oc=5",
+   "source": "Music Ally",
    "date": "2026-12-03",
    "kind": "NEWS",
    "release": false
   },
   {
-   "title": "Hans Zimmer Talks \u2018Dune: Part Three,\u2019 \u2018Harry Potter\u2019 & AI: \u2018Music Is Such a Human Endeavor\u2019",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcG92eG9XS1duakxKclRSc0phWWhDRkxyNFoxLXZLQ0ktQWw2ZGR6d3laOFZYM19sNm5fUFZfeUlrQ0FHa1EtN3IxaFpQQ19aa1Q0RS1xZy1nWHVud2NDTTdiYmJLbTlXd2g3ODBnUWhvNG1seWN5Zm0xTjlWdVg5dw?oc=5",
-   "source": "Billboard",
+   "title": "Ja Rule In Favor of AI Music-Making, Considers Using It to Remake Old Album",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkE0LWNqazdfZEI2YXUtOFB4c0pGREtDTi1VdnJvbV94VkRVblJnOEpjUzU4ZndpU2NyOTFMTGdBYXZxY1RQVWdHaDhLclJEbTZ4MVBCN3JMMUZld2pJaTVMdVVsUmZjUDdwWjAyUHJDaFlWVzNFR0VJcXlzU1ZaZGhLNktNTXl2d2tkYmRJLTRZRGM5dUw1WWltclh2bTJ2?oc=5",
+   "source": "Yahoo",
    "date": "2026-12-03",
    "kind": "NEWS",
    "release": false
@@ -228,6 +228,14 @@
    "release": true
   },
   {
+   "title": "Deezer/Ipsos survey reveals 1 in 2 users now have AI music in their playlists",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUF6dE42NjR4RlRiaEtyd0hZZ2Q2THlTQ0VsLW0xcWVlQS1xUkk2UmVPSENoUHFqRmczWE1oamsxbGV1QjNrM0VwVUtxRXFJcXVKU2JXR0lYYnJyWklFU0lHWEJGYy1waFg4N01INGZ0NkRVNlN1bzcwa3hVZ09oemVIYk94VURscXNUTld6OGJ2MmhFUGVNZTZpNENiLW1OXzVKX0hzd1VwRk9kWGRHTjF2eFAwdG1fYVZybWxXWl8?oc=5",
+   "source": "Music Week",
+   "date": "2026-11-18",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
    "title": "iZotope launches AI-powered stem separation and audio enhancement plug-in, Photon",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONF9BbXdjeVBoS2ZpcWVCYXNkV1UxeDFOdGhYeE9uZ3AwMWRkZmlsa3g3TEMxTmFxTlM1X0U2UkZuU0FuNXFpZFJoMjBmZU1aSkdrZl90cmlkUmdyelNmTE9qQXBwOUdmU2hXaFVJMExDZlhjQlJwY05jWG1EWm03UzM0MXhiOWE2VkVPX1Rhdld4NzEtc3ZTRmkybFktb0lIZkE?oc=5",
    "source": "DJ Mag",
@@ -242,14 +250,6 @@
    "date": "2026-11-17",
    "kind": "PROBLEM",
    "release": true
-  },
-  {
-   "title": "Berlin company launches AI kick drum generator trained on its own audio dataset \u00b7 News \u27cb RA",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5UUGNhQ21LUUN5N3J4d0NPU0FZREJudGlLWmUwRTc3T1FYS090UDY3LV82SUFqU0JBUWdsRw?oc=5",
-   "source": "Resident Advisor",
-   "date": "2026-11-11",
-   "kind": "DRUMS",
-   "release": true
   }
  ],
  "log": {
@@ -263,7 +263,7 @@
   "Music Ally musically.com": 2,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 0,
+  "Billboard www.billboard.com": 1,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 1,
@@ -271,11 +271,11 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 40,
-  "Google News Suno+OR+Udio": 24,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
-  "Google News %22AI%22+music+producer+plugin": 1,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
+  "Google News %22AI+music%22": 41,
+  "Google News Suno+OR+Udio": 22,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 18,
+  "Google News news.google.com/rss/search?q=%22AI%22+music+producer": "error: HTTP Error 429: Too Many Requests",
+  "Google News news.google.com/rss/search?q=%22AI%22+drum+plugin+OR": "error: HTTP Error 429: Too Many Requests",
   "Google News %22AI%22+stem+separation": 2,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
