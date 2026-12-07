@@ -30,7 +30,7 @@ var PAGES={
 };
 
 /* ---------- site-wide tour ---------- */
-var STOUR=['/studio/','/studio/fx/','/studio/hart/','/studio/beats/','/level7.html','/grooves/','/drumroom/','/shop/','/ontour/','/vintage/'];
+var STOUR=['/studio/','/studio/fx/','/studio/hart/','/studio/beats/','/level7.html','/grooves/','/drumroom/','/ontour/','/vintage/'];
 
 /* ---------- voice ---------- */
 var muted=true;try{muted=localStorage.getItem('amadeusVoiceOn')!=='1';}catch(e){}
