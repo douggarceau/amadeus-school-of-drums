@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:15Z",
+ "updated": "2026-12-07T21:57Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -19,6 +19,12 @@
  "errors": {},
  "raw_count": 65,
  "items": [
+  {
+   "title": "Kevin Godley passes away",
+   "link": "https://en.beatit.tv/kevin-godley-passes-away/",
+   "source": "Beat It",
+   "date": "2026-12-07"
+  },
   {
    "title": "First-Ever Bio of Clyde Stubblefield: The Most Sampled Drummer in Music History Finally Gets His Story Told",
    "link": "https://www.drummingnewsnetwork.com/first-ever-bio-of-clyde-stubblefield-the-most-sampled-drummer-in-music-history-finally-gets-his-story-told/",
@@ -252,12 +258,6 @@
    "link": "https://www.musicradar.com/drums/electronic-drums/this-new-rack-trims-the-often-labour-intensive-task-of-setting-up-an-e-kit-by-a-fair-margin-roland-td-07kv2-review",
    "source": "MusicRadar",
    "date": "2026-11-02"
-  },
-  {
-   "title": "Roland TD-07KV2 Review",
-   "link": "https://thedrumninja.com/roland-td-07kv2-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-10-30"
   }
  ]
 }
