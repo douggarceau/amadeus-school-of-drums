@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-08T10:56Z",
+ "updated": "2026-12-08T23:34Z",
  "items": [
+  {
+   "id": "oRvOUOi1LAI",
+   "title": "Meinl Cymbals - Miguel Lamas Trio - \"Fusion 101\" - Meinl Drum Festival 2026",
+   "source": "Meinl",
+   "date": "2026-12-08",
+   "kind": "EVENT"
+  },
   {
    "id": "KY-Da9ZyOhs",
    "title": "Meinl Cymbals - Byzance & Pure Alloy Mixed Setup Demo by Richie Martinez",
@@ -42,13 +49,6 @@
    "source": "Gretsch",
    "date": "2026-12-02",
    "kind": "INTERVIEW"
-  },
-  {
-   "id": "nVdlSHWJTOk",
-   "title": "Meinl Cymbals - Xavier Ware - \"Ekhaya\" Meinl Drum Festival 2026",
-   "source": "Meinl",
-   "date": "2026-12-01",
-   "kind": "EVENT"
   },
   {
    "id": "RcR5pooWDjM",
@@ -131,10 +131,10 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCQrqvDs8hJhEBwHsgn3fieQ NAMM Coverage (0)",
+  "NAMM": "search UCWgbWGvYAjhPPVBg_93dUPA Namm Paikaii (0)",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
-  "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
-  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer",
+  "Percussive Arts Society skip UCiN_jn-y1jym-ecJt93PjyQ": "SuddenImpact",
+  "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
   "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
  }
 }
