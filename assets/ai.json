@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:58Z",
+ "updated": "2026-12-08T10:57Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -29,6 +29,14 @@
    "title": "YouTube demonetises AI music, with new detection tools to keep the \u201cfuture of music distinctly human\u201d",
    "link": "https://musictech.com/news/music/youtube-demonetises-ai-music-new-detection-tools/",
    "source": "MusicTech",
+   "date": "2026-12-07",
+   "kind": "PRODUCT",
+   "release": true
+  },
+  {
+   "title": "Migu Music Officially Launches Gen AI App 'MGC Music'",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Sb0hwNXNJY25HV29kN3VtRDE3czNIb1JoMlNLdXVMQUh2OTVkbXdmOWxMZmJndDFVbXNOb0xyQ1dEb1V2eWxyYXl2S041R3Bna0o4TmZ6bS1EVjZsWENfSFR0WjlrakxtR2R2SHBGaGs2dUpuOFJIN2plaHU?oc=5",
+   "source": "Digital Music News",
    "date": "2026-12-07",
    "kind": "PRODUCT",
    "release": true
@@ -114,14 +122,6 @@
    "release": false
   },
   {
-   "title": "Suno CEO Agrees With YouTube\u2019s Call to Cut Pay for Fully AI-Generated Songs: \u2018Demonetizing Low-Intent Music Is\u00a0Good\u2019",
-   "link": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
-   "source": "Billboard",
-   "date": "2026-12-07",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
    "source": "TechCrunch",
@@ -143,6 +143,14 @@
    "source": "NPR",
    "date": "2026-12-07",
    "kind": "PROBLEM",
+   "release": false
+  },
+  {
+   "title": "AI Music Generator Suno Is Fine With YouTube Demonetizing AI Songs",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHdtc1QzYjFreVFKQngzZGtMVkZkbmRvajJ6cDhvWGQwaWZzWVI3WW51TXhXV2tfMHNmNS14TDkwejEteGNBQnkwZ2YxcUlnT2IweFdOSktJLUhGanBRRFExY3RxRTBTQVVmT2NtbVVxR1FPY2Q1R0pKRmtnQy01cnFRX3p4YVBJYnMzNklqVTR3VXJQNnhnNENRZFduRmRCWFVZYXEyRmxYc1hzWXQyYks3bFFvWkc0TXc2Mmk3YXlOZTA?oc=5",
+   "source": "The Hollywood Reporter",
+   "date": "2026-12-07",
+   "kind": "NEWS",
    "release": false
   },
   {
@@ -178,18 +186,10 @@
    "release": false
   },
   {
-   "title": "Kenny Beats Challenges Suno CEO to a Fight",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkswbGNfRGJKd2VtWjEwSFFGVnBOdkNKbE1IV2dDOE4tWkUzWkhYdVlPT1lVZk9UZ2lwWDVpUURIeVZ3Y3BwN3VBLXJFMzZOdk5ZMTFHbnJld2piTGF4WnJDcXkxTVBOLVVNbjNzbFI0T3I5a3ZXT3d1M0J2dEhyaVVac3dZY2s2eGs0ZElQanhVZHA1blhIU3pWMUViZw?oc=5",
-   "source": "Yahoo",
+   "title": "YouTube Demonetizes Users' AI-Generated Music",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sUmVuWjVtRDNNY2F0X0ZXd0RSbkFVOU9uc01rM1dCSU5XUGhNYVRDTFRfWUx5ZzJDdjZyYTVEblJtYUJZUnpTOXJGOU8xWTFpVnE0TFBwaFdpSEY1V0VqM2RsdFdDOF9kTGN2VnVtdlVxVEhoOEQxeHZCaWQ?oc=5",
+   "source": "Gizmodo",
    "date": "2026-12-06",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "YouTube Demonetizes AI Music",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ObGdLS2x2U1NiUkt5UDUtT0RuUUVjQ1VuR3Uwb1pKU2RXeHdwUWhheldfZy1PYjMzakFHbnlUMGdZaXBGdWxnUE5uaVJ1Rmd0c21BRkNuYU5VTklNOEpjaTVvSjRBbFlLTXNNZ2NoTjg?oc=5",
-   "source": "Stereogum",
-   "date": "2026-12-05",
    "kind": "NEWS",
    "release": false
   }
@@ -199,6 +199,14 @@
    "title": "YouTube demonetises AI music, with new detection tools to keep the \u201cfuture of music distinctly human\u201d",
    "link": "https://musictech.com/news/music/youtube-demonetises-ai-music-new-detection-tools/",
    "source": "MusicTech",
+   "date": "2026-12-07",
+   "kind": "PRODUCT",
+   "release": true
+  },
+  {
+   "title": "Migu Music Officially Launches Gen AI App 'MGC Music'",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Sb0hwNXNJY25HV29kN3VtRDE3czNIb1JoMlNLdXVMQUh2OTVkbXdmOWxMZmJndDFVbXNOb0xyQ1dEb1V2eWxyYXl2S041R3Bna0o4TmZ6bS1EVjZsWENfSFR0WjlrakxtR2R2SHBGaGs2dUpuOFJIN2plaHU?oc=5",
+   "source": "Digital Music News",
    "date": "2026-12-07",
    "kind": "PRODUCT",
    "release": true
@@ -250,14 +258,6 @@
    "date": "2026-11-17",
    "kind": "PROBLEM",
    "release": true
-  },
-  {
-   "title": "Berlin company launches AI kick drum generator trained on its own audio dataset \u00b7 News \u27cb RA",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5UUGNhQ21LUUN5N3J4d0NPU0FZREJudGlLWmUwRTc3T1FYS090UDY3LV82SUFqU0JBUWdsRw?oc=5",
-   "source": "Resident Advisor",
-   "date": "2026-11-11",
-   "kind": "DRUMS",
-   "release": true
   }
  ],
  "log": {
@@ -271,7 +271,7 @@
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 1,
+  "Billboard www.billboard.com": 0,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 1,
@@ -279,9 +279,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 47,
-  "Google News Suno+OR+Udio": 30,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 23,
+  "Google News %22AI+music%22": 49,
+  "Google News Suno+OR+Udio": 31,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 21,
   "Google News %22AI%22+music+producer+plugin": 1,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 3,
