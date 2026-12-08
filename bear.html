@@ -769,5 +769,6 @@ var _rp0=refreshProgress;refreshProgress=function(){_rp0();updLG();var ns=docume
 (function(){var i=0;var m=/^#lesson-(\d+)$/.exec(location.hash||"");if(m)i=+m[1]-1;else{try{var s=localStorage.getItem("bearLab.cur");if(s!==null)i=+s;}catch(e){}}
  if(!(i>=0&&i<LESSONS.length))i=0;cur=i;buildNav();render();setMode("listen");frame();})();
 </script>
+<script src="/nav.js" data-home="/" defer></script>
 </body>
 </html>
