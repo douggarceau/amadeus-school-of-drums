@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:25Z",
+ "updated": "2026-12-10T03:04Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -17,12 +17,24 @@
   "MusicRadar (8)"
  ],
  "errors": {},
- "raw_count": 65,
+ "raw_count": 66,
  "items": [
   {
    "title": "Engineering Students Develop Adaptive Drum Pedals for Drummer With a Disability",
    "link": "https://www.drummingnewsnetwork.com/engineering-students-develop-adaptive-drum-pedals-for-drummer-with-a-disability/",
    "source": "Drumming News Network",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "El Estepario: \u201cYou are not playing to be better than anybody\u201d",
+   "link": "https://drummersreview.com/news/el-estepario-you-are-not-playing-to-be-better-than-anybody/",
+   "source": "Drummer's Review",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "The 2026 Drumeo Awards: Vote for Your Favorite Drummers & Win $20,000 in Prizes!",
+   "link": "https://www.drumeo.com/beat/2026-drumeo-awards/",
+   "source": "Drumeo",
    "date": "2026-12-09"
   },
   {
@@ -206,12 +218,6 @@
    "date": "2026-11-19"
   },
   {
-   "title": "RT Custom Drums: Looks To Kill. Sound To Match?",
-   "link": "https://drummersreview.com/news/rt-custom-drums-looks-to-kill-sound-to-match/",
-   "source": "Drummer's Review",
-   "date": "2026-11-13"
-  },
-  {
    "title": "Roger Taylor leaves Duran Duran",
    "link": "https://en.beatit.tv/roger-taylor-leaves-duran-duran/",
    "source": "Beat It",
@@ -252,12 +258,6 @@
    "link": "https://www.musicradar.com/artists/queens-of-the-stone-age-perfecth-",
    "source": "MusicRadar",
    "date": "2026-11-04"
-  },
-  {
-   "title": "\u201cThis new rack trims the often labour-intensive task of setting up an e-kit by a fair margin\u201d: Roland TD-07KV2 review",
-   "link": "https://www.musicradar.com/drums/electronic-drums/this-new-rack-trims-the-often-labour-intensive-task-of-setting-up-an-e-kit-by-a-fair-margin-roland-td-07kv2-review",
-   "source": "MusicRadar",
-   "date": "2026-11-02"
   }
  ]
 }
