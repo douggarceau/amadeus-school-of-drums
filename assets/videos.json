@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10T03:04Z",
+ "updated": "2026-12-10T19:44Z",
  "items": [
+  {
+   "id": "H9FOYahZtX0",
+   "title": "Deen Castronovo Leaves Journey & More - Drum Talk TV News Desk Report - December 10, 2026",
+   "source": "Drumtalk TV",
+   "date": "2026-12-10",
+   "kind": "TALK"
+  },
   {
    "id": "oRvOUOi1LAI",
    "title": "Meinl Cymbals - Miguel Lamas Trio - \"Fusion 101\" - Meinl Drum Festival 2026",
@@ -58,20 +65,6 @@
    "kind": "TALK"
   },
   {
-   "id": "ySBvRyjUYvU",
-   "title": "Drama Era Rehearsal Footage, Rick Wakeman's Silent Night & More Yesshift News Desk Edition 11/17/26",
-   "source": "Drumtalk TV",
-   "date": "2026-11-18",
-   "kind": "TALK"
-  },
-  {
-   "id": "yxpo1R2WI_4",
-   "title": "The SABIAN Podcast | S1E6: Billy Cobham on His Legendary Career, Miles Davis & Spectrum",
-   "source": "Sabian",
-   "date": "2026-11-17",
-   "kind": "TALK"
-  },
-  {
    "id": "pom6mHZhSe4",
    "title": "Pearl Export Series + Sabian Cymbal Pack",
    "source": "Pearl",
@@ -112,12 +105,19 @@
    "source": "Tama",
    "date": "2026-10-02",
    "kind": "DEMO"
+  },
+  {
+   "id": "yWToFFWz_bk",
+   "title": "Blake Richardson (BETWEEN THE BURIED AND ME) Soundcheck @Shibuya CYCLONE",
+   "source": "Tama",
+   "date": "2026-08-11",
+   "kind": "DEMO"
   }
  ],
  "log": {
   "DW Drums": "@DWDrums UC2OQnpI3N1yWsgFMSN_sekA dw drums (0)",
   "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (4)",
-  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (4)",
+  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (3)",
   "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
   "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
   "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
@@ -126,13 +126,15 @@
   "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (2)",
   "Sabian skip UCJbu6KNGcKK5KsVAxLoh2xA": "sabiancymbals",
   "Sabian skip UCNmSiKDIL1GKy71hbnSMUvQ": "SabianOfficial",
-  "Sabian": "search UCYMHPzMObdBSSjkhyk_P_nQ SABIAN Cymbals (1)",
+  "Sabian": "search UCjuev7t4qod8_9btvIxIOgw Sabian Cymbals (0)",
+  "Sabian skip UC7nv8pKAI5cANMCwF2XUWkA": "Sabian Cymbalholics",
+  "Sabian skip UCtbT4AYY_b7tUt4Nu57E-bQ": "Sabian Cymbal Fan",
+  "Sabian skip UCSeH5bRKvywcbCiPVv3BjsQ": "Zildjian Sabian",
   "Paiste": "UC1F5S6gl2-dTch-TZ2q4b9Q UC1F5S6gl2-dTch-TZ2q4b9Q Paiste Cymbals (1)",
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCvp7nLHT_oIKUX5t9YSa2oA NAMM Foundation (0)",
-  "NAMM skip UC9aMx0tacVOH6VrxyZrVzVQ": "Grupo Namm",
+  "NAMM": "search UCTv8tMyrYhWR29Zu2W-3hfg NAMM GENS (0)",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
   "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
   "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
