@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:24Z",
+ "updated": "2026-12-11T00:46Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -79,22 +79,6 @@
    "source": "Music Ally",
    "date": "2026-12-10",
    "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "K-pop music show defends awarding AI-generated song",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0d5VEhxbEJNR1o3VDJ6bEpDa0QwM3Ywc1FtZmVYRnhnam1kLVNJTXRtVjZQT0dQOWtTLTkzYWlLWnJ3bjU0VXMxbGdMQzZ4UWhCUTVYcDA5QlQ1ZDVzc1ptc0lwRllQVFpMdzFmbnlKNlBIS1JKbnRzOWJUaEswRVJmV0dvR3Z4MllB?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-10",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "$107 Million Lawsuit Claims Anthropic CEO Dario Amodei Authorized Pirated Music for AI Training",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVVrU0JKLVpqeEZhalZfZ2dzSmxIMmdJX3lKRXdZRnpobVhaQnFOZHNlYjhHTzdKeTJtZHlrQnpLbUgwYTE1dVZmcmFpRzRZc2ppTkpiRmRnTVZ3VDMxOTlPWnlzMTZfcFFSajU4aDcwYUlyMHk4elctUTVjTzQ3M2J0c1FzVVE1Y19hWmxkTEhILUFx?oc=5",
-   "source": "Yahoo",
-   "date": "2026-12-10",
-   "kind": "PROBLEM",
    "release": false
   },
   {
@@ -192,6 +176,22 @@
    "date": "2026-12-07",
    "kind": "PROBLEM",
    "release": false
+  },
+  {
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJDVlhzWUF5WEMzTzBIUTVRVllhX3VDNzJ0Mkt0R2RabjRXREtuQUxtVXRUNUxNZW5oTUFLeU5MdVJyYS1TWE02dExZSjRUNTRGM3JSeG5CbEpzRllvTEhJMzhCb1FLQWtaVWlQaTUwRWhMMzlEbmQ1VXljbUlQeW92Tnc?oc=5",
+   "source": "WIRED",
+   "date": "2026-12-06",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3pSa1YyVnhoaVQwOHppRUx0dVFKSlgzTkhHY19XdGVteWtnRjg4UU53RmJvX1dIV1RKOUF3dUNIeWQycXk4Y01SNDdYc05oVXZkSkpMTHhsUHVmVmhKMWJFVWFOVVplajh6NWh5dXhRUDVWbzJ2X2lKQldOb29sc2NWRmpMdGh2RWVKdE5XdF9ScTg?oc=5",
+   "source": "The Verge",
+   "date": "2026-12-06",
+   "kind": "NEWS",
+   "release": false
   }
  ],
  "releases": [
@@ -271,9 +271,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 52,
-  "Google News Suno+OR+Udio": 28,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 20,
+  "Google News %22AI+music%22": 51,
+  "Google News Suno+OR+Udio": 30,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 17,
   "Google News %22AI%22+music+producer+plugin": 1,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 3,
