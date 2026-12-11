@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-11T00:46Z",
+ "updated": "2026-12-11T20:55Z",
  "items": [
+  {
+   "id": "0OQaDMDE2gk",
+   "title": "Meinl Cymblas - Ramon Montagner - \"Entretantos e Finalmentes\" - Meinl Drum Festival 2026",
+   "source": "Meinl",
+   "date": "2026-12-11",
+   "kind": "EVENT"
+  },
+  {
+   "id": "RCwIPo1bjg8",
+   "title": "DTVs Drumming Injury Talk: Analyzing Posture2 !",
+   "source": "Drumtalk TV",
+   "date": "2026-12-11",
+   "kind": "TALK"
+  },
   {
    "id": "H9FOYahZtX0",
    "title": "Deen Castronovo Leaves Journey & More - Drum Talk TV News Desk Report - December 10, 2026",
    "source": "Drumtalk TV",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "kind": "TALK"
   },
   {
@@ -37,13 +51,6 @@
    "kind": "DEMO"
   },
   {
-   "id": "sY494hxQRo0",
-   "title": "Meinl Cymbals - Matt Garstka - Solo #2 Meinl Drum Festival 2026",
-   "source": "Meinl",
-   "date": "2026-12-04",
-   "kind": "EVENT"
-  },
-  {
    "id": "Oy7krWL0acs",
    "title": "Ellis Gates plays FESTIVAL DE RITMO by Dave Weckl live @ The UK Drum Show 2026",
    "source": "Gretsch",
@@ -56,13 +63,6 @@
    "source": "Gretsch",
    "date": "2026-12-02",
    "kind": "INTERVIEW"
-  },
-  {
-   "id": "RcR5pooWDjM",
-   "title": "Drum Talk TV News Desk Report - November 20, 2026",
-   "source": "Drumtalk TV",
-   "date": "2026-11-21",
-   "kind": "TALK"
   },
   {
    "id": "pom6mHZhSe4",
@@ -117,7 +117,7 @@
  "log": {
   "DW Drums": "@DWDrums UC2OQnpI3N1yWsgFMSN_sekA dw drums (0)",
   "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (4)",
-  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (3)",
+  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (4)",
   "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
   "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
   "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
@@ -129,16 +129,13 @@
   "Sabian": "search UCjuev7t4qod8_9btvIxIOgw Sabian Cymbals (0)",
   "Sabian skip UC7nv8pKAI5cANMCwF2XUWkA": "Sabian Cymbalholics",
   "Sabian skip UCtbT4AYY_b7tUt4Nu57E-bQ": "Sabian Cymbal Fan",
-  "Sabian skip UCSeH5bRKvywcbCiPVv3BjsQ": "Zildjian Sabian",
   "Paiste": "UC1F5S6gl2-dTch-TZ2q4b9Q UC1F5S6gl2-dTch-TZ2q4b9Q Paiste Cymbals (1)",
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (1)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCvp7nLHT_oIKUX5t9YSa2oA NAMM Foundation (0)",
-  "NAMM skip UCxACdc7GLM33Fdxf0NruP7g": " @namm",
-  "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
-  "Percussive Arts Society skip UC02Dbuv0mWAnAlh4DTmJSXQ": "Michael C. Garcia",
-  "Percussive Arts Society skip UCXcie4leLm1PJqr040u42Pw": "Fahad Malick",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
+  "NAMM": "search UCU4GgYjoFvgrgWaIGIluyjA NAMM (0)",
+  "NAMM skip UCWz6-wAsil6ZgEnoNI4ujng": "Tiprajwk Namm",
+  "NAMM skip UC9aMx0tacVOH6VrxyZrVzVQ": "Grupo Namm",
+  "Percussive Arts Society": "@PercussiveArtsSociety UCuYb7irDBJx-ep94c9b2qMw Percussive Arts Society (0)"
  }
 }

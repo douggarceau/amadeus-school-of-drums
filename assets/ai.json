@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:46Z",
+ "updated": "2026-12-11T20:55Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -10,11 +10,11 @@
    "release": false
   },
   {
-   "title": "Berlin company launches AI kick drum generator trained on its own audio dataset \u00b7 News \u27cb RA",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5UUGNhQ21LUUN5N3J4d0NPU0FZREJudGlLWmUwRTc3T1FYS090UDY3LV82SUFqU0JBUWdsRw?oc=5",
-   "source": "Resident Advisor",
-   "date": "2026-11-11",
-   "kind": "DRUMS",
+   "title": "China Mobile\u2019s Migu Music launches AI model for Chinese \u2018Guofeng\u2019 music, says it beats Google\u2019s Lyria",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlZDM2xkUHEtMGs5WTVPd3JTV05DVkVYV3NITlg1c2xYV1lqdnZmeUZFTmxNQzBrR3ZOTWh1azF6VWV3bTFHVEJzVVlZbkpaY0pBbFpvTWRPa1hMUTJsS3ZnZHQtOUJPRXFVRW1veXVSbGVHb1BlVjVmQ2M0Tk9uMDVHWUpOS1kzbnQ2aDdrUExWUFRCaGRGWmkwS01jWE9MMWpHUjQ0a2xqRG5LNVp2WUVCNTFGMUh5QkNONndLQXhsam9VNUNZdS16NTg3YVNfU2c?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-08",
+   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -58,10 +58,58 @@
    "release": false
   },
   {
-   "title": "LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances",
-   "link": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-10",
+   "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+   "link": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
+   "source": "MusicTech",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "TikTok trends for 2027: lore, appointment drops and anti-slop AI",
+   "link": "https://musically.com/2026/12/11/tiktok-trends-for-2027-lore-appointment-drops-and-anti-slop-ai/",
+   "source": "Music Ally",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Landr opens up \u2018Fair Trade AI\u2019 to artists on other distributors",
+   "link": "https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/",
+   "source": "Music Ally",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "What does the Getty Images / Stability AI ruling mean for music?",
+   "link": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+   "source": "Music Ally",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Google plans to turn search into AI agent",
+   "link": "https://musically.com/2026/12/11/google-plans-to-turn-search-into-ai-agent/",
+   "source": "Music Ally",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "15 Questions for the Music Business in 2027: AI, Live Nation, Drake v. UMG & More",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHNEX3Q1U2lHNUJBd1o5Q2ttVGhpeTA4QXdOMjM5cmtudHZBWjRUY3BTenpVRHgyUjl1Y0VYRmtXTWRnZlUtTEcybXg3YjNvenM3UU5MdkxjTU4xbTdZU3RXS2loRXJ6ZC0zb1JTdGlBaHlXUkpsNnEyUjlDaXRYZ3RwNDlRS0VhMG9J?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "BeatBread Brings On Advisors From Meta, Suno",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9icWtrNE12LU1TTWlrSTRITGMzUXN2V1VVTDRYYzJiRU1sRmZ1TU03ZVFWYS01aEFPenNpc3EzTlVlU1RQcVg4bWhVdVNpY09MRXg1dUZzOUZyb184OFhyZ01mV01aSWs5SGZZZlNjLUVxZw?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
   },
@@ -75,10 +123,26 @@
   },
   {
    "title": "How are distributors tackling AI music? We asked three to find out",
-   "link": "https://musically.com/2026/12/10/how-are-distributors-tackling-ai-music-we-asked-three-to-find-out/",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczZqVU1hWmNnZHZFMFA5em9tbDFGcUh0dzZFWDZ1ZDRHbzU5cXI0dkU0OVlRZG5VLVM3Uk92SmdRa2F5Q3NHWF9DSFRVQXgtZzI4NFFIOGx2cDBxMkxHYnZ1QTJVTGtIMGtFeWtnLVY0d2p4Qmg2SmFiTGt4TFgzUE1fN2hwOTUxZ3d2bHRTbnpxSzhONHZYUUpGWkVMSDhE?oc=5",
    "source": "Music Ally",
    "date": "2026-12-10",
    "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "The Importance Of Trust: Why Artists Deserve Better Than AI Copyright Shortcuts",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzRhRldXdVRSajItOU5lWlpEdVNrcThBb2EtbE01MDdZMjY2bktEbjh6ZzE1bXlkRHd0MENqSGQ3ZGY0Y2FHbnJGalpEbVZkQ2tUcXE3V1JLWlV0emZiNHBKYWV0WnlGZGJQRzFNa21PYzd6dTg1Zlg1bTB3NUQwSEhhMHNYbVZEbWlHek45dWhlcHZfNHFrcnVYZWt6MDJwaGhrbWp3?oc=5",
+   "source": "Hypebot",
+   "date": "2026-12-10",
+   "kind": "PROBLEM",
+   "release": false
+  },
+  {
+   "title": "$107 Million Lawsuit Claims Anthropic CEO Dario Amodei Authorized Pirated Music for AI Training",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVVrU0JKLVpqeEZhalZfZ2dzSmxIMmdJX3lKRXdZRnpobVhaQnFOZHNlYjhHTzdKeTJtZHlrQnpLbUgwYTE1dVZmcmFpRzRZc2ppTkpiRmRnTVZ3VDMxOTlPWnlzMTZfcFFSajU4aDcwYUlyMHk4elctUTVjTzQ3M2J0c1FzVVE1Y19hWmxkTEhILUFx?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-10",
+   "kind": "PROBLEM",
    "release": false
   },
   {
@@ -86,22 +150,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42dk8wcHkzYVNFQlVUbFdyRWhaOG04YktpaEFPMXYyc0xyOEp2bmlIVkkyc2lJSDR5YzZJbF9GSU0wM1dJWGVXb1E4Z3dGeXdoSUtIWG1aRkYtQmpTLXJYVHpPZW1ZMFlIb3dTN2NPc2ktQzZudWxJ?oc=5",
    "source": "Digital Music News",
    "date": "2026-12-09",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "BeatBread Brings On Advisors From Meta, Suno",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9icWtrNE12LU1TTWlrSTRITGMzUXN2V1VVTDRYYzJiRU1sRmZ1TU03ZVFWYS01aEFPenNpc3EzTlVlU1RQcVg4bWhVdVNpY09MRXg1dUZzOUZyb184OFhyZ01mV01aSWs5SGZZZlNjLUVxZw?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-09",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Now YouTube have demonetised AI music too",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXpOUEV2WDlaTEpibDdPN1pZSXJCQmh1R2wtN0ZfQmZmVE9LZ0tmTXVuMkcycTBVV0Q3UTQ0TWxkeTFGdkxRTm5XcnNHdU92QkpWMFRSWk1vRTRSeGd2MlpseWg3cFhqZjV2aWxFcXhQaEVUMVdOMlNpOC1GMzdrQ1NiSHFjSFk?oc=5",
-   "source": "NME",
-   "date": "2026-12-08",
    "kind": "NEWS",
    "release": false
   },
@@ -144,54 +192,6 @@
    "date": "2026-12-07",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "YouTube cuts subscription payouts for fully AI-generated songs",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRkhtYVVIcE1YNGRINFBMdFVTNDF6T1JwZTVnQjNDYURSQ1poR2N5RzVPV0U0N3NDZUtmeUQwcnZzTlBsNDFacGRVLWJlMjNxRzgxdXBZZW5WRWh0RUJMcUd1REo0VzNzSktNQmk1NkpqME50cmo1Sk5sU002QmM4U2Jn?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-07",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "YouTube Cuts AI Music Royalties, Adds Voice Clone Detector",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdjI1eFVvNUdyeU1mRTRxdmtRQlJDaUsydzN0NkVUWGs2Q0NZUVc2UzhBVGZTOGpnY19FQjhOSGJPWmg5TlFNbDVYbVZiZ2gwSEZDYmVwaU51NGcwRl9nTU43d1pabUVBcHdxZUVqOXFFT2lSakludWlBT1R3eWo1TlNsc25ldHl6R2c?oc=5",
-   "source": "Hypebot",
-   "date": "2026-12-07",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
-   "title": "Leaked Label Report Exposes Unlabeled AI Music on Streamers",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYkdqaEM3NlI0S1BhdER1c0NNNVFhOF9ONHlkM2VGRkpRVTlrclJ0Qk43bFFySGpqSW1HOU41ZXlxRVNZQ1I4YkRtV0FXSGpzMXhLRnpjdWhJTDhtNmdxVVdJUHpfNzc3LWpGVzRiS1JOMTMyX0lZNUNlOHktZnlRRlhHYmdVX1NodjhpXw?oc=5",
-   "source": "Hypebot",
-   "date": "2026-12-07",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song\u2019s chorus from a prompt naming only him",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNm1PZ0VFcWZKRUVnMnU5QnFtX09SdENPTTlwWGZQYVdDVV9zbk4tbU1SaFI4eG56cjZxLXB2SHNfMnB6enRlSkFqbnZYOWYzXzREQ1NvcEpfSEJVazE1ZnRYbHFDd1VsX19WX1Z4OWZRdWM1VDZYM0tfNERlckpsa2RmdWF0eWdVa2p1MkVwQS1GZVBhTTZjVlhfZVVRd0RzRnEwZnU5dFVsOXAwbjlaOXVmc2s3ckExdldYNjNMZTY4M0dONGRSUGJEUDM2REhPVWxvVDNwOXJlYzVSOXFOWS00TQ?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-07",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
-   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJDVlhzWUF5WEMzTzBIUTVRVllhX3VDNzJ0Mkt0R2RabjRXREtuQUxtVXRUNUxNZW5oTUFLeU5MdVJyYS1TWE02dExZSjRUNTRGM3JSeG5CbEpzRllvTEhJMzhCb1FLQWtaVWlQaTUwRWhMMzlEbmQ1VXljbUlQeW92Tnc?oc=5",
-   "source": "WIRED",
-   "date": "2026-12-06",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "YouTube is demonetizing AI music",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3pSa1YyVnhoaVQwOHppRUx0dVFKSlgzTkhHY19XdGVteWtnRjg4UU53RmJvX1dIV1RKOUF3dUNIeWQycXk4Y01SNDdYc05oVXZkSkpMTHhsUHVmVmhKMWJFVWFOVVplajh6NWh5dXhRUDVWbzJ2X2lKQldOb29sc2NWRmpMdGh2RWVKdE5XdF9ScTg?oc=5",
-   "source": "The Verge",
-   "date": "2026-12-06",
-   "kind": "NEWS",
-   "release": false
   }
  ],
  "releases": [
@@ -201,6 +201,14 @@
    "source": "Rekkerd",
    "date": "2026-12-10",
    "kind": "NEWS",
+   "release": true
+  },
+  {
+   "title": "China Mobile\u2019s Migu Music launches AI model for Chinese \u2018Guofeng\u2019 music, says it beats Google\u2019s Lyria",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlZDM2xkUHEtMGs5WTVPd3JTV05DVkVYV3NITlg1c2xYV1lqdnZmeUZFTmxNQzBrR3ZOTWh1azF6VWV3bTFHVEJzVVlZbkpaY0pBbFpvTWRPa1hMUTJsS3ZnZHQtOUJPRXFVRW1veXVSbGVHb1BlVjVmQ2M0Tk9uMDVHWUpOS1kzbnQ2aDdrUExWUFRCaGRGWmkwS01jWE9MMWpHUjQ0a2xqRG5LNVp2WUVCNTFGMUh5QkNONndLQXhsam9VNUNZdS16NTg3YVNfU2c?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-08",
+   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -220,6 +228,14 @@
    "release": true
   },
   {
+   "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGw1VldnUDJQNG0ySjFDa3RRWmpxMGNWOTdkZnI0ZnpVSGllTjAycGNBR2dFUlRjNHZfNnpFQjJTZ2xXb3FzM1U1RVh5X2JNUndhcWpmR3dRcTVYUGV6U2xtUDNBbDlrVHJJaFhRTWpseVUyRll4M2NfUWZ3V2V0NkNfNG13LWttTklfekZ5eHI1b3VWbEFGRGFLRQ?oc=5",
+   "source": "Variety",
+   "date": "2026-11-30",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
    "title": "Deezer/Ipsos survey reveals 1 in 2 users now have AI music in their playlists",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUF6dE42NjR4RlRiaEtyd0hZZ2Q2THlTQ0VsLW0xcWVlQS1xUkk2UmVPSENoUHFqRmczWE1oamsxbGV1QjNrM0VwVUtxRXFJcXVKU2JXR0lYYnJyWklFU0lHWEJGYy1waFg4N01INGZ0NkRVNlN1bzcwa3hVZ09oemVIYk94VURscXNUTld6OGJ2MmhFUGVNZTZpNENiLW1OXzVKX0hzd1VwRk9kWGRHTjF2eFAwdG1fYVZybWxXWl8?oc=5",
    "source": "Music Week",
@@ -234,22 +250,6 @@
    "date": "2026-11-17",
    "kind": "PRODUCT",
    "release": true
-  },
-  {
-   "title": "Suno launches AI music video tool built on model from MiniMax \u2013 the Chinese AI firm being sued by Disney and other Hollywood studios",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlZDVGtRcmIxb0c5b0llVEFVUFB2ajVnVmowTjNuMGF2WWlkUXdKdTA3TUlpNldvTzEtVUt3YUY3RUFLRDl2RHJmSk96V3hCZkRBX2QyR2dVcGlsT1UzTHRIX2E5RGJSdmh2b2EtYl9kdktqeDU2clluUFAxbzhZVFFqNWRnekY1ZUx2YXJiNklNWkctNVRsTHllMnNJdWUzbEZkSGRWNmg2d2FPNm5sN1JUbWZSNkJPaHV4WkhBQUgyVzdIRzhPNlZJeDlMbzc4RGN3aGd1VmJRXzNaTkRneGVRT1NWVWYzTzNsRlN3d29aRkJuQi1sMTFpT2NZMXM?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-11-17",
-   "kind": "PROBLEM",
-   "release": true
-  },
-  {
-   "title": "Berlin company launches AI kick drum generator trained on its own audio dataset \u00b7 News \u27cb RA",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5UUGNhQ21LUUN5N3J4d0NPU0FZREJudGlLWmUwRTc3T1FYS090UDY3LV82SUFqU0JBUWdsRw?oc=5",
-   "source": "Resident Advisor",
-   "date": "2026-11-11",
-   "kind": "DRUMS",
-   "release": true
   }
  ],
  "log": {
@@ -258,9 +258,9 @@
   "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
-  "MusicTech musictech.com": 1,
+  "MusicTech musictech.com": 2,
   "Rekkerd rekkerd.org": 1,
-  "Music Ally musically.com": 1,
+  "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
   "Billboard www.billboard.com": 0,
@@ -271,11 +271,11 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 51,
-  "Google News Suno+OR+Udio": 30,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 17,
-  "Google News %22AI%22+music+producer+plugin": 1,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
+  "Google News %22AI+music%22": 54,
+  "Google News Suno+OR+Udio": 31,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
+  "Google News %22AI%22+music+producer+plugin": 0,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 3,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
