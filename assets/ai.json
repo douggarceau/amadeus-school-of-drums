@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:30Z",
+ "updated": "2026-12-12T16:25Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -146,6 +146,22 @@
    "release": false
   },
   {
+   "title": "Now YouTube have demonetised AI music too",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXpOUEV2WDlaTEpibDdPN1pZSXJCQmh1R2wtN0ZfQmZmVE9LZ0tmTXVuMkcycTBVV0Q3UTQ0TWxkeTFGdkxRTm5XcnNHdU92QkpWMFRSWk1vRTRSeGd2MlpseWg3cFhqZjV2aWxFcXhQaEVUMVdOMlNpOC1GMzdrQ1NiSHFjSFk?oc=5",
+   "source": "NME",
+   "date": "2026-12-08",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Carl Craig joins musicians' class-action lawsuit against Suno \u00b7 News \u27cb RA",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5oRHQ5RWIwVW42cGlGUDZTeWJHajk1cGV3aGw0TFBKVThCeHVNaTYwNUZmak9CTGlOVVNTeQ?oc=5",
+   "source": "Resident Advisor",
+   "date": "2026-12-08",
+   "kind": "PROBLEM",
+   "release": false
+  },
+  {
    "title": "After fighting for independent music careers, they face another obstacle: AI copycats",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1hQczYzU2RQejlFbE13czFTc2UtWm4tUkc4QWRrVTZzVkFNbzhMT0h1bmNOQTVpRU1NQ3A1TWZuQkttT01ockZveF9fVndDOEt5b2J5MEdqYi16V0RRR1BhcHRraEtwNlp2U3hneUVPNVhBVkRBU014aXJiUU1GdDh6LTN4M3R6dFpzTjRMbU5kWVQwR1RySElUdDliMkJYdlp4RjU4Z1Y3UDJNYkdidjkzNVlaTEFxR0FPc0gzekRmbEhaVmc?oc=5",
    "source": "NPR",
@@ -173,22 +189,6 @@
    "title": "Plot twist: Suno backs YouTube move to demonetize 100% AI music",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmFleEpubXM0WXI1Z0xRUE94bDlMOWxsWFZiX3Zqcm45Rmo4UVVxbndtUzluMGhPUk1YaGNmQnBCc1hwS2pZRl9VNmJacmRNU243bi1wM3N2T1ZxRXFlQ05rOEpJSVVJOXkzS2g3VjVVSnlWOTczdk94N0pVQkd1SG82cUp5cFMtSWpoRU40ZkMtYUN3NmEyNWtSVFFLLXo2bmRv?oc=5",
    "source": "Music Business Worldwide",
-   "date": "2026-12-07",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNREJPZU05cjNLcndwTEJUMWJhTVdpWl84bnpHYnRCX0FYYU96SW5HZlE0RjhJWWo0T1pWbUlHSC1KNnQ4VzIyNnpkYVk1MXhQclhFLU0tdDh0ZExKTW5BbmdMR3lDSWJseWN0dFVldnNIdS0zaHBfeHlwc29zYUh0ekhkNk5BWC1hYVYyOUZtaFd2MWdFZnh1YUplLTEzTVM0MmVzcHV1RG84QQ?oc=5",
-   "source": "TechCrunch",
-   "date": "2026-12-07",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "YouTube is barring fully-AI music from its subscription payouts",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1dra2R1RWdYdDFsc1l1U2JOd3JJRVlIYnJveFBvdTFiVTR1ZjRISzdmcHQ0cmxqWUxUMEZSVjBDY01qSEUtSmdpM3NabndBVnF6N1N6c0tyV1FINlFGS215ZEpNT1gyQUJNNHg2UHZZSExJWDdnWWhWSXNEc2tSZUNuM1ZjYlJPZ1VhVnRvaWVzSnRQR2hPM2l1VnVoZw?oc=5",
-   "source": "Music Ally",
    "date": "2026-12-07",
    "kind": "NEWS",
    "release": false
@@ -263,9 +263,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 52,
+  "Google News %22AI+music%22": 53,
   "Google News Suno+OR+Udio": 31,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 22,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 23,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 3,
