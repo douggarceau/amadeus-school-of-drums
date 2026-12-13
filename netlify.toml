@@ -1,6 +1,9 @@
 [build]
+  ignore = "exit 0"
+  command = "exit 1"
   publish = "."
 [[redirects]]
 from = "/success"
 to = "/thank-you.html"
 status = 200
+

@@ -1,18 +1,10 @@
-name: Drum news
+name: Distribution suspended
 on:
-  schedule:
-    - cron: "17 */4 * * *"
-  workflow_dispatch:
-  push:
-    paths:
-      - tools/fetch_news.py
-      - tools/fetch_videos.py
-      - tools/fetch_ai.py
-      - .github/workflows/drum-news.yml
-permissions:
-  contents: write
+  workflow_dispatch: {}
+permissions: {}
 jobs:
   fetch:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,3 +22,4 @@ jobs:
           git config user.email "drum-news-bot@users.noreply.github.com"
           for f in assets/news.json assets/videos.json assets/ai.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || (git commit -m "Update drum industry news" && git pull --rebase && git push)
+
