@@ -1,24 +1,31 @@
 {
- "updated": "2026-12-13T00:50Z",
+ "updated": "2026-12-13T04:27Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
   "Drummer's Review (8)",
-  "Beat It (8)",
   "Drumeo (8)",
   "Sick Drummer Magazine (8)",
   "The UK Drum Show (8)",
   "Drummerworld (8)",
   "Scott K Fish (5)",
-  "The Drum Ninja (8)",
   "Electronic Drum Advisor (8)",
   "drum-tec (8)",
   "The Drummer's Journal (8)",
   "MusicRadar (8)"
  ],
- "errors": {},
- "raw_count": 66,
+ "errors": {
+  "Beat It": "HTTP Error 502: Bad Gateway",
+  "The Drum Ninja": "mismatched tag: line 93, column 2"
+ },
+ "raw_count": 50,
  "items": [
+  {
+   "title": "Former AC/DC Drummer Chris Slade Retires After More Than Six Decades Behind the Kit",
+   "link": "https://www.drummingnewsnetwork.com/former-ac-dc-drummer-chris-slade-retires-after-more-than-six-decades-behind-the-kit/",
+   "source": "Drumming News Network",
+   "date": "2026-12-13"
+  },
   {
    "title": "Rush at Desert Diamond Arena in Glendale, AZ on December 1 and 3",
    "link": "https://www.moderndrummer.com/2026/12/rush-at-desert-diamond-arena-in-glendale-az-on-december-1-and-3/",
@@ -41,12 +48,6 @@
    "title": "Drummer Kayvon Gordon\u2019s Journey From Detroit to the International Jazz Stage",
    "link": "https://www.drummingnewsnetwork.com/drummer-kayvon-gordons-journey-from-detroit-to-the-international-jazz-stage/",
    "source": "Drumming News Network",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Tama Superstar Classic Indigo Bintangor Burst Finish",
-   "link": "https://en.beatit.tv/tama-superstar-classic-indigo-bintangor-burst-finish/",
-   "source": "Beat It",
    "date": "2026-12-11"
   },
   {
@@ -80,12 +81,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Kevin Godley passes away",
-   "link": "https://en.beatit.tv/kevin-godley-passes-away/",
-   "source": "Beat It",
-   "date": "2026-12-07"
-  },
-  {
    "title": "First-Ever Bio of Clyde Stubblefield: The Most Sampled Drummer in Music History Finally Gets His Story Told",
    "link": "https://www.drummingnewsnetwork.com/first-ever-bio-of-clyde-stubblefield-the-most-sampled-drummer-in-music-history-finally-gets-his-story-told/",
    "source": "Drumming News Network",
@@ -95,12 +90,6 @@
    "title": "Larry Mullen Jr. Spotted Playing Noble & Cooley Drums During Recent U2 Performances",
    "link": "https://www.drummingnewsnetwork.com/larry-mullen-jr-spotted-playing-noble-cooley-drums-during-recent-u2-performances/",
    "source": "Drumming News Network",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Micha\u0142 Andrzejczyk (Vader) joins Meinl Cymbals family",
-   "link": "https://en.beatit.tv/michal-andrzejczyk-vader-joins-meinl-cymbals-family/",
-   "source": "Beat It",
    "date": "2026-12-05"
   },
   {
@@ -116,52 +105,10 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Brann Dailor hospitalized",
-   "link": "https://en.beatit.tv/brann-dailor-hospitalized/",
-   "source": "Beat It",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "GroovePilot Launches on Android, Bringing Song Organization, Practice, and Performance Tools Together for Drummers",
-   "link": "https://www.drummingnewsnetwork.com/groovepilot-launches-on-android-bringing-song-organization-practice-and-performance-tools-together-for-drummers/",
-   "source": "Drumming News Network",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "New drum kits from Rogers",
-   "link": "https://en.beatit.tv/new-drum-kits-from-rogers/",
-   "source": "Beat It",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Meinl Chris Coleman Cymbal Set Review",
-   "link": "https://thedrumninja.com/meinl-chris-coleman-cymbal-set-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Gretsch Catalina EVO Review",
-   "link": "https://thedrumninja.com/gretsch-catalina-evo-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-12-02"
-  },
-  {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno",
    "link": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
    "source": "MusicRadar",
    "date": "2026-12-01"
-  },
-  {
-   "title": "BeatIt Report: Silesia Drum Festival 2026",
-   "link": "https://en.beatit.tv/beatit-report-silesia-drum-festival-2026/",
-   "source": "Beat It",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Starlight Drum Transcription",
-   "link": "https://thedrumninja.com/starlight-drum-transcription/",
-   "source": "The Drum Ninja",
-   "date": "2026-11-30"
   },
   {
    "title": "\u201cPunches well above its weight\u201d: Millenium Drums MPS-1500 Hybrid X review",
@@ -188,12 +135,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "Money Drum Transcription",
-   "link": "https://thedrumninja.com/money-drum-transcription/",
-   "source": "The Drum Ninja",
-   "date": "2026-11-27"
-  },
-  {
    "title": "Got GAS? The 7 key stages of Gear Acquisition Syndrome",
    "link": "https://www.musicradar.com/guitars/got-gas-the-7-key-stages-of-gear-acquisition-syndrome",
    "source": "MusicRadar",
@@ -212,21 +153,9 @@
    "date": "2026-11-23"
   },
   {
-   "title": "Dorothea Taylor signature snare drum",
-   "link": "https://en.beatit.tv/dorothea-taylor-signature-snare-drum/",
-   "source": "Beat It",
-   "date": "2026-11-23"
-  },
-  {
    "title": "Tamburo Launches the Dorothea Taylor Signature Snare",
    "link": "https://drummersreview.com/news/tamburo-launches-the-dorothea-taylor-signature-snare/",
    "source": "Drummer's Review",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "John Tempesta has left The Cult",
-   "link": "https://en.beatit.tv/john-tempesta-has-left-the-cult/",
-   "source": "Beat It",
    "date": "2026-11-19"
   },
   {
@@ -258,6 +187,78 @@
    "link": "https://www.moderndrummer.com/2026/11/mana-celebrates-40-years-with-global-youtube-premiere-of-vivir-sin-aire-tour-live-from-red-rocks/",
    "source": "Modern Drummer",
    "date": "2026-11-06"
+  },
+  {
+   "title": "Troy Van Leeuwen and Jon Theodore on learning to love mistakes and the making of QOTSA\u2019s Perfecth album",
+   "link": "https://www.musicradar.com/artists/queens-of-the-stone-age-perfecth-",
+   "source": "MusicRadar",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "\u201cThis new rack trims the often labour-intensive task of setting up an e-kit by a fair margin\u201d: Roland TD-07KV2 review",
+   "link": "https://www.musicradar.com/drums/electronic-drums/this-new-rack-trims-the-often-labour-intensive-task-of-setting-up-an-e-kit-by-a-fair-margin-roland-td-07kv2-review",
+   "source": "MusicRadar",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "\u201cTicks all the right boxes for budding drummers\u201d: Roland TD-07DMK2 review",
+   "link": "https://www.musicradar.com/drums/electronic-drums/roland-td-07dmk2-review",
+   "source": "MusicRadar",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "\u201cLess time navigating technology, more time playing drums\u201d: Gretsch launch new electronic drum kit",
+   "link": "https://www.musicradar.com/drums/electronic-drums/less-time-navigating-technology-and-more-time-doing-what-they-love-playing-drums-gretschs-first-electronic-drum-kit-revealed",
+   "source": "MusicRadar",
+   "date": "2026-10-22"
+  },
+  {
+   "title": "Roland Updates the Popular TD-07 Series V-Drums Lineup",
+   "link": "https://theukdrumshow.com/product-news/roland-updates-the-popular-td-07-series-v-drums-lineup/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-16"
+  },
+  {
+   "title": "The 6 Best Room Mics for Drums of 2026",
+   "link": "https://www.electronicdrumadvisor.com/best-room-mics-for-drums/",
+   "source": "Electronic Drum Advisor",
+   "date": "2026-10-15"
+  },
+  {
+   "title": "Medeli to make debut at The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/medeli-to-make-debut-at-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "150 Only: Drumeo \u00d7 SABIAN Bundle Lands at The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/150-only-drumeo-x-sabian-bundle-lands-at-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-07"
+  },
+  {
+   "title": "SWISS DRUM WORLD IS COMING TO THE UK DRUM SHOW 2026!",
+   "link": "https://theukdrumshow.com/show-news/swiss-drum-world-is-coming-to-the-uk-drum-show-2026/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "CJ HOKDAL: From \u201cThat Swedish Drummer\u201d to The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/cj-hokdal-from-that-swedish-drummer-to-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "Ohana Festival",
+   "link": "https://www.moderndrummer.com/2026/10/ohana-festival/",
+   "source": "Modern Drummer",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "LOUISE BARTLE | From Bedroom Drummer to Bloc Party",
+   "link": "https://theukdrumshow.com/show-news/louise-bartle-from-bedroom-drummer-to-bloc-party/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-01"
   }
  ]
 }
