@@ -8,6 +8,7 @@
   var css = '#dgNav{display:flex;gap:8px;align-items:center;padding:6px 12px;background:#0a1428;border-bottom:1px solid rgba(243,233,210,.25);font:700 12px/1.2 "Libre Franklin",system-ui,-apple-system,sans-serif;position:relative;z-index:2147483000}' +
     '#dgNav.fx{position:fixed;top:8px;left:8px;border:1px solid rgba(243,233,210,.35);border-radius:999px;padding:4px 6px}' +
     '#dgNav a{display:inline-block;padding:4px 12px;border:1px solid rgba(243,233,210,.75);border-radius:999px;color:#F3E9D2;text-decoration:none;letter-spacing:.04em;white-space:nowrap}' +
+    '#dgNav{flex-wrap:wrap}#dgNav .sup27{font:500 12px/1.4 "Libre Franklin",system-ui,sans-serif;color:rgba(243,233,210,.82);letter-spacing:.03em;margin-left:6px}#dgNav .sup27 a.t{display:inline;padding:0;border:0;border-radius:0;color:#F3E9D2;text-decoration:underline;text-underline-offset:2px;letter-spacing:.03em;white-space:normal}#dgNav .sup27 a.t:hover{background:none;color:#fff}#dgNav.fx .sup27{display:none}' +
     '#dgNav a:hover{background:#F3E9D2;color:#0a1428}@media print{#dgNav{display:none}}';
   function run(){
     if (document.getElementById('dgNav')) return;
@@ -17,6 +18,7 @@
     if (!atSecHome && (cfg || secHome !== '/')) h += '<a href="' + secHome + '">← Home</a>';
     h += '<a href="https://douggarceau.com/">DougGarceau.com</a>';
     h += '<a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher: Island News Media</a>';
+    h += '<span class="sup27">Support independent media. <a class="t" href="/support.html#advertise">Contact us about advertising</a> or <a class="t" href="https://donate.stripe.com/eVq28s4nr6fn32K0i42cg00" target="_blank" rel="noopener">please donate here</a>.</span>';
     n.innerHTML = h;
     var b = document.body, cs = getComputedStyle(b), hs = getComputedStyle(document.documentElement);
     if (cs.overflow === 'hidden' || hs.overflow === 'hidden' || cs.position === 'fixed') n.className = 'fx';
