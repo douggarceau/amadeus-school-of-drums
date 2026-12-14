@@ -1,4 +1,4 @@
-/* Site-wide "Home" and "DougGarceau.com" links at the top of every page (owner's rule, Dec 8, 2026). */
+/* Site-wide "Home", "DougGarceau.com" and "Contact the Publisher" links at the top of every page (owner's rule, Dec 8, 2026). */
 (function(){
   if (window.__dgNav) return; window.__dgNav = 1;
   var p = location.pathname, seg = p.split('/').filter(Boolean)[0] || '';
@@ -16,6 +16,7 @@
     var h = '';
     if (!atSecHome && (cfg || secHome !== '/')) h += '<a href="' + secHome + '">← Home</a>';
     h += '<a href="https://douggarceau.com/">DougGarceau.com</a>';
+    h += '<a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher: Island News Media</a>';
     n.innerHTML = h;
     var b = document.body, cs = getComputedStyle(b), hs = getComputedStyle(document.documentElement);
     if (cs.overflow === 'hidden' || hs.overflow === 'hidden' || cs.position === 'fixed') n.className = 'fx';
