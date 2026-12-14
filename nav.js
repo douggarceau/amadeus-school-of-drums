@@ -18,7 +18,7 @@
     if (!atSecHome && (cfg || secHome !== '/')) h += '<a href="' + secHome + '">← Home</a>';
     h += '<a href="https://douggarceau.com/">DougGarceau.com</a>';
     h += '<a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher: Island News Media</a>';
-    h += '<span class="sup27">Support independent media. <a class="t" href="/support.html#advertise">Contact us about advertising</a> or <a class="t" href="https://donate.stripe.com/eVq28s4nr6fn32K0i42cg00" target="_blank" rel="noopener">please donate here</a>.</span>';
+    h += '<span class="sup27">Support local media</span>';
     n.innerHTML = h;
     var b = document.body, cs = getComputedStyle(b), hs = getComputedStyle(document.documentElement);
     if (cs.overflow === 'hidden' || hs.overflow === 'hidden' || cs.position === 'fixed') n.className = 'fx';
