@@ -6,11 +6,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact the Webmaster · Amadeus School of Drums</title>
-<meta name="description" content="Contact Amadeus School of Drums about advertising, story ideas, interview requests and feedback.">
+<meta name="description" content="Contact the Publisher.">
 <link rel="canonical" href="https://amadeusschoolofdrums.com/contact/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Amadeus School of Drums">
 <meta property="og:title" content="Contact Amadeus School of Drums"><meta property="og:url" content="https://amadeusschoolofdrums.com/contact/">
-<meta property="og:description" content="Advertising, story ideas, interview requests and feedback.">
+<meta property="og:description" content="Contact the Publisher.">
 <meta property="og:image" content="https://amadeusschoolofdrums.com/logo-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1200">
@@ -51,59 +51,8 @@ textarea{min-height:170px;resize:vertical}
 <body>
 <div class="wrap">
 <nav class="top"><a href="/">&larr; Amadeus School of Drums</a></nav>
-<div class="kicker">CONTACT THE WEBMASTER</div>
-<h1>GET IN <span>TOUCH</span></h1>
-<p class="lead">Advertising, a story idea, an interview request, or feedback on the site. Pick one and send a note.</p>
-<div class="why" role="group" aria-label="Reason">
-<button type="button" data-r="Advertising">Advertising</button>
-<button type="button" data-r="Story idea">Story idea</button>
-<button type="button" data-r="Interview request">Interview request</button>
-<button type="button" data-r="Feedback">Feedback</button>
+<h1><a href="mailto:publisher@islandnewsmedia.com" style="color:inherit">Contact the Publisher</a></h1>
 </div>
-<form id="cf" novalidate>
-<label>Reason<select name="reason" id="reason"><option>Advertising</option><option>Story idea</option><option>Interview request</option><option>Feedback</option></select></label>
-<div class="row"><label>Your name<input name="name" id="nm" autocomplete="name" maxlength="80" required></label>
-<label>Your email (for a reply)<input name="email" id="em" type="email" autocomplete="email" maxlength="120" required></label></div>
-<label class="co" id="colab">Company or outlet (optional)<input name="company" maxlength="100"></label>
-<label>Message<textarea name="message" id="msg" maxlength="5000" required></textarea></label>
-<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button class="send" type="submit">SEND MESSAGE &rarr;</button>
-<div class="note" id="note" role="status"></div>
-</form>
-<p class="fine">Your message goes straight to the webmaster. Your email is only used to reply to you.</p>
-</div>
-<script>
-(function(){
-var R=document.getElementById('reason'),btns=document.querySelectorAll('.why button');
-function pick(r){R.value=r;btns.forEach(function(b){b.classList.toggle('on',b.dataset.r===r);});}
-btns.forEach(function(b){b.onclick=function(){pick(b.dataset.r);document.getElementById('msg').focus();};});
-R.onchange=function(){pick(R.value);};
-var q=(new URLSearchParams(location.search).get('r')||'').toLowerCase(),map={advertising:'Advertising',story:'Story idea',interview:'Interview request',feedback:'Feedback'};
-pick(map[q]||'Feedback');
-var to=['doug','islandnewsmedia'].join(String.fromCharCode(64))+'.com';
-// After FormSubmit activation, replace KEY with the random code it gives you so the address never appears.
-var KEY='';
-var F=document.getElementById('cf'),N=document.getElementById('note');
-F.addEventListener('submit',function(e){
- e.preventDefault();
- var d=Object.fromEntries(new FormData(F));
- if(d._honey)return;
- if(!d.name.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||d.message.trim().length<5){N.className='note bad';N.textContent='Please fill in your name, a valid email and a message.';return;}
- var b=F.querySelector('.send');b.disabled=true;N.className='note';N.textContent='Sending...';
- var subj='[amadeusschoolofdrums.com] '+d.reason+' from '+d.name;
- fetch('https://formsubmit.co/ajax/'+(KEY||to),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-  body:JSON.stringify({_subject:subj,_template:'table',_captcha:'false',_replyto:d.email,Reason:d.reason,Name:d.name,Email:d.email,Company:d.company||'',Message:d.message})})
- .then(function(r){return r.json();}).then(function(j){
-  if(String(j.success)==='true'){N.className='note ok';N.textContent='Thanks, '+d.name.split(' ')[0]+'! Your message was sent.';F.reset();pick(d.reason);if(window.gtag)gtag('event','contact_sent',{reason:d.reason});}
-  else throw 0;
- }).catch(function(){
-  N.className='note bad';N.textContent='The form could not send right now. Opening your email app instead...';
-  setTimeout(function(){location.href='mai'+'lto:'+to+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+(d.company?' / '+d.company:''));},900);
- }).finally(function(){b.disabled=false;});
-});
-})();
-</script>
-<script src="/assets/hype.js?v=20261125g" defer></script>
-<script src="/nav.js" data-home="/" defer></script>
+<script src="/accounts/account.js?v=10" defer></script>
 </body>
 </html>
