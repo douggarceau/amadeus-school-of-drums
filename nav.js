@@ -53,3 +53,8 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
+
+(function(){
+ var sheet=document.createElement('link');
+ sheet.rel='stylesheet';sheet.href='/reading.css?v=1';document.head.appendChild(sheet);
+})();
