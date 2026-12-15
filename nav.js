@@ -58,3 +58,5 @@
  var sheet=document.createElement('link');
  sheet.rel='stylesheet';sheet.href='/reading.css?v=1';document.head.appendChild(sheet);
 })();
+/* One Contribute button on every page (owner's rule, Dec 15, 2026): goes to the card and Bitcoin pay page. */
+(function(){if(document.querySelector('script[src^="/contribute.js"]'))return;var c=document.createElement('script');c.src='/contribute.js?v=1';c.setAttribute('data-pay','/support.html#support');c.defer=true;document.head.appendChild(c)})();
