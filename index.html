@@ -692,7 +692,7 @@ html body .aim-note{margin:8px 0 0}
 <div class="dn-wrap" id="dn-wrap">
 <div class="dn-side" id="side-l"><aside class="otr" id="ot-l" aria-label="On tour"></aside><aside class="dv" id="dv-left" aria-label="Drum videos" hidden></aside></div>
 <div class="dn-main">
-<div class="dn-head"><h2 id="dn-h"><span class="dn-live"><i></i>LIVE</span> DRUM INDUSTRY NEWS</h2><span class="dn-up" id="dn-up"></span><a class="spon" href="/advertise/" title="Sponsor this section">PRESENTED BY <span>YOUR BRAND HERE</span></a></div>
+<div class="dn-head"><h2 id="dn-h"><span class="dn-live"><i></i>LIVE</span> DRUM INDUSTRY NEWS</h2><span class="dn-up" id="dn-up"></span></div>
 <div class="dn-grid" id="dn-grid"><p class="dn-empty">Loading the latest drum news&hellip;</p></div>
 
 </div>
@@ -776,7 +776,7 @@ fetch('assets/videos.json?ts='+Date.now()).then(function(r){return r.json();}).t
  var it=(d.items||[]).filter(function(x){return /^[\w-]{11}$/.test(x.id);}); if(it.length<2) return;
  var L=[],R=[]; it.slice(0,4).forEach(function(x,i){(i%2?R:L).push(x);});
  function box(el,list,title){
-  el.innerHTML='<h3 class="dv-h">'+title+' <span>VIDEO</span></h3>'+'<a class="spon" href="/advertise/" style="font-size:10px;padding:3px 8px;margin:-4px 0 2px;align-self:flex-start">SPONSOR <span>THIS CHANNEL</span></a>'+list.map(function(x){
+  el.innerHTML='<h3 class="dv-h">'+title+' <span>VIDEO</span></h3>'+list.map(function(x){
    var dt=new Date(x.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
    return '<figure class="dv-v"><button class="dv-play" data-id="'+x.id+'" aria-label="Play: '+esc(x.title)+'" style="background-image:url(https://i.ytimg.com/vi/'+x.id+'/mqdefault.jpg)"></button><span class="dv-m">'+(x.kind?'<i class="dv-k">'+esc(x.kind)+'</i>':'')+esc(x.source)+'<em>'+dt+'</em></span><b>'+esc(x.title)+'</b></figure>';}).join('');
   el.hidden=false;
