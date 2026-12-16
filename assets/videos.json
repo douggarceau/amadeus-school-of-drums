@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T08:26Z",
+ "updated": "2026-12-16T12:25Z",
  "items": [
+  {
+   "id": "RIHfgx2onl4",
+   "title": "Meinl Cymbals - Pure Alloy+Byzance - Ryan Seaman \"Public Transportation\" Demo",
+   "source": "Meinl",
+   "date": "2026-12-16",
+   "kind": "DEMO"
+  },
   {
    "id": "RCwIPo1bjg8",
    "title": "DTTV's Drumming Injury Talk: Analyzing Posture 2!",
@@ -28,13 +35,6 @@
    "source": "Meinl",
    "date": "2026-12-08",
    "kind": "EVENT"
-  },
-  {
-   "id": "KY-Da9ZyOhs",
-   "title": "Meinl Cymbals - Byzance & Pure Alloy Mixed Setup Demo by Richie Martinez",
-   "source": "Meinl",
-   "date": "2026-12-06",
-   "kind": "DEMO"
   },
   {
    "id": "mOROgjPT1cc",
@@ -117,7 +117,7 @@
  "log": {
   "DW Drums": "@DWDrums UC2OQnpI3N1yWsgFMSN_sekA dw drums (0)",
   "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (3)",
-  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (3)",
+  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (4)",
   "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
   "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
   "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
@@ -136,8 +136,8 @@
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
   "NAMM": "search UCQrqvDs8hJhEBwHsgn3fieQ NAMM Coverage (0)",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
+  "Percussive Arts Society skip UCDDSQTQTYiGLCv8jGKTnO6A": "Jose Guerreiro",
   "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
-  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer",
-  "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu"
+  "Percussive Arts Society skip UCiGMMHogGoEoz37aUt3YImw": "Drummer Photographer"
  }
 }
