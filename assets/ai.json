@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:25Z",
+ "updated": "2026-12-16T16:22Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -8,14 +8,6 @@
    "date": "2026-11-26",
    "kind": "DRUMS",
    "release": false
-  },
-  {
-   "title": "Google launches Lyria 4: An AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-15",
-   "kind": "PRODUCT",
-   "release": true
   },
   {
    "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
@@ -42,20 +34,12 @@
    "release": true
   },
   {
-   "title": "PNK Audio is building virtual AI versions of Korean instruments",
-   "link": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
-   "source": "Music Ally",
-   "date": "2026-12-14",
+   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
+   "source": "Mixmag Asia",
+   "date": "2026-12-04",
    "kind": "PRODUCT",
    "release": false
-  },
-  {
-   "title": "ElevenLabs releases \u2018Impact Album\u2019 of AI-restored artist voices",
-   "link": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
-   "source": "Music Ally",
-   "date": "2026-12-14",
-   "kind": "PRODUCT",
-   "release": true
   },
   {
    "title": "Suno Launches AI Remixing for Holiday Music",
@@ -98,6 +82,46 @@
    "release": true
   },
   {
+   "title": "AI Agents now \u2018substantially outnumber\u2019 human staff at Anthropic",
+   "link": "https://musically.com/2026/12/16/ai-agents-now-substantially-outnumber-human-staff-at-anthropic/",
+   "source": "Music Ally",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Apple Music rolls out \u2018Selfie Sing\u2019 feature and tests AI search",
+   "link": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
+   "source": "Music Ally",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
+   "title": "Google\u2019s Lyria 4 is pitched as a studio partner for musicians",
+   "link": "https://musically.com/2026/12/16/googles-lyria-4-is-pitched-as-a-studio-partner-for-musicians/",
+   "source": "Music Ally",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest\u00a0Column)",
+   "link": "https://www.billboard.com/pro/music-industry-ai-asking-right-questions/",
+   "source": "Billboard",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Apple Music\u2019s answer to Muse AI in Spotify has been spotted in the wild: get ready for \u2018Ask Music\u2019",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3djSnQ5ajJBZEloUlIzeG5LOXY4dlQzazBoSk1NUk12Q2RzQ2xDYlpQN1JLRGhvRV8tM2Z0eXNPSFlYNVpZSlc5V0x0ZUVYQjhVaUl0elNJVm1FVFdTNmJnTU1VVHZNRDFuX01SOElSdUZTZ1EtYjVhdTVVRzhndnlyU1NYa1dZeWZSYzhrUW53OVVWMTZydV9Dcml4SXA0LUJXeDUtRUVJRFlkY2J4NXNPUEE3UHFCZER1TmF5MTVXby1GTWlFcGRsX1R1S3Y4cC1uaQ?oc=5",
+   "source": "TechRadar",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
    "title": "Musician is Suing the RIAA, A2IM, Suno, YouTube, and Others",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDZydGhSUXl3MDFoSkZzcnhmdkp5c2JWOG04Q0k1M01ERTMyRDFZYlVETEZhUTY4TjIwSXM4anNVVDVZXzBmMzl0T3VaVkFtLWtvdG15NmY2Y2ZNSGl2MFZEUjNMSFgyYUdhckY3enZmQUVva3VveG9FRWV1TmxGME9hamg5cERwamZ5Yg?oc=5",
    "source": "Digital Music News",
@@ -122,22 +146,6 @@
    "release": false
   },
   {
-   "title": "AI-assisted tracks must now be \u201csubstantially human made\u201d to chart in New Zealand",
-   "link": "https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/",
-   "source": "MusicTech",
-   "date": "2026-12-14",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "BBC\u2019s chart show won\u2019t play AI protest song \u2018Touched by the BBC\u2019",
-   "link": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
-   "source": "Music Ally",
-   "date": "2026-12-14",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
    "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
@@ -149,14 +157,6 @@
    "title": "Independent artists demand consent before their music is used to train AI",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR1lWa3dhb1dVV2s4U193TFl5WFVkUDhzLVlQRzFsSzVnckxvZDFzVXNBN0tBbUhfZWFoVFFqRkkxOEhKb0NyY3JIOVo4WmFCOEx6ZzQyWGQ0VDNERExFUWlkemdhbDFXN2xPcjJFa1cyclJUNV9NRXJQX3RISUZDb2ZnV1R5dFl5cHY0c1NyQktZM3Q0MHJrWHNUWkxXX2hQZjZQUXJkby1uR1hVMGplRGxwLS1zZ3U2OXhtdnhB?oc=5",
    "source": "NPR",
-   "date": "2026-12-12",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Biggest Music Business Stories of 2026: AI, Live Nation, Labels",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzBqTjhVQW5kV2JaVFZYQ25jQjRNMzY4QTRCRjVaNjdOeUZpekwxbEFuNXlHWU12Vkw2bVJiUjlCeGpNeUpsVHlYTlJVNG1xLVRQeHZGV25HSDNnd21aOEE2SXd2djJHWjJsd3RUUGxfczJWTlZXaGE1aV9VMVZwbjUyeFdCZjlEV0E?oc=5",
-   "source": "Billboard",
    "date": "2026-12-12",
    "kind": "NEWS",
    "release": false
@@ -178,18 +178,18 @@
    "release": false
   },
   {
-   "title": "What does the Getty Images / Stability AI ruling mean for music?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXBYV0dKcGw0enVLcGlTcngzWm5KWWtWMHJOdDhOcWZ0bVFXQk5BSHpuLWExcFhkc0l6TmRHYlV5N2lLMjFTQUp4czlDalExYUt4ei1RYlEtNjVZRHQ3RWs2bmowNDlXSmt2ZjIwMVNuN0pDdmZvM1liNng2UFFibGY3LWxTVXc5Q1E1d2h1WnhIWUNkR3FGdkFGaw?oc=5",
-   "source": "Music Ally",
+   "title": "15 Questions for the Music Business in 2027: AI, Live Nation, Drake v. UMG & More",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHNEX3Q1U2lHNUJBd1o5Q2ttVGhpeTA4QXdOMjM5cmtudHZBWjRUY3BTenpVRHgyUjl1Y0VYRmtXTWRnZlUtTEcybXg3YjNvenM3UU5MdkxjTU4xbTdZU3RXS2loRXJ6ZC0zb1JTdGlBaHlXUkpsNnEyUjlDaXRYZ3RwNDlRS0VhMG9J?oc=5",
+   "source": "Billboard",
    "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
   },
   {
-   "title": "How are distributors tackling AI music? We asked three to find out",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczZqVU1hWmNnZHZFMFA5em9tbDFGcUh0dzZFWDZ1ZDRHbzU5cXI0dkU0OVlRZG5VLVM3Uk92SmdRa2F5Q3NHWF9DSFRVQXgtZzI4NFFIOGx2cDBxMkxHYnZ1QTJVTGtIMGtFeWtnLVY0d2p4Qmg2SmFiTGt4TFgzUE1fN2hwOTUxZ3d2bHRTbnpxSzhONHZYUUpGWkVMSDhE?oc=5",
+   "title": "What does the Getty Images / Stability AI ruling mean for music?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXBYV0dKcGw0enVLcGlTcngzWm5KWWtWMHJOdDhOcWZ0bVFXQk5BSHpuLWExcFhkc0l6TmRHYlV5N2lLMjFTQUp4czlDalExYUt4ei1RYlEtNjVZRHQ3RWs2bmowNDlXSmt2ZjIwMVNuN0pDdmZvM1liNng2UFFibGY3LWxTVXc5Q1E1d2h1WnhIWUNkR3FGdkFGaw?oc=5",
    "source": "Music Ally",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
   }
@@ -204,25 +204,17 @@
    "release": true
   },
   {
-   "title": "Google launches Lyria 4: An AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-15",
-   "kind": "PRODUCT",
+   "title": "Apple Music rolls out \u2018Selfie Sing\u2019 feature and tests AI search",
+   "link": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
+   "source": "Music Ally",
+   "date": "2026-12-16",
+   "kind": "NEWS",
    "release": true
   },
   {
    "title": "LANDR launches Fair Trade AI programme \u2013 allowing artists to opt into AI training and earn fair compensation for their music",
    "link": "https://musictech.com/news/industry/landr-fair-trade-ai/",
    "source": "MusicTech",
-   "date": "2026-12-14",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
-   "title": "ElevenLabs releases \u2018Impact Album\u2019 of AI-restored artist voices",
-   "link": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
-   "source": "Music Ally",
    "date": "2026-12-14",
    "kind": "PRODUCT",
    "release": true
@@ -258,6 +250,14 @@
    "date": "2026-11-17",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "Suno launches AI music video tool built on model from MiniMax \u2013 the Chinese AI firm being sued by Disney and other Hollywood studios",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlZDVGtRcmIxb0c5b0llVEFVUFB2ajVnVmowTjNuMGF2WWlkUXdKdTA3TUlpNldvTzEtVUt3YUY3RUFLRDl2RHJmSk96V3hCZkRBX2QyR2dVcGlsT1UzTHRIX2E5RGJSdmh2b2EtYl9kdktqeDU2clluUFAxbzhZVFFqNWRnekY1ZUx2YXJiNklNWkctNVRsTHllMnNJdWUzbEZkSGRWNmg2d2FPNm5sN1JUbWZSNkJPaHV4WkhBQUgyVzdIRzhPNlZJeDlMbzc4RGN3aGd1VmJRXzNaTkRneGVRT1NWVWYzTzNsRlN3d29aRkJuQi1sMTFpT2NZMXM?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-11-17",
+   "kind": "PROBLEM",
+   "release": true
   }
  ],
  "log": {
@@ -271,7 +271,7 @@
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 0,
+  "Billboard www.billboard.com": 1,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 1,
@@ -280,8 +280,8 @@
   "Google News %22AI%22+drums": 1,
   "Google News %22AI%22+drummer": 1,
   "Google News %22AI+music%22": 52,
-  "Google News Suno+OR+Udio": 27,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 16,
+  "Google News Suno+OR+Udio": 28,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 17,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,

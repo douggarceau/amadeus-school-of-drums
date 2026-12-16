@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:25Z",
+ "updated": "2026-12-16T16:22Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -21,9 +21,9 @@
  "raw_count": 58,
  "items": [
   {
-   "title": "Cardio Drumming Brings Fitness, Friendship and Rhythm to Houston Seniors",
-   "link": "https://www.drummingnewsnetwork.com/cardio-drumming-brings-fitness-friendship-and-rhythm-to-houston-seniors/",
-   "source": "Drumming News Network",
+   "title": "SampleRadar: 50 free retro-inspired drum loops that'll take you back to the '70s",
+   "link": "https://www.musicradar.com/music-tech/samples/sampleradar-50-free-retro-inspired-drum-loops-thatll-take-you-back-to-the-70s",
+   "source": "MusicRadar",
    "date": "2026-12-16"
   },
   {
@@ -83,6 +83,12 @@
   {
    "title": "South Bend Drummer Wally Norris Performs for Pope Leo at the Vatican",
    "link": "https://www.drummingnewsnetwork.com/south-bend-drummer-wally-norris-performs-for-pope-leo-at-the-vatican/",
+   "source": "Drumming News Network",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Remembering Atlanta Metal Drummer Joseph Dingle",
+   "link": "https://www.drummingnewsnetwork.com/remembering-atlanta-metal-drummer-joseph-dingle/",
    "source": "Drumming News Network",
    "date": "2026-12-13"
   },
@@ -247,12 +253,6 @@
    "link": "https://www.musicradar.com/drums/electronic-drums/roland-td-07dmk2-review",
    "source": "MusicRadar",
    "date": "2026-10-28"
-  },
-  {
-   "title": "\u201cLess time navigating technology, more time playing drums\u201d: Gretsch launch new electronic drum kit",
-   "link": "https://www.musicradar.com/drums/electronic-drums/less-time-navigating-technology-and-more-time-doing-what-they-love-playing-drums-gretschs-first-electronic-drum-kit-revealed",
-   "source": "MusicRadar",
-   "date": "2026-10-22"
   },
   {
    "title": "Roland Updates the Popular TD-07 Series V-Drums Lineup",
