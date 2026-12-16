@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:39Z",
+ "updated": "2026-12-16T04:22Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
@@ -58,6 +58,14 @@
    "release": true
   },
   {
+   "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1lKd3Qyb0FrbzV6bEZjeFB4Q0NQNUF0Q0ljbGJJMGNiZHFqSGRSWkVUd3Y0UVlEM051aTNKYXVLZG5rbDNZMzZYd0ljM0FJczF2WDZlSkJHdE41MTBQazJXVDFaQ0ZjNV82cXZwMlJIdTBzcWZXcW54T0t3ell5S0ZHOVM1WU5zbjNIZVZ0Szk2YWRVT3VqT09lYzRBVnhrdmZ5QzVIYWk5a2JKU0xVMzlYMVhwSFlPU2JobVJlSUt3Wmo5T1V4cmFxc2NHTU9PZHlSU1FVVVR2amtvWEtJSVpEZks0ejRiZDBLNlRJTU9uR005NWkycWNMcUV3RXBtcjE3Z0ZaajJDaDFxeDFRSg?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-05",
+   "kind": "PRODUCT",
+   "release": true
+  },
+  {
    "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
    "source": "Mixmag Asia",
@@ -103,14 +111,6 @@
    "source": "Music Ally",
    "date": "2026-12-15",
    "kind": "PROBLEM",
-   "release": false
-  },
-  {
-   "title": "Tinashe Says She \u2018Looks at Someone Differently\u2019 If They Use AI in the Studio: \u2018The Whole Point Is to Be\u00a0Creative\u2019",
-   "link": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/",
-   "source": "Billboard",
-   "date": "2026-12-15",
-   "kind": "NEWS",
    "release": false
   },
   {
@@ -220,11 +220,11 @@
    "release": true
   },
   {
-   "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVV4WmFJSEc0Q3pVbmEzZHJTbmJsd1lOcmdRRmNlaUR0dEpnY01wbFZtSDNGZXhaMDczSzFpZXlmWEVPS0QzZm9mLThkeUtWY2RzeV83anFkQ0RSWkZ2UkxnTlY2N3FqSUVVSWRtWTk4MmdmRlhhMVpwMEFtcEFZX20wMTY?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-04",
-   "kind": "PROBLEM",
+   "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1lKd3Qyb0FrbzV6bEZjeFB4Q0NQNUF0Q0ljbGJJMGNiZHFqSGRSWkVUd3Y0UVlEM051aTNKYXVLZG5rbDNZMzZYd0ljM0FJczF2WDZlSkJHdE41MTBQazJXVDFaQ0ZjNV82cXZwMlJIdTBzcWZXcW54T0t3ell5S0ZHOVM1WU5zbjNIZVZ0Szk2YWRVT3VqT09lYzRBVnhrdmZ5QzVIYWk5a2JKU0xVMzlYMVhwSFlPU2JobVJlSUt3Wmo5T1V4cmFxc2NHTU9PZHlSU1FVVVR2amtvWEtJSVpEZks0ejRiZDBLNlRJTU9uR005NWkycWNMcUV3RXBtcjE3Z0ZaajJDaDFxeDFRSg?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-05",
+   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -263,7 +263,7 @@
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 1,
+  "Billboard www.billboard.com": 0,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 1,
@@ -271,13 +271,13 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
   "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 50,
-  "Google News Suno+OR+Udio": 26,
+  "Google News %22AI+music%22": 53,
+  "Google News Suno+OR+Udio": 25,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 18,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
