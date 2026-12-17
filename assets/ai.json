@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-17T12:24Z",
+ "updated": "2026-12-17T16:22Z",
  "items": [
   {
-   "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdnJDSC1zQlBRQUk4VTR4c2FfS190VWdUOThPS3M0RnVILWZ0amI4TU9ZbW12YXZzSC1kYWlCbExCU0trZWExcENqaUFxTW5PLTJCT2VmRlh3YWV0MmsxcFJwdFEwbS05?oc=5",
-   "source": "BBC",
-   "date": "2026-11-26",
-   "kind": "DRUMS",
+   "title": "Native Instruments opens up Maschine+ to custom firmware, third-party plugins and AI control",
+   "link": "https://www.musicradar.com/music-tech/native-instruments-opens-up-maschine-to-custom-firmware-third-party-plugins-and-ai-control",
+   "source": "MusicRadar",
+   "date": "2026-12-17",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
+   "title": "Superfans app OpenWav to close as startup pivots to AI agents",
+   "link": "https://musically.com/2026/12/17/superfans-app-openwav-to-close-as-startup-pivots-to-ai-agents/",
+   "source": "Music Ally",
+   "date": "2026-12-17",
+   "kind": "PRODUCT",
    "release": false
   },
   {
@@ -18,18 +26,18 @@
    "release": true
   },
   {
+   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
+   "source": "DJ Mag",
+   "date": "2026-12-16",
+   "kind": "PRODUCT",
+   "release": true
+  },
+  {
    "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
    "source": "Billboard",
    "date": "2026-12-15",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
-   "title": "Aiode is now letting developers implement its AI-powered music tools in their own software",
-   "link": "https://musictech.com/news/industry/aiode-open-platform/",
-   "source": "MusicTech",
-   "date": "2026-12-14",
    "kind": "PRODUCT",
    "release": false
   },
@@ -66,6 +74,22 @@
    "release": false
   },
   {
+   "title": "Aiode and Delphos open up their AI-music tech to more creators",
+   "link": "https://musically.com/2026/12/17/aiode-and-delphos-open-up-their-ai-music-tech-to-more-creators/",
+   "source": "Music Ally",
+   "date": "2026-12-17",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
+   "link": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
+   "source": "Music Ally",
+   "date": "2026-12-17",
+   "kind": "PROBLEM",
+   "release": false
+  },
+  {
    "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
    "link": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
    "source": "Music Business Worldwide",
@@ -82,32 +106,8 @@
    "release": false
   },
   {
-   "title": "Apple Music rolls out \u2018Selfie Sing\u2019 feature and tests AI search",
-   "link": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
-   "source": "Music Ally",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": true
-  },
-  {
-   "title": "Google\u2019s Lyria 4 is pitched as a studio partner for musicians",
-   "link": "https://musically.com/2026/12/16/googles-lyria-4-is-pitched-as-a-studio-partner-for-musicians/",
-   "source": "Music Ally",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXV3cWVpMEk4cGVvbzlVc2hEZEpQTXB5NWZycExuVmt0czdxd1JWZkhCd19lNy1JcFZoM2xoWE96aTNHSTJFd2o2UG9TUmZtMmY0aEp3OXpkVWItdGZmeTVlN2NxMktYTnNLYzFvaExJZ1M5RC04azladw?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "How Payments From Spotify\u2019s AI Music Remix Product Will Work",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFpvLVdpd0NvVWljV1FwRnQtMG02cWZuc0pUel9od1ZSZi1Qb1RyV0RycEF1NUY4ZTZGWVRPR0kxY00weDdfMGliMHBYSFkzNXljTUhjWTBnMFZQYTRLVGVMWnFTRDBGSFVRU1JHaDhYU0l1b1g1Y29yNHlTZTczM3ZtU0U?oc=5",
    "source": "Billboard",
    "date": "2026-12-16",
    "kind": "NEWS",
@@ -170,7 +170,7 @@
    "release": false
   },
   {
-   "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
+   "title": "YouTube\u2019s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
    "date": "2026-12-14",
@@ -178,18 +178,18 @@
    "release": false
   },
   {
-   "title": "Biggest Music Business Stories of 2026: AI, Live Nation, Labels",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzBqTjhVQW5kV2JaVFZYQ25jQjRNMzY4QTRCRjVaNjdOeUZpekwxbEFuNXlHWU12Vkw2bVJiUjlCeGpNeUpsVHlYTlJVNG1xLVRQeHZGV25HSDNnd21aOEE2SXd2djJHWjJsd3RUUGxfczJWTlZXaGE1aV9VMVZwbjUyeFdCZjlEV0E?oc=5",
-   "source": "Billboard",
+   "title": "Suno Reinvents Music: What\u2019s Next?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEJjTmZELVZwN2JlUEtEX0NQLV92NEgyZFFFejl0cDdYN1VfMkpMa2dmbnNNMjFFMTVEd2MwenJXX09LcENSbmJlQU40X1NIMjE2UXItb0hOWEpMcWptV0J1b0Z3ckxfYWJBdjdOUDZWWHRpRW1kamJtNUx2OEpuVEY0VFNTQnN3Q0Zz?oc=5",
+   "source": "Forbes",
    "date": "2026-12-12",
    "kind": "NEWS",
    "release": false
   },
   {
-   "title": "Suno Reinvents Music: What\u2019s Next?",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEJjTmZELVZwN2JlUEtEX0NQLV92NEgyZFFFejl0cDdYN1VfMkpMa2dmbnNNMjFFMTVEd2MwenJXX09LcENSbmJlQU40X1NIMjE2UXItb0hOWEpMcWptV0J1b0Z3ckxfYWJBdjdOUDZWWHRpRW1kamJtNUx2OEpuVEY0VFNTQnN3Q0Zz?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-12",
+   "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+   "link": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
+   "source": "MusicTech",
+   "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
   }
@@ -204,17 +204,17 @@
    "release": true
   },
   {
-   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
-   "link": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
-   "source": "Music Business Worldwide",
+   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
+   "source": "DJ Mag",
    "date": "2026-12-16",
-   "kind": "NEWS",
+   "kind": "PRODUCT",
    "release": true
   },
   {
-   "title": "Apple Music rolls out \u2018Selfie Sing\u2019 feature and tests AI search",
-   "link": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
-   "source": "Music Ally",
+   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
+   "link": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
+   "source": "Music Business Worldwide",
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": true
@@ -234,6 +234,14 @@
    "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGw1VldnUDJQNG0ySjFDa3RRWmpxMGNWOTdkZnI0ZnpVSGllTjAycGNBR2dFUlRjNHZfNnpFQjJTZ2xXb3FzM1U1RVh5X2JNUndhcWpmR3dRcTVYUGV6U2xtUDNBbDlrVHJJaFhRTWpseVUyRll4M2NfUWZ3V2V0NkNfNG13LWttTklfekZ5eHI1b3VWbEFGRGFLRQ?oc=5",
+   "source": "Variety",
+   "date": "2026-11-30",
+   "kind": "NEWS",
+   "release": true
   }
  ],
  "log": {
@@ -244,7 +252,7 @@
   "Gearnews www.gearnews.com": 0,
   "MusicTech musictech.com": 4,
   "Rekkerd rekkerd.org": 2,
-  "Music Ally musically.com": 3,
+  "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
   "Billboard www.billboard.com": 0,
@@ -254,12 +262,12 @@
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 0,
-  "Google News %22AI%22+drummer": 1,
+  "Google News news.google.com/rss/search?q=%22AI%22+drummer+when:3": "error: HTTP Error 429: Too Many Requests",
   "Google News %22AI+music%22": 51,
   "Google News Suno+OR+Udio": 27,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 18,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 21,
   "Google News %22AI%22+music+producer+plugin": 0,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
+  "Google News news.google.com/rss/search?q=%22AI%22+drum+plugin+OR": "error: HTTP Error 429: Too Many Requests",
   "Google News %22AI%22+stem+separation": 1,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
