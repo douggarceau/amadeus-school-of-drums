@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T16:22Z",
+ "updated": "2026-12-17T20:21Z",
  "items": [
+  {
+   "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbEJPRWwzSVZGWVltVTA4bzUzZUowOFFrQVhaWHRnVURPWnVPOE1aQjN3RnRlMkkyYm1kdWc5TDhGRU1LMkJSQ0RhSjVIUEZXRHZzR0I0NGJpalVCX2VZcndPWHRoeHVBMlJxTXlKRU55dk1MQi1NQ3BiRVoyTW5DanVuVF92TnlBRHJWWHZZMnJTOGhwa0pGTnpFVTYxS3dsOFdmMFVUb202dUE0QXc0cjFTdG1YcEczZWh4WEM4Mmx2dWViZDZ4ZTZSRVZoZTZsSFJWQ3dHM3AtQXlWX1NsTEExYTJTWVZmV0Z4THh0T1o3QjRKSElkNDJsNy1MS2tyU0s1dXVNaUFDY2NvR3E5MA?oc=5",
+   "source": "MusicRadar",
+   "date": "2026-12-01",
+   "kind": "DRUMS",
+   "release": false
+  },
+  {
+   "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdnJDSC1zQlBRQUk4VTR4c2FfS190VWdUOThPS3M0RnVILWZ0amI4TU9ZbW12YXZzSC1kYWlCbExCU0trZWExcENqaUFxTW5PLTJCT2VmRlh3YWV0MmsxcFJwdFEwbS05?oc=5",
+   "source": "BBC",
+   "date": "2026-11-26",
+   "kind": "DRUMS",
+   "release": false
+  },
   {
    "title": "Native Instruments opens up Maschine+ to custom firmware, third-party plugins and AI control",
    "link": "https://www.musicradar.com/music-tech/native-instruments-opens-up-maschine-to-custom-firmware-third-party-plugins-and-ai-control",
@@ -66,6 +82,14 @@
    "release": true
   },
   {
+   "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
+   "link": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-17",
+   "kind": "PROBLEM",
+   "release": false
+  },
+  {
    "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
    "link": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
    "source": "Music Business Worldwide",
@@ -90,10 +114,10 @@
    "release": false
   },
   {
-   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
-   "link": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-16",
+   "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTltZ1NQR1Y1dGhrTlRpaGN1RE84VktCeWpydVE3R01FbFoxT1pYVnozbWRpM0JuR2VkYk9hckR2S2QtcXF3bEpyT3NleGh2NjE2NVVhTVJvV19qMG0yUEJuVUM0UWwzM3B1S0Z3aWZuaUpWdDZUd2g3UVRKSEtXUDVxamYxYmoxcWlqZE5MYmJQbTdQYVh6S19lU1RSdFhpNk9oQldCaUdOdUU?oc=5",
+   "source": "TechCrunch",
+   "date": "2026-12-17",
    "kind": "NEWS",
    "release": true
   },
@@ -104,6 +128,14 @@
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": false
+  },
+  {
+   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": true
   },
   {
    "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
@@ -122,38 +154,6 @@
    "release": false
   },
   {
-   "title": "Think that earworm of a song might be AI? Here are 4 ways to tell, according to a music professor.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORmJpWV94dWZ5QUt1Snd3dGIzd18tZTExUHJnTG5HUnpzdWdvTC1ycEZzUmE4SXM4czAtRzk1eHhhOWVjbzJwVXVMQlhKNUExa2QxVkFiMWlpNnhKYUUtZHlvTjBVM0c4d1AzaFBXUjI4UQ?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Apple Music\u2019s answer to Muse AI in Spotify has been spotted in the wild: get ready for \u2018Ask Music\u2019",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3djSnQ5ajJBZEloUlIzeG5LOXY4dlQzazBoSk1NUk12Q2RzQ2xDYlpQN1JLRGhvRV8tM2Z0eXNPSFlYNVpZSlc5V0x0ZUVYQjhVaUl0elNJVm1FVFdTNmJnTU1VVHZNRDFuX01SOElSdUZTZ1EtYjVhdTVVRzhndnlyU1NYa1dZeWZSYzhrUW53OVVWMTZydV9Dcml4SXA0LUJXeDUtRUVJRFlkY2J4NXNPUEE3UHFCZER1TmF5MTVXby1GTWlFcGRsX1R1S3Y4cC1uaQ?oc=5",
-   "source": "TechRadar",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Musician is Suing the RIAA, A2IM, Suno, YouTube, and Others",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDZydGhSUXl3MDFoSkZzcnhmdkp5c2JWOG04Q0k1M01ERTMyRDFZYlVETEZhUTY4TjIwSXM4anNVVDVZXzBmMzl0T3VaVkFtLWtvdG15NmY2Y2ZNSGl2MFZEUjNMSFgyYUdhckY3enZmQUVva3VveG9FRWV1TmxGME9hamg5cERwamZ5Yg?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSThBUUJsNmxiNzB4UnNxeEFlMWlJaWdRT0cwSDdxWHF5WThaVlotY1ZPZ19JMVNPUmM2U0dHZlcyb195SnlOb3BHckhnd0xMRzBrMFFvckgxUWxQTUlNazgtSEtNYW9hNEVWWHpZWG8tSHRmT3FZUmJfQVRYY3N4RHhZWEpUQkZYZjRCS1dKaWhlU3FtaGtEY2w5dnlSY2ZxNFpLRTMzUjk0RFozZUdQeXFR?oc=5",
-   "source": "The Guardian",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Save 70% on Staccato Pro AI-powered MIDI generator (lifetime license)",
    "link": "https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/",
    "source": "Rekkerd",
@@ -162,15 +162,7 @@
    "release": false
   },
   {
-   "title": "Suno user sues the music industry over AI-music labels and bans",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUjBXcXc0UTFSZkN0bnJ2dm1LRUc3Njl2ZlN1WkVpWkVQRzU5SDlfV1luVUZwNHlWWGRKbEE3RlB0c1kwalRuanJaWVFNbHNSZ0VTc1kzZWFiVmxCSXN2M2YzU0k1eEF2RGl6eVdkNXA2WUJzOWpNY09HRzhwRmFIczRWTUxGSFgwcm93NVZQOXFwT3luaHVKSE5qU2ZhQQ?oc=5",
-   "source": "Music Ally",
-   "date": "2026-12-15",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
-   "title": "YouTube\u2019s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
+   "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
    "date": "2026-12-14",
@@ -192,9 +184,25 @@
    "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
+  },
+  {
+   "title": "15 Questions for the Music Business in 2027: AI, Live Nation, Drake v. UMG & More",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHNEX3Q1U2lHNUJBd1o5Q2ttVGhpeTA4QXdOMjM5cmtudHZBWjRUY3BTenpVRHgyUjl1Y0VYRmtXTWRnZlUtTEcybXg3YjNvenM3UU5MdkxjTU4xbTdZU3RXS2loRXJ6ZC0zb1JTdGlBaHlXUkpsNnEyUjlDaXRYZ3RwNDlRS0VhMG9J?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
   }
  ],
  "releases": [
+  {
+   "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTltZ1NQR1Y1dGhrTlRpaGN1RE84VktCeWpydVE3R01FbFoxT1pYVnozbWRpM0JuR2VkYk9hckR2S2QtcXF3bEpyT3NleGh2NjE2NVVhTVJvV19qMG0yUEJuVUM0UWwzM3B1S0Z3aWZuaUpWdDZUd2g3UVRKSEtXUDVxamYxYmoxcWlqZE5MYmJQbTdQYVh6S19lU1RSdFhpNk9oQldCaUdOdUU?oc=5",
+   "source": "TechCrunch",
+   "date": "2026-12-17",
+   "kind": "NEWS",
+   "release": true
+  },
   {
    "title": "Timedomain updates ACE Studio to v2.2.0 incl. 8 new AI instruments",
    "link": "https://rekkerd.org/timedomain-updates-ace-studio-to-v2-2-0-incl-8-new-ai-instruments/",
@@ -209,14 +217,6 @@
    "source": "DJ Mag",
    "date": "2026-12-16",
    "kind": "PRODUCT",
-   "release": true
-  },
-  {
-   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
-   "link": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-16",
-   "kind": "NEWS",
    "release": true
   },
   {
@@ -261,13 +261,13 @@
   "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
-  "Google News %22AI%22+drums": 0,
-  "Google News news.google.com/rss/search?q=%22AI%22+drummer+when:3": "error: HTTP Error 429: Too Many Requests",
-  "Google News %22AI+music%22": 51,
-  "Google News Suno+OR+Udio": 27,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 21,
+  "Google News %22AI%22+drums": 1,
+  "Google News %22AI%22+drummer": 1,
+  "Google News %22AI+music%22": 50,
+  "Google News Suno+OR+Udio": 31,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
   "Google News %22AI%22+music+producer+plugin": 0,
-  "Google News news.google.com/rss/search?q=%22AI%22+drum+plugin+OR": "error: HTTP Error 429: Too Many Requests",
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 1,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
