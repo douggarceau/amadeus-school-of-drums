@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T16:21Z",
+ "updated": "2026-12-18T20:21Z",
  "items": [
+  {
+   "id": "DTk5Tvzb_jQ",
+   "title": "Last Music News of 2026 - Drum Talk TV News Desk Report - December 18, 2026",
+   "source": "Drumtalk TV",
+   "date": "2026-12-18",
+   "kind": "TALK"
+  },
   {
    "id": "RIHfgx2onl4",
    "title": "Meinl Cymbals - Pure Alloy+Byzance - Ryan Seaman \"Public Transportation\" Demo",
@@ -35,13 +42,6 @@
    "source": "Meinl",
    "date": "2026-12-08",
    "kind": "EVENT"
-  },
-  {
-   "id": "mOROgjPT1cc",
-   "title": "Spotify Wrapped, YouTube Recap & More - Drum Talk TV News Desk Report - December 4, 2026",
-   "source": "Drumtalk TV",
-   "date": "2026-12-05",
-   "kind": "TALK"
   },
   {
    "id": "1wgVdaPtH5M",
@@ -134,10 +134,11 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (0)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCcUDkci5uWxhYjhJIuuwqig NAMM - N\u00facleo de Artes Mozart Mello (0)",
+  "NAMM": "search UCZlehyDYPTsny8SN-NHcyJg Namm (0)",
+  "NAMM skip UCbZy00QuaZ0uEv_4U8wLR0g": "N.A.M.M.",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
   "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
-  "Percussive Arts Society skip UCXcie4leLm1PJqr040u42Pw": "Fahad Malick"
+  "Percussive Arts Society skip UCXcie4leLm1PJqr040u42Pw": "Fahad Malick",
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
  }
 }
