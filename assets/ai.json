@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:25Z",
+ "updated": "2026-12-18T16:21Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -16,6 +16,14 @@
    "date": "2026-11-26",
    "kind": "DRUMS",
    "release": false
+  },
+  {
+   "title": "Suno launches \u2018Spin\u2019 feature and rolls out v6.1 model updates",
+   "link": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+   "source": "Music Ally",
+   "date": "2026-12-18",
+   "kind": "PRODUCT",
+   "release": true
   },
   {
    "title": "Native Instruments opens up Maschine+ to custom firmware, third-party plugins and AI control",
@@ -50,14 +58,6 @@
    "release": false
   },
   {
-   "title": "LANDR launches Fair Trade AI programme \u2013 allowing artists to opt into AI training and earn fair compensation for their music",
-   "link": "https://musictech.com/news/industry/landr-fair-trade-ai/",
-   "source": "MusicTech",
-   "date": "2026-12-14",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1lKd3Qyb0FrbzV6bEZjeFB4Q0NQNUF0Q0ljbGJJMGNiZHFqSGRSWkVUd3Y0UVlEM051aTNKYXVLZG5rbDNZMzZYd0ljM0FJczF2WDZlSkJHdE41MTBQazJXVDFaQ0ZjNV82cXZwMlJIdTBzcWZXcW54T0t3ell5S0ZHOVM1WU5zbjNIZVZ0Szk2YWRVT3VqT09lYzRBVnhrdmZ5QzVIYWk5a2JKU0xVMzlYMVhwSFlPU2JobVJlSUt3Wmo5T1V4cmFxc2NHTU9PZHlSU1FVVVR2amtvWEtJSVpEZks0ejRiZDBLNlRJTU9uR005NWkycWNMcUV3RXBtcjE3Z0ZaajJDaDFxeDFRSg?oc=5",
    "source": "Music Business Worldwide",
@@ -66,12 +66,28 @@
    "release": true
   },
   {
+   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
+   "source": "Mixmag Asia",
+   "date": "2026-12-04",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
    "title": "Suno Launches AI Remixing for Holiday Music",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
    "source": "Billboard",
    "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "R&B/Soul leads SIQA\u2019s analysis of top AI-music genres of 2026",
+   "link": "https://musically.com/2026/12/18/rb-soul-leads-siqas-analysis-of-top-ai-music-genres-of-2026/",
+   "source": "Music Ally",
+   "date": "2026-12-18",
+   "kind": "NEWS",
+   "release": false
   },
   {
    "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
@@ -98,28 +114,12 @@
    "release": false
   },
   {
-   "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
-   "link": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
-   "source": "Music Ally",
-   "date": "2026-12-17",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
-   "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTltZ1NQR1Y1dGhrTlRpaGN1RE84VktCeWpydVE3R01FbFoxT1pYVnozbWRpM0JuR2VkYk9hckR2S2QtcXF3bEpyT3NleGh2NjE2NVVhTVJvV19qMG0yUEJuVUM0UWwzM3B1S0Z3aWZuaUpWdDZUd2g3UVRKSEtXUDVxamYxYmoxcWlqZE5MYmJQbTdQYVh6S19lU1RSdFhpNk9oQldCaUdOdUU?oc=5",
-   "source": "TechCrunch",
-   "date": "2026-12-17",
-   "kind": "NEWS",
-   "release": true
-  },
-  {
-   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5",
-   "source": "Music Business Worldwide",
+   "title": "How Payments From Spotify\u2019s AI Music Remix Product Will Work",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFpvLVdpd0NvVWljV1FwRnQtMG02cWZuc0pUel9od1ZSZi1Qb1RyV0RycEF1NUY4ZTZGWVRPR0kxY00weDdfMGliMHBYSFkzNXljTUhjWTBnMFZQYTRLVGVMWnFTRDBGSFVRU1JHaDhYU0l1b1g1Y29yNHlTZTczM3ZtU0U?oc=5",
+   "source": "Billboard",
    "date": "2026-12-16",
    "kind": "NEWS",
-   "release": true
+   "release": false
   },
   {
    "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
@@ -162,14 +162,6 @@
    "release": true
   },
   {
-   "title": "AI-assisted tracks must now be \u201csubstantially human made\u201d to chart in New Zealand",
-   "link": "https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/",
-   "source": "MusicTech",
-   "date": "2026-12-14",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "YouTube\u2019s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
@@ -192,15 +184,23 @@
    "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
+  },
+  {
+   "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rT3cxSFJ6and2T2VtZVZ4WE16ejNEa3lmcnlmRE5WTW5kTkFkWWg2ZGVPTVdPQXZvNjdkZVlMelc5UnVMR0o2emFTMU9pSHBhVXFxSGZaak9QeDJIbE5YR3BYSmVfMTViSERoOWxDVVgtaVd4YXNXM1NwZlNuSE0?oc=5",
+   "source": "MusicTech",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
   }
  ],
  "releases": [
   {
-   "title": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTltZ1NQR1Y1dGhrTlRpaGN1RE84VktCeWpydVE3R01FbFoxT1pYVnozbWRpM0JuR2VkYk9hckR2S2QtcXF3bEpyT3NleGh2NjE2NVVhTVJvV19qMG0yUEJuVUM0UWwzM3B1S0Z3aWZuaUpWdDZUd2g3UVRKSEtXUDVxamYxYmoxcWlqZE5MYmJQbTdQYVh6S19lU1RSdFhpNk9oQldCaUdOdUU?oc=5",
-   "source": "TechCrunch",
-   "date": "2026-12-17",
-   "kind": "NEWS",
+   "title": "Suno launches \u2018Spin\u2019 feature and rolls out v6.1 model updates",
+   "link": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+   "source": "Music Ally",
+   "date": "2026-12-18",
+   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -217,14 +217,6 @@
    "source": "Ars Technica",
    "date": "2026-12-15",
    "kind": "NEWS",
-   "release": true
-  },
-  {
-   "title": "LANDR launches Fair Trade AI programme \u2013 allowing artists to opt into AI training and earn fair compensation for their music",
-   "link": "https://musictech.com/news/industry/landr-fair-trade-ai/",
-   "source": "MusicTech",
-   "date": "2026-12-14",
-   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -266,9 +258,9 @@
   "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
-  "MusicTech musictech.com": 3,
+  "MusicTech musictech.com": 1,
   "Rekkerd rekkerd.org": 2,
-  "Music Ally musically.com": 3,
+  "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
   "Billboard www.billboard.com": 0,
@@ -279,13 +271,13 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 55,
+  "Google News %22AI+music%22": 56,
   "Google News Suno+OR+Udio": 29,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 18,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
-  "Google News %22AI%22+stem+separation": 1,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
+  "Google News %22AI%22+stem+separation": 2,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
