@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:21Z",
+ "updated": "2026-12-18T00:37Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -37,14 +37,6 @@
    "title": "Timedomain updates ACE Studio to v2.2.0 incl. 8 new AI instruments",
    "link": "https://rekkerd.org/timedomain-updates-ace-studio-to-v2-2-0-incl-8-new-ai-instruments/",
    "source": "Rekkerd",
-   "date": "2026-12-16",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
-   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
-   "source": "DJ Mag",
    "date": "2026-12-16",
    "kind": "PRODUCT",
    "release": true
@@ -162,6 +154,14 @@
    "release": false
   },
   {
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
+   "source": "Ars Technica",
+   "date": "2026-12-15",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
    "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
@@ -212,11 +212,11 @@
    "release": true
   },
   {
-   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
-   "source": "DJ Mag",
-   "date": "2026-12-16",
-   "kind": "PRODUCT",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
+   "source": "Ars Technica",
+   "date": "2026-12-15",
+   "kind": "NEWS",
    "release": true
   },
   {
@@ -262,14 +262,14 @@
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
-  "Google News %22AI%22+drummer": 1,
-  "Google News %22AI+music%22": 50,
-  "Google News Suno+OR+Udio": 31,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
+  "Google News %22AI%22+drummer": 2,
+  "Google News %22AI+music%22": 52,
+  "Google News Suno+OR+Udio": 30,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 21,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 1,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
