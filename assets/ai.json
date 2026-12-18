@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:22Z",
+ "updated": "2026-12-18T08:23Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -154,14 +154,6 @@
    "release": false
   },
   {
-   "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSThBUUJsNmxiNzB4UnNxeEFlMWlJaWdRT0cwSDdxWHF5WThaVlotY1ZPZ19JMVNPUmM2U0dHZlcyb195SnlOb3BHckhnd0xMRzBrMFFvckgxUWxQTUlNazgtSEtNYW9hNEVWWHpZWG8tSHRmT3FZUmJfQVRYY3N4RHhZWEpUQkZYZjRCS1dKaWhlU3FtaGtEY2w5dnlSY2ZxNFpLRTMzUjk0RFozZUdQeXFR?oc=5",
-   "source": "The Guardian",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Save 70% on Staccato Pro AI-powered MIDI generator (lifetime license)",
    "link": "https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/",
    "source": "Rekkerd",
@@ -190,6 +182,14 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEJjTmZELVZwN2JlUEtEX0NQLV92NEgyZFFFejl0cDdYN1VfMkpMa2dmbnNNMjFFMTVEd2MwenJXX09LcENSbmJlQU40X1NIMjE2UXItb0hOWEpMcWptV0J1b0Z3ckxfYWJBdjdOUDZWWHRpRW1kamJtNUx2OEpuVEY0VFNTQnN3Q0Zz?oc=5",
    "source": "Forbes",
    "date": "2026-12-12",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+   "link": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
+   "source": "MusicTech",
+   "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
   }
@@ -278,11 +278,11 @@
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
-  "Google News %22AI%22+drummer": 1,
+  "Google News %22AI%22+drummer": 2,
   "Google News %22AI+music%22": 54,
-  "Google News Suno+OR+Udio": 30,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 22,
-  "Google News %22AI%22+music+producer+plugin": 0,
+  "Google News Suno+OR+Udio": 29,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 19,
+  "Google News %22AI%22+music+producer+plugin": 2,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 1,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 3,
