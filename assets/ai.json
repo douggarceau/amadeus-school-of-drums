@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:21Z",
+ "updated": "2026-12-19T00:35Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -58,14 +58,6 @@
    "release": true
   },
   {
-   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
-   "source": "Mixmag Asia",
-   "date": "2026-12-04",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "Suno Launches AI Remixing for Holiday Music",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
    "source": "Billboard",
@@ -77,6 +69,14 @@
    "title": "R&B/Soul leads SIQA\u2019s analysis of top AI-music genres of 2026",
    "link": "https://musically.com/2026/12/18/rb-soul-leads-siqas-analysis-of-top-ai-music-genres-of-2026/",
    "source": "Music Ally",
+   "date": "2026-12-18",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Think that earworm of a song might be AI? Here are 4 ways to tell, according to a music professor.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORmJpWV94dWZ5QUt1Snd3dGIzd18tZTExUHJnTG5HUnpzdWdvTC1ycEZzUmE4SXM4czAtRzk1eHhhOWVjbzJwVXVMQlhKNUExa2QxVkFiMWlpNnhKYUUtZHlvTjBVM0c4d1AzaFBXUjI4UQ?oc=5",
+   "source": "Mashable",
    "date": "2026-12-18",
    "kind": "NEWS",
    "release": false
@@ -117,14 +117,6 @@
    "title": "How Teenagers Think About Music & Where They Stand on AI",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmJFOW14SjlkaDNTNDFPUjRhQUYxVk5yWTRrT0xtallGLW5OcVZmN00ya1FCdWhTcEs0YmVnTm9BZ0pveXYwcG1Qd2xpbVhEYkJ6UkM1TGE3UEItWS1Oa0FYaDY2em1zT05PLVJ4WUhIdWo0U1hzUnlmY2tnSmxyM1NpRmtLWU5HRVEweUpDWExTUQ?oc=5",
    "source": "Billboard",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Think that earworm of a song might be AI? Here are 4 ways to tell, according to a music professor.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORmJpWV94dWZ5QUt1Snd3dGIzd18tZTExUHJnTG5HUnpzdWdvTC1ycEZzUmE4SXM4czAtRzk1eHhhOWVjbzJwVXVMQlhKNUExa2QxVkFiMWlpNnhKYUUtZHlvTjBVM0c4d1AzaFBXUjI4UQ?oc=5",
-   "source": "Mashable",
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": false
@@ -186,10 +178,18 @@
    "release": false
   },
   {
-   "title": "How are distributors tackling AI music? We asked three to find out",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczZqVU1hWmNnZHZFMFA5em9tbDFGcUh0dzZFWDZ1ZDRHbzU5cXI0dkU0OVlRZG5VLVM3Uk92SmdRa2F5Q3NHWF9DSFRVQXgtZzI4NFFIOGx2cDBxMkxHYnZ1QTJVTGtIMGtFeWtnLVY0d2p4Qmg2SmFiTGt4TFgzUE1fN2hwOTUxZ3d2bHRTbnpxSzhONHZYUUpGWkVMSDhE?oc=5",
-   "source": "Music Ally",
-   "date": "2026-12-10",
+   "title": "Carl Craig joins musicians' class-action lawsuit against Suno \u00b7 News \u27cb RA",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5oRHQ5RWIwVW42cGlGUDZTeWJHajk1cGV3aGw0TFBKVThCeHVNaTYwNUZmak9CTGlOVVNTeQ?oc=5",
+   "source": "Resident Advisor",
+   "date": "2026-12-08",
+   "kind": "PROBLEM",
+   "release": false
+  },
+  {
+   "title": "After fighting for independent music careers, they face another obstacle: AI copycats",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1hQczYzU2RQejlFbE13czFTc2UtWm4tUkc4QWRrVTZzVkFNbzhMT0h1bmNOQTVpRU1NQ3A1TWZuQkttT01ockZveF9fVndDOEt5b2J5MEdqYi16V0RRR1BhcHRraEtwNlp2U3hneUVPNVhBVkRBU014aXJiUU1GdDh6LTN4M3R6dFpzTjRMbU5kWVQwR1RySElUdDliMkJYdlp4RjU4Z1Y3UDJNYkdidjkzNVlaTEFxR0FPc0gzekRmbEhaVmc?oc=5",
+   "source": "NPR",
+   "date": "2026-12-07",
    "kind": "NEWS",
    "release": false
   }
@@ -273,7 +273,7 @@
   "Google News %22AI%22+drummer": 2,
   "Google News %22AI+music%22": 53,
   "Google News Suno+OR+Udio": 28,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 21,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 22,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
