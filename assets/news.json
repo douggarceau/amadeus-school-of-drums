@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-19T04:21Z",
+ "updated": "2026-12-19T08:21Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
   "Drummer's Review (8)",
   "Drumeo (8)",
-  "Sick Drummer Magazine (8)",
   "The UK Drum Show (8)",
   "Drummerworld (8)",
   "Scott K Fish (5)",
-  "The Drum Ninja (8)",
   "Electronic Drum Advisor (8)",
   "drum-tec (8)",
   "The Drummer's Journal (8)",
   "MusicRadar (8)"
  ],
  "errors": {
-  "Beat It": "HTTP Error 502: Bad Gateway"
+  "Beat It": "<urlopen error timed out>",
+  "Sick Drummer Magazine": "HTTP Error 403: Forbidden",
+  "The Drum Ninja": "mismatched tag: line 93, column 2"
  },
- "raw_count": 58,
+ "raw_count": 46,
  "items": [
   {
    "title": "Auden to write the next chapter of Natal Drums",
@@ -141,28 +141,10 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Meinl Chris Coleman Cymbal Set Review",
-   "link": "https://thedrumninja.com/meinl-chris-coleman-cymbal-set-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Gretsch Catalina EVO Review",
-   "link": "https://thedrumninja.com/gretsch-catalina-evo-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-12-02"
-  },
-  {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno",
    "link": "https://www.musicradar.com/music-tech/everything-starts-from-the-drums-how-arthur-hnatek-turns-live-drum-jams-into-leftfield-techno-using-ableton-hardware-samplers-and-self-trained-ai",
    "source": "MusicRadar",
    "date": "2026-12-01"
-  },
-  {
-   "title": "Starlight Drum Transcription",
-   "link": "https://thedrumninja.com/starlight-drum-transcription/",
-   "source": "The Drum Ninja",
-   "date": "2026-11-30"
   },
   {
    "title": "\u201cPunches well above its weight\u201d: Millenium Drums MPS-1500 Hybrid X review",
@@ -181,12 +163,6 @@
    "link": "https://drummersreview.com/news/nate-smith-from-michael-jackson-to-dave-holland-and-the-power-of-a-great-groove/",
    "source": "Drummer's Review",
    "date": "2026-11-29"
-  },
-  {
-   "title": "Money Drum Transcription",
-   "link": "https://thedrumninja.com/money-drum-transcription/",
-   "source": "The Drum Ninja",
-   "date": "2026-11-27"
   },
   {
    "title": "Got GAS? The 7 key stages of Gear Acquisition Syndrome",
@@ -237,28 +213,52 @@
    "date": "2026-11-02"
   },
   {
-   "title": "Roland TD-07KV2 Review",
-   "link": "https://thedrumninja.com/roland-td-07kv2-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-10-30"
-  },
-  {
-   "title": "EFNOTE PRO 501 Review",
-   "link": "https://thedrumninja.com/efnote-pro-501-review/",
-   "source": "The Drum Ninja",
-   "date": "2026-10-30"
-  },
-  {
-   "title": "By the Way Drum Transcription",
-   "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
-   "source": "The Drum Ninja",
-   "date": "2026-10-29"
-  },
-  {
    "title": "Roland Updates the Popular TD-07 Series V-Drums Lineup",
    "link": "https://theukdrumshow.com/product-news/roland-updates-the-popular-td-07-series-v-drums-lineup/",
    "source": "The UK Drum Show",
    "date": "2026-10-16"
+  },
+  {
+   "title": "The 6 Best Room Mics for Drums of 2026",
+   "link": "https://www.electronicdrumadvisor.com/best-room-mics-for-drums/",
+   "source": "Electronic Drum Advisor",
+   "date": "2026-10-15"
+  },
+  {
+   "title": "Medeli to make debut at The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/medeli-to-make-debut-at-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "150 Only: Drumeo \u00d7 SABIAN Bundle Lands at The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/150-only-drumeo-x-sabian-bundle-lands-at-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-07"
+  },
+  {
+   "title": "SWISS DRUM WORLD IS COMING TO THE UK DRUM SHOW 2026!",
+   "link": "https://theukdrumshow.com/show-news/swiss-drum-world-is-coming-to-the-uk-drum-show-2026/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "CJ HOKDAL: From \u201cThat Swedish Drummer\u201d to The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/cj-hokdal-from-that-swedish-drummer-to-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "Ohana Festival",
+   "link": "https://www.moderndrummer.com/2026/10/ohana-festival/",
+   "source": "Modern Drummer",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "LOUISE BARTLE | From Bedroom Drummer to Bloc Party",
+   "link": "https://theukdrumshow.com/show-news/louise-bartle-from-bedroom-drummer-to-bloc-party/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-01"
   }
  ]
 }

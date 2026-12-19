@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-19T04:21Z",
+ "updated": "2026-12-19T08:21Z",
  "items": [
+  {
+   "id": "ndASu9oRBlU",
+   "title": "Ben Sharp \u2013 \"Parents\" by YUNGBLUD | Live at The UK Drum Show 2026",
+   "source": "Gretsch",
+   "date": "2026-12-19",
+   "kind": "EVENT"
+  },
   {
    "id": "DTk5Tvzb_jQ",
    "title": "Last Music News of 2026 - Drum Talk TV News Desk Report - December 18, 2026",
    "source": "Drumtalk TV",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "kind": "TALK"
   },
   {
@@ -105,13 +112,6 @@
    "source": "Tama",
    "date": "2026-08-11",
    "kind": "DEMO"
-  },
-  {
-   "id": "yRrleOl5ly8",
-   "title": "PAISTE CYMBALS - Kiko Freitas - Studio Session & Interview",
-   "source": "Paiste",
-   "date": "2026-08-07",
-   "kind": "INTERVIEW"
   }
  ],
  "log": {
@@ -123,7 +123,7 @@
   "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
   "Tama": "UCTSkpJG7QWeungk9q6Je2_g UCTSkpJG7QWeungk9q6Je2_g TAMA Drums Official (4)",
   "Pearl": "UCmGi7DMBXl7aTOG1HDbRWoQ UCmGi7DMBXl7aTOG1HDbRWoQ Pearl Drums (1)",
-  "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (2)",
+  "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (3)",
   "Sabian skip UCJbu6KNGcKK5KsVAxLoh2xA": "sabiancymbals",
   "Sabian skip UCNmSiKDIL1GKy71hbnSMUvQ": "SabianOfficial",
   "Sabian": "search UCjuev7t4qod8_9btvIxIOgw Sabian Cymbals (0)",
@@ -134,11 +134,12 @@
   "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (0)",
   "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM": "search UCdQ5n3hrFnua3THe4Xoh9Tg NAMM Naomi Morales  (0)",
+  "NAMM": "search UCTv8tMyrYhWR29Zu2W-3hfg NAMM GENS (0)",
   "NAMM skip UC9aMx0tacVOH6VrxyZrVzVQ": "Grupo Namm",
+  "NAMM skip UCTIVN-Cf5cp0Qd30GWA6nSg": "Tri\u1ec7u Namm",
   "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
   "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
-  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble",
-  "Percussive Arts Society skip UCXcie4leLm1PJqr040u42Pw": "Fahad Malick"
+  "Percussive Arts Society skip UCXcie4leLm1PJqr040u42Pw": "Fahad Malick",
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
  }
 }
