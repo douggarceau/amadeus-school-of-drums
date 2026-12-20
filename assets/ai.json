@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:23Z",
+ "updated": "2026-12-20T16:26Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -50,12 +50,12 @@
    "release": true
   },
   {
-   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
-   "source": "DJ Mag",
-   "date": "2026-12-16",
+   "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-15",
    "kind": "PRODUCT",
-   "release": true
+   "release": false
   },
   {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
@@ -146,6 +146,14 @@
    "release": false
   },
   {
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
+   "source": "Ars Technica",
+   "date": "2026-12-15",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
    "title": "YouTube\u2019s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
@@ -184,14 +192,6 @@
    "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "What does the Getty Images / Stability AI ruling mean for music?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXBYV0dKcGw0enVLcGlTcngzWm5KWWtWMHJOdDhOcWZ0bVFXQk5BSHpuLWExcFhkc0l6TmRHYlV5N2lLMjFTQUp4czlDalExYUt4ei1RYlEtNjVZRHQ3RWs2bmowNDlXSmt2ZjIwMVNuN0pDdmZvM1liNng2UFFibGY3LWxTVXc5Q1E1d2h1WnhIWUNkR3FGdkFGaw?oc=5",
-   "source": "Music Ally",
-   "date": "2026-12-11",
-   "kind": "NEWS",
-   "release": false
   }
  ],
  "releases": [
@@ -212,11 +212,11 @@
    "release": true
   },
   {
-   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
-   "source": "DJ Mag",
-   "date": "2026-12-16",
-   "kind": "PRODUCT",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
+   "source": "Ars Technica",
+   "date": "2026-12-15",
+   "kind": "NEWS",
    "release": true
   },
   {
@@ -258,7 +258,7 @@
   "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
-  "MusicTech musictech.com/feed/": "error: HTTP Error 504: Gateway Time-out",
+  "MusicTech musictech.com": 1,
   "Rekkerd rekkerd.org": 2,
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
@@ -271,8 +271,8 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 54,
-  "Google News Suno+OR+Udio": 29,
+  "Google News %22AI+music%22": 53,
+  "Google News Suno+OR+Udio": 28,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
