@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:22Z",
+ "updated": "2026-12-20T12:23Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -258,7 +258,7 @@
   "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
-  "MusicTech musictech.com/feed/": "error: HTTP Error 502: Bad Gateway",
+  "MusicTech musictech.com/feed/": "error: HTTP Error 504: Gateway Time-out",
   "Rekkerd rekkerd.org": 2,
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
