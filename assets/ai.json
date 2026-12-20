@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:21Z",
+ "updated": "2026-12-20T08:22Z",
  "items": [
   {
    "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
@@ -50,12 +50,28 @@
    "release": true
   },
   {
+   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
+   "source": "DJ Mag",
+   "date": "2026-12-16",
+   "kind": "PRODUCT",
+   "release": true
+  },
+  {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1lKd3Qyb0FrbzV6bEZjeFB4Q0NQNUF0Q0ljbGJJMGNiZHFqSGRSWkVUd3Y0UVlEM051aTNKYXVLZG5rbDNZMzZYd0ljM0FJczF2WDZlSkJHdE41MTBQazJXVDFaQ0ZjNV82cXZwMlJIdTBzcWZXcW54T0t3ell5S0ZHOVM1WU5zbjNIZVZ0Szk2YWRVT3VqT09lYzRBVnhrdmZ5QzVIYWk5a2JKU0xVMzlYMVhwSFlPU2JobVJlSUt3Wmo5T1V4cmFxc2NHTU9PZHlSU1FVVVR2amtvWEtJSVpEZks0ejRiZDBLNlRJTU9uR005NWkycWNMcUV3RXBtcjE3Z0ZaajJDaDFxeDFRSg?oc=5",
    "source": "Music Business Worldwide",
    "date": "2026-12-05",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
+   "source": "Mixmag Asia",
+   "date": "2026-12-04",
+   "kind": "PRODUCT",
+   "release": false
   },
   {
    "title": "Suno Launches AI Remixing for Holiday Music",
@@ -130,14 +146,6 @@
    "release": false
   },
   {
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
-   "source": "Ars Technica",
-   "date": "2026-12-15",
-   "kind": "NEWS",
-   "release": true
-  },
-  {
    "title": "YouTube\u2019s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
@@ -184,14 +192,6 @@
    "date": "2026-12-11",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "How are distributors tackling AI music? We asked three to find out",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczZqVU1hWmNnZHZFMFA5em9tbDFGcUh0dzZFWDZ1ZDRHbzU5cXI0dkU0OVlRZG5VLVM3Uk92SmdRa2F5Q3NHWF9DSFRVQXgtZzI4NFFIOGx2cDBxMkxHYnZ1QTJVTGtIMGtFeWtnLVY0d2p4Qmg2SmFiTGt4TFgzUE1fN2hwOTUxZ3d2bHRTbnpxSzhONHZYUUpGWkVMSDhE?oc=5",
-   "source": "Music Ally",
-   "date": "2026-12-10",
-   "kind": "NEWS",
-   "release": false
   }
  ],
  "releases": [
@@ -212,11 +212,11 @@
    "release": true
   },
   {
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
-   "source": "Ars Technica",
-   "date": "2026-12-15",
-   "kind": "NEWS",
+   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
+   "source": "DJ Mag",
+   "date": "2026-12-16",
+   "kind": "PRODUCT",
    "release": true
   },
   {
@@ -258,7 +258,7 @@
   "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
-  "MusicTech musictech.com/feed/": "error: The read operation timed out",
+  "MusicTech musictech.com/feed/": "error: HTTP Error 502: Bad Gateway",
   "Rekkerd rekkerd.org": 2,
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
@@ -271,9 +271,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
   "Google News %22AI%22+drummer": 2,
-  "Google News %22AI+music%22": 52,
+  "Google News %22AI+music%22": 54,
   "Google News Suno+OR+Udio": 29,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 23,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
   "Google News %22AI%22+music+producer+plugin": 0,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
