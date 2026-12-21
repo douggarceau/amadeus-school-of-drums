@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:23Z",
+ "updated": "2026-12-21T08:27Z",
  "items": [
   {
    "id": "ndASu9oRBlU",
@@ -7,6 +7,48 @@
    "source": "Gretsch",
    "date": "2026-12-19",
    "kind": "EVENT"
+  },
+  {
+   "id": "DTk5Tvzb_jQ",
+   "title": "Last Music News of 2026 - Drum Talk TV News Desk Report - December 18, 2026",
+   "source": "Drumtalk TV",
+   "date": "2026-12-19",
+   "kind": "TALK"
+  },
+  {
+   "id": "RIHfgx2onl4",
+   "title": "Meinl Cymbals - Pure Alloy+Byzance - Ryan Seaman \"Public Transportation\" Demo",
+   "source": "Meinl",
+   "date": "2026-12-16",
+   "kind": "DEMO"
+  },
+  {
+   "id": "RCwIPo1bjg8",
+   "title": "DTTV's Drumming Injury Talk: Analyzing Posture 2!",
+   "source": "Drumtalk TV",
+   "date": "2026-12-12",
+   "kind": "TALK"
+  },
+  {
+   "id": "0OQaDMDE2gk",
+   "title": "Meinl Cymblas - Ramon Montagner - \"Entretantos e Finalmentes\" - Meinl Drum Festival 2026",
+   "source": "Meinl",
+   "date": "2026-12-11",
+   "kind": "EVENT"
+  },
+  {
+   "id": "H9FOYahZtX0",
+   "title": "Deen Castronovo Leaves Journey & More - Drum Talk TV News Desk Report - December 10, 2026",
+   "source": "Drumtalk TV",
+   "date": "2026-12-11",
+   "kind": "TALK"
+  },
+  {
+   "id": "1wgVdaPtH5M",
+   "title": "Ludwig Classic Maple Exotic | Waterfall Bubinga Drum Kit Demo",
+   "source": "Ludwig",
+   "date": "2026-12-04",
+   "kind": "DEMO"
   },
   {
    "id": "Oy7krWL0acs",
@@ -23,6 +65,48 @@
    "kind": "INTERVIEW"
   },
   {
+   "id": "pom6mHZhSe4",
+   "title": "Pearl Export Series + Sabian Cymbal Pack",
+   "source": "Pearl",
+   "date": "2026-11-06",
+   "kind": "EVENT"
+  },
+  {
+   "id": "_kk5TzXmbYg",
+   "title": "Austin Archey (Lorna Shore) Soundcheck @DIAMOND HALL Nagoya",
+   "source": "Tama",
+   "date": "2026-10-31",
+   "kind": "DEMO"
+  },
+  {
+   "id": "EAV7jBscmGM",
+   "title": "Ludwig 5x14 Black Beauty Snare Drum Demo",
+   "source": "Ludwig",
+   "date": "2026-10-30",
+   "kind": "DEMO"
+  },
+  {
+   "id": "19zE638F_Rk",
+   "title": "Ludwig 5x14 Hammered Black Beauty Snare Drum Demo",
+   "source": "Ludwig",
+   "date": "2026-10-30",
+   "kind": "DEMO"
+  },
+  {
+   "id": "85OoO1xwMVk",
+   "title": "Dan Wilding (CARCASS) Soundcheck @Daikanyama Space ODD",
+   "source": "Tama",
+   "date": "2026-10-02",
+   "kind": "DEMO"
+  },
+  {
+   "id": "yWToFFWz_bk",
+   "title": "Blake Richardson (BETWEEN THE BURIED AND ME) Soundcheck @Shibuya CYCLONE",
+   "source": "Tama",
+   "date": "2026-08-11",
+   "kind": "DEMO"
+  },
+  {
    "id": "yRrleOl5ly8",
    "title": "PAISTE CYMBALS - Kiko Freitas - Studio Session & Interview",
    "source": "Paiste",
@@ -31,39 +115,31 @@
   }
  ],
  "log": {
-  "DW Drums @UC2OQnpI3N1yWsgFMSN_sekA": "error: HTTP Error 503: Service Unavailable",
-  "DW Drums @@DWDrums": "error: HTTP Error 503: Service Unavailable",
-  "DW Drums": "not found",
-  "Ludwig @UCxdiLfkkokXj09724KntoOw": "error: HTTP Error 503: Service Unavailable",
-  "Ludwig": "not found",
-  "Meinl @UCZjkQtRELyrearglF3lYa8Q": "error: HTTP Error 503: Service Unavailable",
-  "Meinl": "not found",
-  "Meinl Drum Festival @UCfWNjFlMw-OGiLttkFGfHCA": "error: HTTP Error 503: Service Unavailable",
-  "Meinl Drum Festival": "not found",
-  "Roland @UC4vbiZMU_yrheYVZH393-Zw": "error: HTTP Error 503: Service Unavailable",
-  "Roland": "not found",
+  "DW Drums": "@DWDrums UC2OQnpI3N1yWsgFMSN_sekA dw drums (0)",
+  "Ludwig": "UCxdiLfkkokXj09724KntoOw UCxdiLfkkokXj09724KntoOw Ludwig Drums (3)",
+  "Meinl": "UCZjkQtRELyrearglF3lYa8Q UCZjkQtRELyrearglF3lYa8Q MEINL Cymbals (2)",
+  "Meinl Drum Festival": "UCfWNjFlMw-OGiLttkFGfHCA UCfWNjFlMw-OGiLttkFGfHCA meinldrumfestival (0)",
+  "Roland": "UC4vbiZMU_yrheYVZH393-Zw UC4vbiZMU_yrheYVZH393-Zw RolandChannel (0)",
   "Drumeo": "@drumeoofficial UCBiJBaDaM3K6vPVggLhTyWA Drumeo (0)",
-  "Tama @UCTSkpJG7QWeungk9q6Je2_g": "error: HTTP Error 503: Service Unavailable",
-  "Tama": "not found",
-  "Pearl @UCmGi7DMBXl7aTOG1HDbRWoQ": "error: HTTP Error 503: Service Unavailable",
-  "Pearl": "not found",
+  "Tama": "UCTSkpJG7QWeungk9q6Je2_g UCTSkpJG7QWeungk9q6Je2_g TAMA Drums Official (4)",
+  "Pearl": "UCmGi7DMBXl7aTOG1HDbRWoQ UCmGi7DMBXl7aTOG1HDbRWoQ Pearl Drums (1)",
   "Gretsch": "UCCi7ihBj53YSjNI9lY7nXtA UCCi7ihBj53YSjNI9lY7nXtA gretschdrumsusa (3)",
-  "Sabian @@SABIANcymbals": "error: HTTP Error 503: Service Unavailable",
-  "Sabian @@sabiancymbals": "error: HTTP Error 503: Service Unavailable",
-  "Sabian @@SABIANofficial": "error: HTTP Error 503: Service Unavailable",
-  "Sabian @search": "error: HTTP Error 503: Service Unavailable",
-  "Sabian": "search UCjuev7t4qod8_9btvIxIOgw Sabian Cymbals (0)",
+  "Sabian skip UCJbu6KNGcKK5KsVAxLoh2xA": "sabiancymbals",
+  "Sabian skip UCNmSiKDIL1GKy71hbnSMUvQ": "SabianOfficial",
+  "Sabian skip UC7nv8pKAI5cANMCwF2XUWkA": "Sabian Cymbalholics",
+  "Sabian": "search UCYMHPzMObdBSSjkhyk_P_nQ SABIAN Cymbals (0)",
+  "Sabian skip UC6s7A2zSO4Df4uwLVUX9JXQ": "Hazelshould Drums & Cymbals",
+  "Sabian skip UCKs0fKwxfNqR8uht7sgbtmQ": "Gruv Studio",
+  "Sabian skip UCklB97yaDHUw3ZP0VFKqFpw": "Drumium",
   "Paiste": "UC1F5S6gl2-dTch-TZ2q4b9Q UC1F5S6gl2-dTch-TZ2q4b9Q Paiste Cymbals (1)",
-  "Modern Drummer @UChdBw0Hg_27aS88DiG4p5qw": "error: HTTP Error 503: Service Unavailable",
-  "Modern Drummer": "not found",
-  "Drumtalk TV @UCXtZ8sYopX36If_QH6b4IJQ": "error: HTTP Error 503: Service Unavailable",
-  "Drumtalk TV": "not found",
+  "Modern Drummer": "UChdBw0Hg_27aS88DiG4p5qw UChdBw0Hg_27aS88DiG4p5qw Modern Drummer Official (0)",
+  "Drumtalk TV": "UCXtZ8sYopX36If_QH6b4IJQ UCXtZ8sYopX36If_QH6b4IJQ DrumTalkTV (6)",
   "NAMM @NAMM": "error: HTTP Error 404: Not Found",
-  "NAMM @@NAMMvideos": "error: HTTP Error 503: Service Unavailable",
-  "NAMM @search": "error: HTTP Error 503: Service Unavailable",
-  "NAMM": "not found",
-  "Percussive Arts Society @@PercussiveArtsSociety": "error: HTTP Error 503: Service Unavailable",
-  "Percussive Arts Society @search": "error: HTTP Error 503: Service Unavailable",
-  "Percussive Arts Society": "not found"
+  "NAMM": "search UCZlehyDYPTsny8SN-NHcyJg Namm (0)",
+  "NAMM skip UCskHtWjeXXvWvP2AQ9kTuHQ": "Elias Namm",
+  "Percussive Arts Society": "search UCNdbAtTAk6G5YrFuTFnCcAg Percussive Arts Society Philippines (0)",
+  "Percussive Arts Society skip UC5SzIbwvx2xPPU0B-6fQBfw": "The University of Alabama Percussion Stu",
+  "Percussive Arts Society skip UCXcie4leLm1PJqr040u42Pw": "Fahad Malick",
+  "Percussive Arts Society skip UC-B0wx_W7TKkb66dzumzY9A": "Millikin Percussion Ensemble"
  }
 }
