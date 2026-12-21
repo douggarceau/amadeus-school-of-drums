@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:26Z",
+ "updated": "2026-12-21T16:21Z",
  "items": [
   {
    "title": "Jimmy Jam on sampling, AI and his new EastWest drum machine plugin",
@@ -14,14 +14,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbEJPRWwzSVZGWVltVTA4bzUzZUowOFFrQVhaWHRnVURPWnVPOE1aQjN3RnRlMkkyYm1kdWc5TDhGRU1LMkJSQ0RhSjVIUEZXRHZzR0I0NGJpalVCX2VZcndPWHRoeHVBMlJxTXlKRU55dk1MQi1NQ3BiRVoyTW5DanVuVF92TnlBRHJWWHZZMnJTOGhwa0pGTnpFVTYxS3dsOFdmMFVUb202dUE0QXc0cjFTdG1YcEczZWh4WEM4Mmx2dWViZDZ4ZTZSRVZoZTZsSFJWQ3dHM3AtQXlWX1NsTEExYTJTWVZmV0Z4THh0T1o3QjRKSElkNDJsNy1MS2tyU0s1dXVNaUFDY2NvR3E5MA?oc=5",
    "source": "MusicRadar",
    "date": "2026-12-01",
-   "kind": "DRUMS",
-   "release": false
-  },
-  {
-   "title": "Premier League predictions: Chris Sutton v Kings of Leon drummer Nathan Followill - & AI",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdnJDSC1zQlBRQUk4VTR4c2FfS190VWdUOThPS3M0RnVILWZ0amI4TU9ZbW12YXZzSC1kYWlCbExCU0trZWExcENqaUFxTW5PLTJCT2VmRlh3YWV0MmsxcFJwdFEwbS05?oc=5",
-   "source": "BBC",
-   "date": "2026-11-26",
    "kind": "DRUMS",
    "release": false
   },
@@ -58,14 +50,6 @@
    "release": true
   },
   {
-   "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-15",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1lKd3Qyb0FrbzV6bEZjeFB4Q0NQNUF0Q0ljbGJJMGNiZHFqSGRSWkVUd3Y0UVlEM051aTNKYXVLZG5rbDNZMzZYd0ljM0FJczF2WDZlSkJHdE41MTBQazJXVDFaQ0ZjNV82cXZwMlJIdTBzcWZXcW54T0t3ell5S0ZHOVM1WU5zbjNIZVZ0Szk2YWRVT3VqT09lYzRBVnhrdmZ5QzVIYWk5a2JKU0xVMzlYMVhwSFlPU2JobVJlSUt3Wmo5T1V4cmFxc2NHTU9PZHlSU1FVVVR2amtvWEtJSVpEZks0ejRiZDBLNlRJTU9uR005NWkycWNMcUV3RXBtcjE3Z0ZaajJDaDFxeDFRSg?oc=5",
    "source": "Music Business Worldwide",
@@ -79,6 +63,14 @@
    "source": "Billboard",
    "date": "2026-12-02",
    "kind": "PRODUCT",
+   "release": true
+  },
+  {
+   "title": "Deezer rolls out one-click AI music filter",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmJNYU1XOUJJRTNHRkFzWnRxSkpmdWdwMF9mR0NEMDdHQzJUSXhqbHpKcExOVm5XMERqVDctTkdXUElieHpHZGt6VmFfc3Q1Z0x5cG40OHgwZGNSTzFIb3hWZGpxdlpZNnFrZGV2R1EtV1MyQWpJZHRDMWNHUkFidnVuc0ZjWFhqVXdvYktMZWhydw?oc=5",
+   "source": "Music Week",
+   "date": "2026-12-21",
+   "kind": "NEWS",
    "release": true
   },
   {
@@ -146,14 +138,6 @@
    "release": false
   },
   {
-   "title": "Save 70% on Staccato Pro AI-powered MIDI generator (lifetime license)",
-   "link": "https://rekkerd.org/staccato-pro-ai-powered-midi-generator-lifetime-license-sale/",
-   "source": "Rekkerd",
-   "date": "2026-12-15",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
    "source": "Ars Technica",
@@ -181,7 +165,7 @@
    "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rT3cxSFJ6and2T2VtZVZ4WE16ejNEa3lmcnlmRE5WTW5kTkFkWWg2ZGVPTVdPQXZvNjdkZVlMelc5UnVMR0o2emFTMU9pSHBhVXFxSGZaak9QeDJIbE5YR3BYSmVfMTViSERoOWxDVVgtaVd4YXNXM1NwZlNuSE0?oc=5",
    "source": "MusicTech",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "kind": "NEWS",
    "release": false
   },
@@ -190,6 +174,22 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHNEX3Q1U2lHNUJBd1o5Q2ttVGhpeTA4QXdOMjM5cmtudHZBWjRUY3BTenpVRHgyUjl1Y0VYRmtXTWRnZlUtTEcybXg3YjNvenM3UU5MdkxjTU4xbTdZU3RXS2loRXJ6ZC0zb1JTdGlBaHlXUkpsNnEyUjlDaXRYZ3RwNDlRS0VhMG9J?oc=5",
    "source": "Billboard",
    "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "What does the Getty Images / Stability AI ruling mean for music?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXBYV0dKcGw0enVLcGlTcngzWm5KWWtWMHJOdDhOcWZ0bVFXQk5BSHpuLWExcFhkc0l6TmRHYlV5N2lLMjFTQUp4czlDalExYUt4ei1RYlEtNjVZRHQ3RWs2bmowNDlXSmt2ZjIwMVNuN0pDdmZvM1liNng2UFFibGY3LWxTVXc5Q1E1d2h1WnhIWUNkR3FGdkFGaw?oc=5",
+   "source": "Music Ally",
+   "date": "2026-12-11",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "How are distributors tackling AI music? We asked three to find out",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczZqVU1hWmNnZHZFMFA5em9tbDFGcUh0dzZFWDZ1ZDRHbzU5cXI0dkU0OVlRZG5VLVM3Uk92SmdRa2F5Q3NHWF9DSFRVQXgtZzI4NFFIOGx2cDBxMkxHYnZ1QTJVTGtIMGtFeWtnLVY0d2p4Qmg2SmFiTGt4TFgzUE1fN2hwOTUxZ3d2bHRTbnpxSzhONHZYUUpGWkVMSDhE?oc=5",
+   "source": "Music Ally",
+   "date": "2026-12-10",
    "kind": "NEWS",
    "release": false
   }
@@ -201,6 +201,14 @@
    "source": "MusicRadar",
    "date": "2026-12-21",
    "kind": "DRUMS",
+   "release": true
+  },
+  {
+   "title": "Deezer rolls out one-click AI music filter",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmJNYU1XOUJJRTNHRkFzWnRxSkpmdWdwMF9mR0NEMDdHQzJUSXhqbHpKcExOVm5XMERqVDctTkdXUElieHpHZGt6VmFfc3Q1Z0x5cG40OHgwZGNSTzFIb3hWZGpxdlpZNnFrZGV2R1EtV1MyQWpJZHRDMWNHUkFidnVuc0ZjWFhqVXdvYktMZWhydw?oc=5",
+   "source": "Music Week",
+   "date": "2026-12-21",
+   "kind": "NEWS",
    "release": true
   },
   {
@@ -250,14 +258,6 @@
    "date": "2026-11-30",
    "kind": "NEWS",
    "release": true
-  },
-  {
-   "title": "\u2018Bye AI music\u2019: Tidal announces full ban on AI-generated songs \u2014 as Deezer reveals 57% of people have AI tunes lurking in their playlists",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNR1VsXzFWdWpTQ3NfVzd5d1lKeVdOckhVNkpKU21OalJuQzgzVVd4RnRiR2JLRm1KQURHczFJSHM4QkxwTXNjd1BQSHNONWJuXzB5SjV4c3VGXy1jYjQyd2NmOUxwVzZvTkl5NUhaNE5ZN0FlLThFUmdiOGxXUG1KNnEyN0pUQmhYRUp2TE5VRnd1SU90XzZLLWxPVHB6Z2xpSVo0WnhYcUQxSmdnZ1NwMEd6X3pEWDNJUE1XNzB5dHRSQkkzU2hxSFFSRkVuR0dxX2VrdVRxc0w3eHdaSHVHTnZlX3B4d21qZzJXTURfMHhpeEtHRjMxcEVFWHdIOU91ejloNTQzc0cyZ1k2MlJSbHRVTHYycTBHaWN1YnR3TmwxYWV2d1E?oc=5",
-   "source": "TechRadar",
-   "date": "2026-11-24",
-   "kind": "PROBLEM",
-   "release": true
   }
  ],
  "log": {
@@ -267,7 +267,7 @@
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
   "MusicTech musictech.com": 0,
-  "Rekkerd rekkerd.org": 2,
+  "Rekkerd rekkerd.org": 1,
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
@@ -278,14 +278,14 @@
   "TechCrunch techcrunch.com": 0,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
-  "Google News %22AI%22+drummer": 2,
+  "Google News news.google.com/rss/search?q=%22AI%22+drummer+when:3": "error: HTTP Error 429: Too Many Requests",
   "Google News %22AI+music%22": 51,
-  "Google News Suno+OR+Udio": 29,
+  "Google News Suno+OR+Udio": 28,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 27,
-  "Google News news.google.com/rss/search?q=%22AI%22+music+producer": "error: HTTP Error 429: Too Many Requests",
-  "Google News news.google.com/rss/search?q=%22AI%22+drum+plugin+OR": "error: HTTP Error 429: Too Many Requests",
+  "Google News %22AI%22+music+producer+plugin": 1,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 3,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
+  "Google News news.google.com/rss/search?q=%22AI%22+DAW+OR+%22Logi": "error: HTTP Error 429: Too Many Requests",
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
