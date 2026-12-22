@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:22Z",
+ "updated": "2026-12-22T20:21Z",
  "items": [
   {
    "title": "Jimmy Jam on sampling, AI and his new EastWest drum machine plugin",
@@ -82,20 +82,20 @@
    "release": true
   },
   {
-   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
-   "source": "Mixmag Asia",
-   "date": "2026-12-04",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "Suno Launches AI Remixing for Holiday Music",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
    "source": "Billboard",
    "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "Bernie Taupin Tells Anderson Cooper That \u2018AI Has No Heart\u2019 and That\u2019s Why It Will Never Replace Humans: \u2018Doesn\u2019t Work in Bernie\u00a0World\u2019",
+   "link": "https://www.billboard.com/music/music-news/bernie-taupin-anderson-cooper-ai-has-no-heart-songwriting-1236411970/",
+   "source": "Billboard",
+   "date": "2026-12-22",
+   "kind": "NEWS",
+   "release": false
   },
   {
    "title": "Who Decides What A.I. Music Is?",
@@ -111,14 +111,6 @@
    "source": "Digital Music News",
    "date": "2026-12-22",
    "kind": "PROBLEM",
-   "release": false
-  },
-  {
-   "title": "\u2018AI has no heart\u2019: Bernie Taupin on the future of music",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3F0TXl4OHpWRk00dHl6UnRnM2xxenRBRGs2T1VxZ1lQV3FlTmRaSzFNc00wc2RTa2JaYzR0R20yRURnZnZzSEhUcGxuZ0hrVDJrWXNhck1FQTgzRUgtTm1lellrdFJOVVo1TEU1bHBvOWZ6SUpyT0xyWjQ4Nksza3Y5TGxiN3dPRHNWZEN0b21EQnFqTzNRSjFucw?oc=5",
-   "source": "CNN",
-   "date": "2026-12-21",
-   "kind": "NEWS",
    "release": false
   },
   {
@@ -162,14 +154,6 @@
    "release": false
   },
   {
-   "title": "How Payments From Spotify\u2019s AI Music Remix Product Will Work",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFpvLVdpd0NvVWljV1FwRnQtMG02cWZuc0pUel9od1ZSZi1Qb1RyV0RycEF1NUY4ZTZGWVRPR0kxY00weDdfMGliMHBYSFkzNXljTUhjWTBnMFZQYTRLVGVMWnFTRDBGSFVRU1JHaDhYU0l1b1g1Y29yNHlTZTczM3ZtU0U?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXV3cWVpMEk4cGVvbzlVc2hEZEpQTXB5NWZycExuVmt0czdxd1JWZkhCd19lNy1JcFZoM2xoWE96aTNHSTJFd2o2UG9TUmZtMmY0aEp3OXpkVWItdGZmeTVlN2NxMktYTnNLYzFvaExJZ1M5RC04azladw?oc=5",
    "source": "Billboard",
@@ -191,6 +175,22 @@
    "source": "Digital Music News",
    "date": "2026-12-13",
    "kind": "PROBLEM",
+   "release": false
+  },
+  {
+   "title": "Independent artists demand consent before their music is used to train AI",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR1lWa3dhb1dVV2s4U193TFl5WFVkUDhzLVlQRzFsSzVnckxvZDFzVXNBN0tBbUhfZWFoVFFqRkkxOEhKb0NyY3JIOVo4WmFCOEx6ZzQyWGQ0VDNERExFUWlkemdhbDFXN2xPcjJFa1cyclJUNV9NRXJQX3RISUZDb2ZnV1R5dFl5cHY0c1NyQktZM3Q0MHJrWHNUWkxXX2hQZjZQUXJkby1uR1hVMGplRGxwLS1zZ3U2OXhtdnhB?oc=5",
+   "source": "NPR",
+   "date": "2026-12-12",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Suno Reinvents Music: What\u2019s Next?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEJjTmZELVZwN2JlUEtEX0NQLV92NEgyZFFFejl0cDdYN1VfMkpMa2dmbnNNMjFFMTVEd2MwenJXX09LcENSbmJlQU40X1NIMjE2UXItb0hOWEpMcWptV0J1b0Z3ckxfYWJBdjdOUDZWWHRpRW1kamJtNUx2OEpuVEY0VFNTQnN3Q0Zz?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-12",
+   "kind": "NEWS",
    "release": false
   }
  ],
@@ -271,7 +271,7 @@
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
-  "Billboard www.billboard.com": 0,
+  "Billboard www.billboard.com": 1,
   "Modern Drummer www.moderndrummer.com": 0,
   "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 0,
@@ -279,13 +279,13 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 57,
+  "Google News %22AI+music%22": 56,
   "Google News Suno+OR+Udio": 30,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 27,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 25,
   "Google News %22AI%22+music+producer+plugin": 1,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 2,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
