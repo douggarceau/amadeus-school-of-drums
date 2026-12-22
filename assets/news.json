@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:37Z",
+ "updated": "2026-12-22T04:22Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -18,8 +18,20 @@
  "errors": {
   "Beat It": "HTTP Error 502: Bad Gateway"
  },
- "raw_count": 58,
+ "raw_count": 59,
  "items": [
+  {
+   "title": "Kenny Aronoff Discusses Joey Kramer\u2019s Limited Return to Aerosmith",
+   "link": "https://www.drummingnewsnetwork.com/kenny-aronoff-discusses-joey-kramers-limited-return-to-aerosmith/",
+   "source": "Drumming News Network",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Protected: Sick Drummer Magazine \u2013 Favorite Drumming Albums of 2026",
+   "link": "https://sickdrummermagazine.com/news/latest-news/sick-drummer-magazine-favorite-drumming-albums-of-2026/",
+   "source": "Sick Drummer Magazine",
+   "date": "2026-12-22"
+  },
   {
    "title": "\u201cThey will build on everything the brand stands for\u201d: Natal Drums has been bought by Auden",
    "link": "https://www.musicradar.com/drums/drummers-care-deeply-about-natal-and-im-confident-auden-will-build-on-everything-the-brand-stands-for-natal-drums-has-been-bought-by-the-auden-musical-instrument-company",
@@ -95,12 +107,6 @@
   {
    "title": "A Timeline of Deen Castronovo\u2019s Health Issues",
    "link": "https://www.drummingnewsnetwork.com/a-timeline-of-deen-castronovos-health-issues/",
-   "source": "Drumming News Network",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Journey Enlists Brian Tichy Following Deen Castronovo\u2019s Departure",
-   "link": "https://www.drummingnewsnetwork.com/journey-enlists-brian-tichy-following-deen-castronovos-departure/",
    "source": "Drumming News Network",
    "date": "2026-12-14"
   },
@@ -253,12 +259,6 @@
    "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
    "source": "The Drum Ninja",
    "date": "2026-10-29"
-  },
-  {
-   "title": "Roland Updates the Popular TD-07 Series V-Drums Lineup",
-   "link": "https://theukdrumshow.com/product-news/roland-updates-the-popular-td-07-series-v-drums-lineup/",
-   "source": "The UK Drum Show",
-   "date": "2026-10-16"
   }
  ]
 }
