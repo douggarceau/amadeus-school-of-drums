@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:24Z",
+ "updated": "2026-12-22T12:25Z",
  "items": [
   {
    "title": "Jimmy Jam on sampling, AI and his new EastWest drum machine plugin",
@@ -58,14 +58,6 @@
    "release": false
   },
   {
-   "title": "Timedomain updates ACE Studio to v2.2.0 incl. 8 new AI instruments",
-   "link": "https://rekkerd.org/timedomain-updates-ace-studio-to-v2-2-0-incl-8-new-ai-instruments/",
-   "source": "Rekkerd",
-   "date": "2026-12-16",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ1lKd3Qyb0FrbzV6bEZjeFB4Q0NQNUF0Q0ljbGJJMGNiZHFqSGRSWkVUd3Y0UVlEM051aTNKYXVLZG5rbDNZMzZYd0ljM0FJczF2WDZlSkJHdE41MTBQazJXVDFaQ0ZjNV82cXZwMlJIdTBzcWZXcW54T0t3ell5S0ZHOVM1WU5zbjNIZVZ0Szk2YWRVT3VqT09lYzRBVnhrdmZ5QzVIYWk5a2JKU0xVMzlYMVhwSFlPU2JobVJlSUt3Wmo5T1V4cmFxc2NHTU9PZHlSU1FVVVR2amtvWEtJSVpEZks0ejRiZDBLNlRJTU9uR005NWkycWNMcUV3RXBtcjE3Z0ZaajJDaDFxeDFRSg?oc=5",
    "source": "Music Business Worldwide",
@@ -88,6 +80,14 @@
    "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "Who Decides What A.I. Music Is?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-22",
+   "kind": "NEWS",
+   "release": false
   },
   {
    "title": "\u2018AI has no heart\u2019: Bernie Taupin on the future of music",
@@ -186,7 +186,7 @@
    "release": true
   },
   {
-   "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
+   "title": "YouTube\u2019s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
    "source": "Digital Music News",
    "date": "2026-12-13",
@@ -216,14 +216,6 @@
    "link": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
    "source": "Music Ally",
    "date": "2026-12-18",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
-   "title": "Timedomain updates ACE Studio to v2.2.0 incl. 8 new AI instruments",
-   "link": "https://rekkerd.org/timedomain-updates-ace-studio-to-v2-2-0-incl-8-new-ai-instruments/",
-   "source": "Rekkerd",
-   "date": "2026-12-16",
    "kind": "PRODUCT",
    "release": true
   },
@@ -258,6 +250,14 @@
    "date": "2026-11-30",
    "kind": "NEWS",
    "release": true
+  },
+  {
+   "title": "\u2018Bye AI music\u2019: Tidal announces full ban on AI-generated songs \u2014 as Deezer reveals 57% of people have AI tunes lurking in their playlists",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNR1VsXzFWdWpTQ3NfVzd5d1lKeVdOckhVNkpKU21OalJuQzgzVVd4RnRiR2JLRm1KQURHczFJSHM4QkxwTXNjd1BQSHNONWJuXzB5SjV4c3VGXy1jYjQyd2NmOUxwVzZvTkl5NUhaNE5ZN0FlLThFUmdiOGxXUG1KNnEyN0pUQmhYRUp2TE5VRnd1SU90XzZLLWxPVHB6Z2xpSVo0WnhYcUQxSmdnZ1NwMEd6X3pEWDNJUE1XNzB5dHRSQkkzU2hxSFFSRkVuR0dxX2VrdVRxc0w3eHdaSHVHTnZlX3B4d21qZzJXTURfMHhpeEtHRjMxcEVFWHdIOU91ejloNTQzc0cyZ1k2MlJSbHRVTHYycTBHaWN1YnR3TmwxYWV2d1E?oc=5",
+   "source": "TechRadar",
+   "date": "2026-11-24",
+   "kind": "PROBLEM",
+   "release": true
   }
  ],
  "log": {
@@ -267,7 +267,7 @@
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
   "MusicTech musictech.com": 0,
-  "Rekkerd rekkerd.org": 1,
+  "Rekkerd rekkerd.org": 0,
   "Music Ally musically.com": 4,
   "Hypebot www.hypebot.com/feed/": "error: HTTP Error 404: Not Found",
   "Attack Magazine www.attackmagazine.com": 0,
@@ -279,11 +279,11 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 54,
-  "Google News Suno+OR+Udio": 29,
+  "Google News %22AI+music%22": 58,
+  "Google News Suno+OR+Udio": 30,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 27,
-  "Google News %22AI%22+music+producer+plugin": 1,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
+  "Google News %22AI%22+music+producer+plugin": 0,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 3,
   "Google News %22AI%22+stem+separation": 2,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
