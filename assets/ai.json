@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:26Z",
+ "updated": "2026-12-23T16:21Z",
  "items": [
   {
    "title": "Jimmy Jam on sampling, AI and his new EastWest drum machine plugin",
@@ -42,28 +42,12 @@
    "release": true
   },
   {
-   "title": "Native Instruments opens up Maschine+ to custom firmware, third-party plugins and AI control",
-   "link": "https://www.musicradar.com/music-tech/native-instruments-opens-up-maschine-to-custom-firmware-third-party-plugins-and-ai-control",
-   "source": "MusicRadar",
-   "date": "2026-12-17",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "Superfans app OpenWav to close as startup pivots to AI agents",
    "link": "https://musically.com/2026/12/17/superfans-app-openwav-to-close-as-startup-pivots-to-ai-agents/",
    "source": "Music Ally",
    "date": "2026-12-17",
    "kind": "PRODUCT",
    "release": false
-  },
-  {
-   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
-   "source": "DJ Mag",
-   "date": "2026-12-16",
-   "kind": "PRODUCT",
-   "release": true
   },
   {
    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts \u2013 and launching a tool to detect AI clones of artists\u2019 singing voices",
@@ -90,6 +74,14 @@
    "release": true
   },
   {
+   "title": "Who Decides What A.I. Music Is?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-23",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
    "title": "Wise Music's Suno and Anthropic Lawsuits Quickly Move Forward",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnNUhJQ3VVckllbE5aMGE4cWxkRUFLQkpGUFdjRTFITWdqb2RwNndtdUdVLXVLYWowaDF2VWRZbC1hYWRLUDEyMmN6LTNMNFZjclZyLU5mbllNdlBwYWN0YzZmOWx1c2t3SWNRSVpaVlY0azRQOEMw?oc=5",
    "source": "Digital Music News",
@@ -102,14 +94,6 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGwwS2ZEakp6WnZjR0FnLU1CWC1ra2dkMzZuLWFZYWlXRXB1WWxKUDBLLWROSUxaYXh3OWhEUUxROXZobmFIeVM4djVmMEZUQ3Mtc3N1eTYwUE0xN0lTRE94SWVfN25mNmN1NDROWXM1cmNVZzZsOGJ3d29zWVd6Z2h3?oc=5",
    "source": "Digital Music News",
    "date": "2026-12-23",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "Who Decides What A.I. Music Is?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-22",
    "kind": "NEWS",
    "release": false
   },
@@ -170,14 +154,6 @@
    "release": false
   },
   {
-   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": true
-  },
-  {
    "title": "How Payments From Spotify\u2019s AI Music Remix Product Will Work",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFpvLVdpd0NvVWljV1FwRnQtMG02cWZuc0pUel9od1ZSZi1Qb1RyV0RycEF1NUY4ZTZGWVRPR0kxY00weDdfMGliMHBYSFkzNXljTUhjWTBnMFZQYTRLVGVMWnFTRDBGSFVRU1JHaDhYU0l1b1g1Y29yNHlTZTczM3ZtU0U?oc=5",
    "source": "Billboard",
@@ -186,12 +162,36 @@
    "release": false
   },
   {
+   "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
    "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXV3cWVpMEk4cGVvbzlVc2hEZEpQTXB5NWZycExuVmt0czdxd1JWZkhCd19lNy1JcFZoM2xoWE96aTNHSTJFd2o2UG9TUmZtMmY0aEp3OXpkVWItdGZmeTVlN2NxMktYTnNLYzFvaExJZ1M5RC04azladw?oc=5",
    "source": "Billboard",
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": false
+  },
+  {
+   "title": "How Teenagers Think About Music & Where They Stand on AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmJFOW14SjlkaDNTNDFPUjRhQUYxVk5yWTRrT0xtallGLW5OcVZmN00ya1FCdWhTcEs0YmVnTm9BZ0pveXYwcG1Qd2xpbVhEYkJ6UkM1TGE3UEItWS1Oa0FYaDY2em1zT05PLVJ4WUhIdWo0U1hzUnlmY2tnSmxyM1NpRmtLWU5HRVEweUpDWExTUQ?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
+   "source": "Ars Technica",
+   "date": "2026-12-15",
+   "kind": "NEWS",
+   "release": true
   }
  ],
  "releases": [
@@ -220,18 +220,18 @@
    "release": true
   },
   {
-   "title": "Google launches Lyria 4 AI music model \u2018built to work like a collaborator in the studio\u2019",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTFvNDlsYXBGbFUxZVM3ZEVkcWNMcTFPbDJSdUhxWEJTQk9paGc1ZUV4U3VlalZlazYyYmZja0J6NU1wYVJORTlIcDV0Q2g0SEpPNTAybDAwdUlhQTZ0MjZvTnRUY3RlcElya0E5RDdBSzU5UzBYNEQ2Q25fWlVicjlIYVdNVF9oRThBR0FSQ2pzSWlNVDhj?oc=5",
-   "source": "DJ Mag",
-   "date": "2026-12-16",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
    "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5",
    "source": "Music Business Worldwide",
    "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": true
+  },
+  {
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
+   "source": "Ars Technica",
+   "date": "2026-12-15",
    "kind": "NEWS",
    "release": true
   },
@@ -279,9 +279,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 56,
+  "Google News %22AI+music%22": 57,
   "Google News Suno+OR+Udio": 31,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 26,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 28,
   "Google News %22AI%22+music+producer+plugin": 1,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 3,
