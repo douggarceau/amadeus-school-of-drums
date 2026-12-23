@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:38Z",
+ "updated": "2026-12-23T04:24Z",
  "items": [
   {
    "title": "Jimmy Jam on sampling, AI and his new EastWest drum machine plugin",
@@ -90,6 +90,14 @@
    "release": true
   },
   {
+   "title": "Who Decides What A.I. Music Is?",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-23",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
    "title": "Wise Music's Suno and Anthropic Lawsuits Quickly Move Forward",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnNUhJQ3VVckllbE5aMGE4cWxkRUFLQkpGUFdjRTFITWdqb2RwNndtdUdVLXVLYWowaDF2VWRZbC1hYWRLUDEyMmN6LTNMNFZjclZyLU5mbllNdlBwYWN0YzZmOWx1c2t3SWNRSVpaVlY0azRQOEMw?oc=5",
    "source": "Digital Music News",
@@ -98,10 +106,10 @@
    "release": false
   },
   {
-   "title": "Who Decides What A.I. Music Is?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-22",
+   "title": "Bernie Taupin Says \u2018AI Has No Business in the Arts\u2019 As Disinterest in GenAI Music Grows",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGwwS2ZEakp6WnZjR0FnLU1CWC1ra2dkMzZuLWFZYWlXRXB1WWxKUDBLLWROSUxaYXh3OWhEUUxROXZobmFIeVM4djVmMEZUQ3Mtc3N1eTYwUE0xN0lTRE94SWVfN25mNmN1NDROWXM1cmNVZzZsOGJ3d29zWVd6Z2h3?oc=5",
+   "source": "Digital Music News",
+   "date": "2026-12-23",
    "kind": "NEWS",
    "release": false
   },
@@ -114,10 +122,10 @@
    "release": false
   },
   {
-   "title": "\u2018AI has no heart\u2019: Bernie Taupin on the future of music",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3F0TXl4OHpWRk00dHl6UnRnM2xxenRBRGs2T1VxZ1lQV3FlTmRaSzFNc00wc2RTa2JaYzR0R20yRURnZnZzSEhUcGxuZ0hrVDJrWXNhck1FQTgzRUgtTm1lellrdFJOVVo1TEU1bHBvOWZ6SUpyT0xyWjQ4Nksza3Y5TGxiN3dPRHNWZEN0b21EQnFqTzNRSjFucw?oc=5",
-   "source": "CNN",
-   "date": "2026-12-21",
+   "title": "As AI songs get better, it\u2019s harder to tell what\u2019s real and what\u2019s not",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREFGX0NPd1A0NkE4ZC02dFlqcWNTbm9VWTM2NERGNXc5aWVhV0YzQ2UzTXVQM3dwZGg4M0lFaUVvTkNlMWZ2RGh5NjN0TlpZZm9tRXcwak9VWUM3Y0FyeHdYNHRqbTNERHdjdlpwUUEta3lzbEpDNGtTSHV4U3RXT3ZsMzlKQmhyalhQRTRLcEZ6WFpTOGRnbzRLSFBLVUF4VUJ0TEFDYloyLUNCSWJXaA?oc=5",
+   "source": "NPR",
+   "date": "2026-12-22",
    "kind": "NEWS",
    "release": false
   },
@@ -183,14 +191,6 @@
    "source": "Billboard",
    "date": "2026-12-16",
    "kind": "NEWS",
-   "release": false
-  },
-  {
-   "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-13",
-   "kind": "PROBLEM",
    "release": false
   }
  ],
@@ -280,10 +280,10 @@
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
   "Google News %22AI+music%22": 57,
-  "Google News Suno+OR+Udio": 31,
+  "Google News Suno+OR+Udio": 30,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 26,
   "Google News %22AI%22+music+producer+plugin": 1,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 3,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
