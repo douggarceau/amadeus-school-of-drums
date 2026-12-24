@@ -1,10 +1,12 @@
 {
- "updated": "2026-12-24T00:37Z",
+ "updated": "2026-12-24T04:22Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
+  "Drummer's Review (8)",
   "Drumeo (8)",
   "Sick Drummer Magazine (8)",
+  "The UK Drum Show (8)",
   "Drummerworld (8)",
   "Scott K Fish (5)",
   "The Drum Ninja (8)",
@@ -14,11 +16,9 @@
   "MusicRadar (8)"
  ],
  "errors": {
-  "Drummer's Review": "mismatched tag: line 93, column 2",
-  "Beat It": "HTTP Error 502: Bad Gateway",
-  "The UK Drum Show": "mismatched tag: line 93, column 2"
+  "Beat It": "HTTP Error 502: Bad Gateway"
  },
- "raw_count": 43,
+ "raw_count": 59,
  "items": [
   {
    "title": "Drummer Kayvon Gordon Explores Rhythm, Improvisation and Musical Identity",
@@ -69,6 +69,12 @@
    "date": "2026-12-19"
   },
   {
+   "title": "Auden to write the next chapter of Natal Drums",
+   "link": "https://drummersreview.com/news/auden-to-write-the-next-chapter-of-natal-drums/",
+   "source": "Drummer's Review",
+   "date": "2026-12-18"
+  },
+  {
    "title": "Roger Taylor joins The Darkness on stage to sing Queen\u2019s Radio Ga Ga \u2013 with his son playing the drums",
    "link": "https://www.musicradar.com/artists/roger-taylor-joins-the-darkness-on-stage-to-sing-queens-radio-ga-ga-with-his-son-playing-the-drums",
    "source": "MusicRadar",
@@ -99,10 +105,34 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Obituary Dean Castronovo",
+   "link": "https://drummersreview.com/news/obituary-dean-castronovo/",
+   "source": "Drummer's Review",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Sonor Momentum Birch: Small Kit, BIG Sound",
+   "link": "https://drummersreview.com/news/sonor-momentum-birch-small-kit-big-sound/",
+   "source": "Drummer's Review",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Baard Kolstad: \u201cThere Is Space for All of Us\u201d",
+   "link": "https://drummersreview.com/news/baard-kolstad-there-is-space-for-all-of-us/",
+   "source": "Drummer's Review",
+   "date": "2026-12-14"
+  },
+  {
    "title": "Rush at Desert Diamond Arena in Glendale, AZ on December 1 and 3",
    "link": "https://www.moderndrummer.com/2026/12/rush-at-desert-diamond-arena-in-glendale-az-on-december-1-and-3/",
    "source": "Modern Drummer",
    "date": "2026-12-11"
+  },
+  {
+   "title": "El Estepario: \u201cYou are not playing to be better than anybody\u201d",
+   "link": "https://drummersreview.com/news/el-estepario-you-are-not-playing-to-be-better-than-anybody/",
+   "source": "Drummer's Review",
+   "date": "2026-12-09"
   },
   {
    "title": "The 2026 Drumeo Awards: Meet the Nominees",
@@ -111,9 +141,21 @@
    "date": "2026-12-09"
   },
   {
+   "title": "Sonor Craftsmen\u2019s Collection Vintage in African Marble: 150 Years in the Making",
+   "link": "https://drummersreview.com/news/sonor-craftsmens-collection-vintage-in-african-marble-150-years-in-the-making/",
+   "source": "Drummer's Review",
+   "date": "2026-12-08"
+  },
+  {
    "title": "DARKER WAVES FESTIVAL",
    "link": "https://www.moderndrummer.com/2026/12/darker-waves-festival/",
    "source": "Modern Drummer",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Boutique Audio Plugin Developer RC MIX Introduces RC KICK and RC SNARE 2.0",
+   "link": "https://drummersreview.com/news/boutique-audio-plugin-developer-rc-mix-introduces-rc-kick-and-rc-snare-2-0/",
+   "source": "Drummer's Review",
    "date": "2026-12-03"
   },
   {
@@ -151,6 +193,12 @@
    "link": "https://www.musicradar.com/drums/drum-gear/are-your-fingers-fast-enough-to-click-on-this-beatylicious-cyber-monday-deal-on-yamahas-fgdp-50-drum-pad-lets-find-out",
    "source": "MusicRadar",
    "date": "2026-11-30"
+  },
+  {
+   "title": "Nate Smith: From Michael Jackson to Dave Holland and the Power of a Great Groove",
+   "link": "https://drummersreview.com/news/nate-smith-from-michael-jackson-to-dave-holland-and-the-power-of-a-great-groove/",
+   "source": "Drummer's Review",
+   "date": "2026-11-29"
   },
   {
    "title": "Money Drum Transcription",
@@ -211,54 +259,6 @@
    "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
    "source": "The Drum Ninja",
    "date": "2026-10-29"
-  },
-  {
-   "title": "The 6 Best Room Mics for Drums of 2026",
-   "link": "https://www.electronicdrumadvisor.com/best-room-mics-for-drums/",
-   "source": "Electronic Drum Advisor",
-   "date": "2026-10-15"
-  },
-  {
-   "title": "Don\u2019t Stop Me Now Drum Transcription",
-   "link": "https://thedrumninja.com/dont-stop-me-now-drum-transcription/",
-   "source": "The Drum Ninja",
-   "date": "2026-10-13"
-  },
-  {
-   "title": "Ohana Festival",
-   "link": "https://www.moderndrummer.com/2026/10/ohana-festival/",
-   "source": "Modern Drummer",
-   "date": "2026-10-02"
-  },
-  {
-   "title": "Kevin Paradis \u2013 Agonanist \u2013 Effacement \u2013 Exclusive Drum Play-through",
-   "link": "https://sickdrummermagazine.com/news/latest-news/kevin-paradis-agonanist-effacement-drum-play-through/",
-   "source": "Sick Drummer Magazine",
-   "date": "2026-09-29"
-  },
-  {
-   "title": "WOODIES Drumsticks Review",
-   "link": "https://sickdrummermagazine.com/s1-news/c82-product-reviews/woodies-drumsticks-review-why-the-5a-long-won-me-over/",
-   "source": "Sick Drummer Magazine",
-   "date": "2026-09-17"
-  },
-  {
-   "title": "Zed Amarin \u2013 Esodic \u2013 Of The Grave \u2013 Drum Play-through",
-   "link": "https://sickdrummermagazine.com/news/latest-news/zed-amarin-esodic-of-the-grave-drum-play-through/",
-   "source": "Sick Drummer Magazine",
-   "date": "2026-09-16"
-  },
-  {
-   "title": "Modern Drummer Announces Celeste Fox as the 2026 Winner of the Neil Peart Spirit of Drumming Scholarship",
-   "link": "https://www.moderndrummer.com/2026/09/modern-drummer-announces-celeste-fox-as-the-2026-winner-of-the-neil-peart-spirit-of-drumming-scholarship/",
-   "source": "Modern Drummer",
-   "date": "2026-09-15"
-  },
-  {
-   "title": "Modern Drummer presents Eric Singer\u2019s KISS Kruise Drum Off",
-   "link": "https://www.moderndrummer.com/2026/09/modern-drummer-presents-eric-singers-kiss-kruise-drum-off/",
-   "source": "Modern Drummer",
-   "date": "2026-09-14"
   }
  ]
 }
