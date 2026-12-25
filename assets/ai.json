@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:22Z",
+ "updated": "2026-12-25T20:21Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -50,6 +50,14 @@
    "release": false
   },
   {
+   "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUY2YUxvZ3NCMEFsdWhwb3pIMTBNMFo2amNZeG9QZHVleE1EeHRoOXBjNy1XMWtEeTh1aDd0NEhBdnhNQ25CQ2ZuS2t6UTdkWlhLdDhzaHFRdDQwWFRzYVZ6eV8yTkpRR1lIczR3aHZPcEJPdWQzcHMyS1R4YnpIclp6d2lnRzROM2hseHdXS0p3QQ?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-11",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
    "title": "Suno Launches AI Remixing for Holiday Music",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
    "source": "Billboard",
@@ -61,6 +69,14 @@
    "title": "Bernie Taupin Says \u2018AI Has No Business in the Arts\u2019 As Disinterest in GenAI Music Grows",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGwwS2ZEakp6WnZjR0FnLU1CWC1ra2dkMzZuLWFZYWlXRXB1WWxKUDBLLWROSUxaYXh3OWhEUUxROXZobmFIeVM4djVmMEZUQ3Mtc3N1eTYwUE0xN0lTRE94SWVfN25mNmN1NDROWXM1cmNVZzZsOGJ3d29zWVd6Z2h3?oc=5",
    "source": "Digital Music News",
+   "date": "2026-12-23",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "\u201cIt\u2019s incredibly depressing\u201d: Dom Dolla speaks out on the rise of AI music on Beatport",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3otY1d5d2xWS2dmdTNvbklJVl81SHR0Ql9DRHhTQ2VhTjFNMENweEt0Z3JWbW5wNmpjdC1pVFg5Vk1ZV0lTeGFoekc2M25fLS1RUmJfdnlxMlVzSU5UM0ZtOEpKajhESDZYbGUtSDZfQmxTUW9kVFpaYW05WHQ2Wkk1cTV2QnZsdFBwOTFjdFJsQzNCMkFIVjRlaw?oc=5",
+   "source": "DJ Mag",
    "date": "2026-12-23",
    "kind": "NEWS",
    "release": false
@@ -176,22 +192,6 @@
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5",
-   "source": "Ars Technica",
-   "date": "2026-12-15",
-   "kind": "NEWS",
-   "release": true
-  },
-  {
-   "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-13",
-   "kind": "PROBLEM",
-   "release": false
   }
  ],
  "releases": [
@@ -263,8 +263,8 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 4,
-  "Google News %22AI+music%22": 46,
-  "Google News Suno+OR+Udio": 32,
+  "Google News %22AI+music%22": 47,
+  "Google News Suno+OR+Udio": 34,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
   "Google News %22AI%22+music+producer+plugin": 2,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
