@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:24Z",
+ "updated": "2026-12-25T12:25Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -50,14 +50,6 @@
    "release": false
   },
   {
-   "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-15",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUY2YUxvZ3NCMEFsdWhwb3pIMTBNMFo2amNZeG9QZHVleE1EeHRoOXBjNy1XMWtEeTh1aDd0NEhBdnhNQ25CQ2ZuS2t6UTdkWlhLdDhzaHFRdDQwWFRzYVZ6eV8yTkpRR1lIczR3aHZPcEJPdWQzcHMyS1R4YnpIclp6d2lnRzROM2hseHdXS0p3QQ?oc=5",
    "source": "Billboard",
@@ -80,14 +72,6 @@
    "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
-  },
-  {
-   "title": "Think that earworm of a song might be AI? Here are 4 ways to tell, according to a music professor.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORmJpWV94dWZ5QUt1Snd3dGIzd18tZTExUHJnTG5HUnpzdWdvTC1ycEZzUmE4SXM4czAtRzk1eHhhOWVjbzJwVXVMQlhKNUExa2QxVkFiMWlpNnhKYUUtZHlvTjBVM0c4d1AzaFBXUjI4UQ?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-25",
-   "kind": "NEWS",
-   "release": false
   },
   {
    "title": "Bernie Taupin Says \u2018AI Has No Business in the Arts\u2019 As Disinterest in GenAI Music Grows",
@@ -192,6 +176,22 @@
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": false
+  },
+  {
+   "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXV3cWVpMEk4cGVvbzlVc2hEZEpQTXB5NWZycExuVmt0czdxd1JWZkhCd19lNy1JcFZoM2xoWE96aTNHSTJFd2o2UG9TUmZtMmY0aEp3OXpkVWItdGZmeTVlN2NxMktYTnNLYzFvaExJZ1M5RC04azladw?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "How Teenagers Think About Music & Where They Stand on AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmJFOW14SjlkaDNTNDFPUjRhQUYxVk5yWTRrT0xtallGLW5OcVZmN00ya1FCdWhTcEs0YmVnTm9BZ0pveXYwcG1Qd2xpbVhEYkJ6UkM1TGE3UEItWS1Oa0FYaDY2em1zT05PLVJ4WUhIdWo0U1hzUnlmY2tnSmxyM1NpRmtLWU5HRVEweUpDWExTUQ?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
   }
  ],
  "releases": [
@@ -263,7 +263,7 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 4,
-  "Google News %22AI+music%22": 46,
+  "Google News %22AI+music%22": 45,
   "Google News Suno+OR+Udio": 31,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 25,
   "Google News %22AI%22+music+producer+plugin": 2,
