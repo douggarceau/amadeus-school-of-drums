@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:21Z",
+ "updated": "2026-12-25T00:37Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -34,14 +34,6 @@
    "release": true
   },
   {
-   "title": "Suno Releases Studio Version 2.1 with Three New Features: Vocal Tune, Actions, and Video Tracks",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY3Nudkprd0lwR0ZxQnlQSjFrQkVRc0wyUUpBTlJ3XzZycXowSTdJemM5VXBPRlRqdDY1UUJEb1dUbmxoR0tnSFI1cWJJV3JhX2V3eEpOcUFyVnltQ21pb1EwNWszRm1kMnVKVUZadUhGVXQ4TkVkUXFGY0N4T25oZ29tMA?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-21",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
    "title": "Superfans app OpenWav to close as startup pivots to AI agents",
    "link": "https://musically.com/2026/12/17/superfans-app-openwav-to-close-as-startup-pivots-to-ai-agents/",
    "source": "Music Ally",
@@ -54,6 +46,14 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT0R4NGRVWTlZX1M5d1UzUmNHUE4zVFpTaUxRRzRYbVprRG9veGRJY0toRi1PWUozX1ZyRWE4b1JzSUZieDNNLWpXWnlObU15VVBUcWpBU2hNWmo5NThJSHFVRFNac3g0S1hjVk1hd3REMUtpSHh2blFXNDVIREJUS3U4NG5neFNydjE5V3llMGpaNFhaYmlFMzVpc2Y3dlRzaEs4NXdqNTNfeGY3UHZoV3IyZFVyczFDcGxRajR0dnBJbzRlZWtZ?oc=5",
    "source": "MusicRadar",
    "date": "2026-12-17",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
+   "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-15",
    "kind": "PRODUCT",
    "release": false
   },
@@ -106,19 +106,19 @@
    "release": false
   },
   {
-   "title": "Another Strike Against Slop: Deezer Activates a Highly Requested AI Music Filter",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2gxZFhyTGpwNVY5UC1qbXU2MzFzSHd6WnlMWmZ3bFV3c0xSLUVxcFplNEZ4NXBRanlOR240bHdlVHl1VGYwSjlKbmM3bHVkeFpjQ1FDVjJ6ZlBHMzkwX1Y0ai05OFZDWDRLRWtvcDNpRkZVOE1URkl2bkRqOXdtS05QYw?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-22",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
    "title": "As AI songs get better, it\u2019s harder to tell what\u2019s real and what\u2019s not",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREFGX0NPd1A0NkE4ZC02dFlqcWNTbm9VWTM2NERGNXc5aWVhV0YzQ2UzTXVQM3dwZGg4M0lFaUVvTkNlMWZ2RGh5NjN0TlpZZm9tRXcwak9VWUM3Y0FyeHdYNHRqbTNERHdjdlpwUUEta3lzbEpDNGtTSHV4U3RXT3ZsMzlKQmhyalhQRTRLcEZ6WFpTOGRnbzRLSFBLVUF4VUJ0TEFDYloyLUNCSWJXaA?oc=5",
    "source": "NPR",
    "date": "2026-12-22",
    "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Another Strike Against Slop: Deezer Activates a Highly Requested AI Music Filter",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2gxZFhyTGpwNVY5UC1qbXU2MzFzSHd6WnlMWmZ3bFV3c0xSLUVxcFplNEZ4NXBRanlOR240bHdlVHl1VGYwSjlKbmM3bHVkeFpjQ1FDVjJ6ZlBHMzkwX1Y0ai05OFZDWDRLRWtvcDNpRkZVOE1URkl2bkRqOXdtS05QYw?oc=5",
+   "source": "Digital Music News",
+   "date": "2026-12-22",
+   "kind": "PROBLEM",
    "release": false
   },
   {
@@ -212,14 +212,6 @@
    "release": true
   },
   {
-   "title": "Suno Releases Studio Version 2.1 with Three New Features: Vocal Tune, Actions, and Video Tracks",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY3Nudkprd0lwR0ZxQnlQSjFrQkVRc0wyUUpBTlJ3XzZycXowSTdJemM5VXBPRlRqdDY1UUJEb1dUbmxoR0tnSFI1cWJJV3JhX2V3eEpOcUFyVnltQ21pb1EwNWszRm1kMnVKVUZadUhGVXQ4TkVkUXFGY0N4T25oZ29tMA?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-21",
-   "kind": "PRODUCT",
-   "release": true
-  },
-  {
    "title": "Suno rolls out v6.1 AI music models after users complain of \u2018muffled audio\u2019",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5",
    "source": "Music Business Worldwide",
@@ -271,12 +263,12 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 4,
-  "Google News %22AI+music%22": 47,
+  "Google News %22AI+music%22": 48,
   "Google News Suno+OR+Udio": 31,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 26,
-  "Google News %22AI%22+music+producer+plugin": 2,
+  "Google News %22AI%22+music+producer+plugin": 3,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
-  "Google News %22AI%22+stem+separation": 2,
+  "Google News %22AI%22+stem+separation": 3,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
