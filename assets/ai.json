@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:22Z",
+ "updated": "2026-12-26T12:23Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -114,14 +114,6 @@
    "release": false
   },
   {
-   "title": "Another Strike Against Slop: Deezer Activates a Highly Requested AI Music Filter",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2gxZFhyTGpwNVY5UC1qbXU2MzFzSHd6WnlMWmZ3bFV3c0xSLUVxcFplNEZ4NXBRanlOR240bHdlVHl1VGYwSjlKbmM3bHVkeFpjQ1FDVjJ6ZlBHMzkwX1Y0ai05OFZDWDRLRWtvcDNpRkZVOE1URkl2bkRqOXdtS05QYw?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-22",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
    "title": "Gospel Singer Sheena Taylor Claims God Told Her to Make Music With AI",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTQxMm9tVUxWejBmSm1VNjFMTHBEaWdyczRJME43UGcxXzVVcUp4ZHh0cGNjeFJrdU1DM0M0V1N4NmFVSElFblhTM0JfQkx2OS1hRGhPbUxfNWdqSXZDcXEyRkFpLV9zcFIxb2JRRHF0azFxclhDc1RxUDk1aVAxYUwwM3Bac0Vo?oc=5",
    "source": "Complex",
@@ -188,6 +180,14 @@
   {
    "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXV3cWVpMEk4cGVvbzlVc2hEZEpQTXB5NWZycExuVmt0czdxd1JWZkhCd19lNy1JcFZoM2xoWE96aTNHSTJFd2o2UG9TUmZtMmY0aEp3OXpkVWItdGZmeTVlN2NxMktYTnNLYzFvaExJZ1M5RC04azladw?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "How Teenagers Think About Music & Where They Stand on AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmJFOW14SjlkaDNTNDFPUjRhQUYxVk5yWTRrT0xtallGLW5OcVZmN00ya1FCdWhTcEs0YmVnTm9BZ0pveXYwcG1Qd2xpbVhEYkJ6UkM1TGE3UEItWS1Oa0FYaDY2em1zT05PLVJ4WUhIdWo0U1hzUnlmY2tnSmxyM1NpRmtLWU5HRVEweUpDWExTUQ?oc=5",
    "source": "Billboard",
    "date": "2026-12-16",
    "kind": "NEWS",
@@ -263,7 +263,7 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 46,
+  "Google News %22AI+music%22": 45,
   "Google News Suno+OR+Udio": 33,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 23,
   "Google News %22AI%22+music+producer+plugin": 2,
