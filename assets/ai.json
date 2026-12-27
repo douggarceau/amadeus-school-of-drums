@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:39Z",
+ "updated": "2026-12-27T04:22Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -46,6 +46,14 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT0R4NGRVWTlZX1M5d1UzUmNHUE4zVFpTaUxRRzRYbVprRG9veGRJY0toRi1PWUozX1ZyRWE4b1JzSUZieDNNLWpXWnlObU15VVBUcWpBU2hNWmo5NThJSHFVRFNac3g0S1hjVk1hd3REMUtpSHh2blFXNDVIREJUS3U4NG5neFNydjE5V3llMGpaNFhaYmlFMzVpc2Y3dlRzaEs4NXdqNTNfeGY3UHZoV3IyZFVyczFDcGxRajR0dnBJbzRlZWtZ?oc=5",
    "source": "MusicRadar",
    "date": "2026-12-17",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
+   "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-15",
    "kind": "PRODUCT",
    "release": false
   },
@@ -184,14 +192,6 @@
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "How Teenagers Think About Music & Where They Stand on AI",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmJFOW14SjlkaDNTNDFPUjRhQUYxVk5yWTRrT0xtallGLW5OcVZmN00ya1FCdWhTcEs0YmVnTm9BZ0pveXYwcG1Qd2xpbVhEYkJ6UkM1TGE3UEItWS1Oa0FYaDY2em1zT05PLVJ4WUhIdWo0U1hzUnlmY2tnSmxyM1NpRmtLWU5HRVEweUpDWExTUQ?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-16",
-   "kind": "NEWS",
-   "release": false
   }
  ],
  "releases": [
@@ -264,9 +264,9 @@
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
   "Google News %22AI+music%22": 46,
-  "Google News Suno+OR+Udio": 34,
+  "Google News Suno+OR+Udio": 33,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 22,
-  "Google News %22AI%22+music+producer+plugin": 2,
+  "Google News %22AI%22+music+producer+plugin": 3,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
   "Google News %22AI%22+stem+separation": 2,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
