@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:22Z",
+ "updated": "2026-12-28T20:21Z",
  "sources": [
   "Modern Drummer (8)",
   "Drumming News Network (8)",
@@ -15,7 +15,7 @@
   "MusicRadar (8)"
  ],
  "errors": {
-  "Beat It": "HTTP Error 403: Forbidden",
+  "Beat It": "HTTP Error 502: Bad Gateway",
   "The Drum Ninja": "mismatched tag: line 93, column 2"
  },
  "raw_count": 51,
