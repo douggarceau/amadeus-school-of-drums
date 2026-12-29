@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:26Z",
+ "updated": "2026-12-29T16:23Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -130,14 +130,6 @@
    "release": false
   },
   {
-   "title": "Another Strike Against Slop: Deezer Activates a Highly Requested AI Music Filter",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2gxZFhyTGpwNVY5UC1qbXU2MzFzSHd6WnlMWmZ3bFV3c0xSLUVxcFplNEZ4NXBRanlOR240bHdlVHl1VGYwSjlKbmM3bHVkeFpjQ1FDVjJ6ZlBHMzkwX1Y0ai05OFZDWDRLRWtvcDNpRkZVOE1URkl2bkRqOXdtS05QYw?oc=5",
-   "source": "Digital Music News",
-   "date": "2026-12-22",
-   "kind": "PROBLEM",
-   "release": false
-  },
-  {
    "title": "Gospel Singer Sheena Taylor Claims God Told Her to Make Music With AI",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTQxMm9tVUxWejBmSm1VNjFMTHBEaWdyczRJME43UGcxXzVVcUp4ZHh0cGNjeFJrdU1DM0M0V1N4NmFVSElFblhTM0JfQkx2OS1hRGhPbUxfNWdqSXZDcXEyRkFpLV9zcFIxb2JRRHF0azFxclhDc1RxUDk1aVAxYUwwM3Bac0Vo?oc=5",
    "source": "Complex",
@@ -192,6 +184,14 @@
    "date": "2026-12-16",
    "kind": "NEWS",
    "release": true
+  },
+  {
+   "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyWXV3cWVpMEk4cGVvbzlVc2hEZEpQTXB5NWZycExuVmt0czdxd1JWZkhCd19lNy1JcFZoM2xoWE96aTNHSTJFd2o2UG9TUmZtMmY0aEp3OXpkVWItdGZmeTVlN2NxMktYTnNLYzFvaExJZ1M5RC04azladw?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-16",
+   "kind": "NEWS",
+   "release": false
   }
  ],
  "releases": [
@@ -249,7 +249,7 @@
   "Music Business Worldwide www.musicbusinessworldwide.com": 1,
   "Digital Music News www.digitalmusicnews.com/feed/": "error: not well-formed (invalid token): line 1, column 119",
   "CDM cdm.link": 0,
-  "Gearnews www.gearnews.com": 0,
+  "Gearnews www.gearnews.com/feed/": "error: HTTP Error 502: Bad Gateway",
   "MusicTech musictech.com": 0,
   "Rekkerd rekkerd.org": 0,
   "Music Ally musically.com": 4,
@@ -263,9 +263,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 51,
-  "Google News Suno+OR+Udio": 35,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 25,
+  "Google News %22AI+music%22": 50,
+  "Google News Suno+OR+Udio": 34,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
   "Google News %22AI%22+music+producer+plugin": 3,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 2,
