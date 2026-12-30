@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:26Z",
+ "updated": "2026-12-30T16:21Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -88,6 +88,14 @@
    "date": "2026-12-30",
    "kind": "PROBLEM",
    "release": true
+  },
+  {
+   "title": "Dolly Parton, AI, Live Nation and the Music Stories That Defined 2026",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTFpURi03M1A0Tlg4eTN0WFVnYnhpSk1ER3JNdGJaZnItVk10NWtEYk5wdmhhOEdxNE5ZME1JN2FMRDBDUFE0SlEyQ1BrRm03S045clF3RVdVSFVCbWE1cm5hNjZqeGVSU1F2a2pqRFZ2ei1XV2c?oc=5",
+   "source": "The Hollywood Reporter",
+   "date": "2026-12-30",
+   "kind": "NEWS",
+   "release": false
   },
   {
    "title": "Wise Music v. Suno Quickly Proceeds -- Judge Assigned, Dates Set",
@@ -184,14 +192,6 @@
    "date": "2026-12-17",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdzJTUE56MWZiMThMclBJTm52UjRMTnV6eDZzNU40blRpS254eGY0TTRIMUVlalhiODM1X3F1RFV4NVR0OGNnUWxsZjgzV29PbWdkSTRfVmdOc2NKN3VqWFFxUjJKWm9KbEFubWtqcXdlX2pndjNyZFA5MnkxaTBkNlF4M3I0Mk9EZUZJaXhDTGFSZjdRb2NTNHRRbk9tLVJMUUREekU3ZnhiVUg3ay1IVDhQSFJLaWdaWE45Z0hLeFZnTThCd0ZYNEczR19KRUkzSC1Ea0VSUWN5REZaSDJDSnkwRWRHN01Hclh3YXFNbVBmOUR6bk5FV0w1UmVCZTY4OGx4NGxn?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-17",
-   "kind": "PROBLEM",
-   "release": false
   }
  ],
  "releases": [
@@ -263,9 +263,9 @@
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 2,
   "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 47,
-  "Google News Suno+OR+Udio": 33,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 25,
+  "Google News %22AI+music%22": 48,
+  "Google News Suno+OR+Udio": 32,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
   "Google News %22AI%22+music+producer+plugin": 4,
   "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 3,
