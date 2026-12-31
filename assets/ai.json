@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:23Z",
+ "updated": "2026-12-31T08:24Z",
  "items": [
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
@@ -16,14 +16,6 @@
    "date": "2026-12-21",
    "kind": "DRUMS",
    "release": true
-  },
-  {
-   "title": "\u201cEverything starts from the drums\u201d: How Arthur Hnatek turns live drum jams into leftfield techno using Ableton Live, hardware samplers and self-trained AI",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbEJPRWwzSVZGWVltVTA4bzUzZUowOFFrQVhaWHRnVURPWnVPOE1aQjN3RnRlMkkyYm1kdWc5TDhGRU1LMkJSQ0RhSjVIUEZXRHZzR0I0NGJpalVCX2VZcndPWHRoeHVBMlJxTXlKRU55dk1MQi1NQ3BiRVoyTW5DanVuVF92TnlBRHJWWHZZMnJTOGhwa0pGTnpFVTYxS3dsOFdmMFVUb202dUE0QXc0cjFTdG1YcEczZWh4WEM4Mmx2dWViZDZ4ZTZSRVZoZTZsSFJWQ3dHM3AtQXlWX1NsTEExYTJTWVZmV0Z4THh0T1o3QjRKSElkNDJsNy1MS2tyU0s1dXVNaUFDY2NvR3E5MA?oc=5",
-   "source": "MusicRadar",
-   "date": "2026-12-01",
-   "kind": "DRUMS",
-   "release": false
   },
   {
    "title": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
@@ -146,14 +138,6 @@
    "release": false
   },
   {
-   "title": "As AI songs get better, it\u2019s harder to tell what\u2019s real and what\u2019s not",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREFGX0NPd1A0NkE4ZC02dFlqcWNTbm9VWTM2NERGNXc5aWVhV0YzQ2UzTXVQM3dwZGg4M0lFaUVvTkNlMWZ2RGh5NjN0TlpZZm9tRXcwak9VWUM3Y0FyeHdYNHRqbTNERHdjdlpwUUEta3lzbEpDNGtTSHV4U3RXT3ZsMzlKQmhyalhQRTRLcEZ6WFpTOGRnbzRLSFBLVUF4VUJ0TEFDYloyLUNCSWJXaA?oc=5",
-   "source": "NPR",
-   "date": "2026-12-22",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "\u2018AI has no heart\u2019: Bernie Taupin on the future of music",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3F0TXl4OHpWRk00dHl6UnRnM2xxenRBRGs2T1VxZ1lQV3FlTmRaSzFNc00wc2RTa2JaYzR0R20yRURnZnZzSEhUcGxuZ0hrVDJrWXNhck1FQTgzRUgtTm1lellrdFJOVVo1TEU1bHBvOWZ6SUpyT0xyWjQ4Nksza3Y5TGxiN3dPRHNWZEN0b21EQnFqTzNRSjFucw?oc=5",
    "source": "CNN",
@@ -191,6 +175,22 @@
    "source": "Music Ally",
    "date": "2026-12-17",
    "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "One of Germany\u2019s Christmas markets is playing AI music to skirt licensing fees this year",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORElJR0xsbndFUm10UnBkWlRjNzR4MzBUTTFpM1NtWjNaaUpUN3ZkVHd3eWdGVVhYdk1hTnlzLVBjVUd6T0lqZXZJb0FwTDZvMS1qSnkwbXFtTENXMU1VQi1uZUd4NXNIT2g4b0s3R3dsRjdLeWRWaWdidDllMldOaWh6Ni15aWhRY3lTcVh0cw?oc=5",
+   "source": "AP News",
+   "date": "2026-12-17",
+   "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdzJTUE56MWZiMThMclBJTm52UjRMTnV6eDZzNU40blRpS254eGY0TTRIMUVlalhiODM1X3F1RFV4NVR0OGNnUWxsZjgzV29PbWdkSTRfVmdOc2NKN3VqWFFxUjJKWm9KbEFubWtqcXdlX2pndjNyZFA5MnkxaTBkNlF4M3I0Mk9EZUZJaXhDTGFSZjdRb2NTNHRRbk9tLVJMUUREekU3ZnhiVUg3ay1IVDhQSFJLaWdaWE45Z0hLeFZnTThCd0ZYNEczR19KRUkzSC1Ea0VSUWN5REZaSDJDSnkwRWRHN01Hclh3YXFNbVBmOUR6bk5FV0w1UmVCZTY4OGx4NGxn?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-17",
+   "kind": "PROBLEM",
    "release": false
   }
  ],
@@ -247,7 +247,7 @@
  "log": {
   "MusicRadar www.musicradar.com": 0,
   "Music Business Worldwide www.musicbusinessworldwide.com": 1,
-  "Digital Music News www.digitalmusicnews.com/feed/": "error: HTTP Error 520: <none>",
+  "Digital Music News www.digitalmusicnews.com/feed/": "error: not well-formed (invalid token): line 1, column 119",
   "CDM cdm.link": 0,
   "Gearnews www.gearnews.com": 0,
   "MusicTech musictech.com": 0,
@@ -261,15 +261,15 @@
   "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 1,
   "Ars Technica feeds.arstechnica.com": 0,
-  "Google News %22AI%22+drums": 2,
-  "Google News %22AI%22+drummer": 3,
-  "Google News %22AI+music%22": 50,
-  "Google News Suno+OR+Udio": 32,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 25,
+  "Google News %22AI%22+drums": 1,
+  "Google News %22AI%22+drummer": 2,
+  "Google News %22AI+music%22": 48,
+  "Google News Suno+OR+Udio": 30,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 26,
   "Google News %22AI%22+music+producer+plugin": 4,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
-  "Google News %22AI%22+stem+separation": 2,
-  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 1,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
+  "Google News %22AI%22+stem+separation": 3,
+  "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 0,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
  }
 }
