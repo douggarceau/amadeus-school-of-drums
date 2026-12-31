@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T12:25Z",
+ "updated": "2026-12-31T16:22Z",
  "items": [
+  {
+   "title": "DJ Jazzy Jeff: AI music is no different from the drum machine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nV2QzcVd3dG5JYldRVV91Zk50N09qTUNfTEpTTnc1aVJEZmg3b3JSN1ZFVGoySVRaNnpOZWprSV8yUjgtWTBpVk84dFNtUjNQWl9QcFptUnVuaVRwRWV2YnF6djlvTFVveXNLVDJuNEdZTXpiZEN5TEJmSQ?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-31",
+   "kind": "DRUMS",
+   "release": false
+  },
   {
    "title": "Premier League predictions: Chris Sutton v Everything Everything drummer Michael Spearman & AI",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNkNRdEc3Q1FNOGphNmNkTkZGb0FQZW9yVGhSOHJwM0FGZVJkajlBVG5admdBdE5VUlN5SmlQQjlOcmFZWm1Mak1rdElramF1T1MyWEFJbGVkeF9rcmlRd3QyUU1HbjFY?oc=5",
@@ -50,28 +58,20 @@
    "release": false
   },
   {
-   "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUY2YUxvZ3NCMEFsdWhwb3pIMTBNMFo2amNZeG9QZHVleE1EeHRoOXBjNy1XMWtEeTh1aDd0NEhBdnhNQ25CQ2ZuS2t6UTdkWlhLdDhzaHFRdDQwWFRzYVZ6eV8yTkpRR1lIczR3aHZPcEJPdWQzcHMyS1R4YnpIclp6d2lnRzROM2hseHdXS0p3QQ?oc=5",
-   "source": "Billboard",
-   "date": "2026-12-11",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
-   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
-   "source": "Mixmag Asia",
-   "date": "2026-12-04",
-   "kind": "PRODUCT",
-   "release": false
-  },
-  {
    "title": "Suno Launches AI Remixing for Holiday Music",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2IyUUltWUhrZ3plTUtrRkZTdzRLLTRYcTRjOG9VR3pLbjBNdnFqYVBzVFVndzZxT19jUng3ak1oczRaYVlPS1g2a3IwZFZjb3JmYUZsYmRkclBEdmM1b3RLUDhQSF9Ca1hxc2JMeHpkWkFGTHBaZEptUmhJcE1LbQ?oc=5",
    "source": "Billboard",
    "date": "2026-12-02",
    "kind": "PRODUCT",
    "release": true
+  },
+  {
+   "title": "The Issues That Will Define the Canadian Music Industry in 2027: AI, Funding, Tensions with the U.S. & More",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTzRXSUNBNGd3emVzd1lYVENiZVdqZjVOdTBRVzFjMFljM00tMklxelZKQjg4SHU3ZFYxOEJ3OHFMeS1ncERXN1NVVHpTMXpMcmZLQWN3ZUxER2k5Z2VBeWJmNnVlSDZBdFhwQUp2QlpVQ2FmRFE?oc=5",
+   "source": "Billboard",
+   "date": "2026-12-31",
+   "kind": "NEWS",
+   "release": false
   },
   {
    "title": "bbno$ Launches Petition to Regulate and Filter AI Music on Streaming Services",
@@ -130,14 +130,6 @@
    "release": false
   },
   {
-   "title": "Music professor shares tips on detecting AI songs",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdXEtLTVobWJGdl9uTlhSM2JsS1BuRkRwSksyTHhqT3pwYUtPZXpmakFxZVhENGtrc05xZ1FiNHd5WXQzY1Z5bjY5czI2X2o2bzZwLVBuQ2ItbElyWS1MS05vZmtSSWM5MUJFT041d2JWb0tUUnFkZFdrWklEZXptMEVSbFJGUQ?oc=5",
-   "source": "Mixmag Asia",
-   "date": "2026-12-24",
-   "kind": "NEWS",
-   "release": false
-  },
-  {
    "title": "Who Decides What A.I. Music Is?",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpDWU9pMWc4eFVpQ2hTeGxjN05RaV9VLWJRSmd4NktkRmJGNnZRYWhXSVdGUG5oZGJueEo1Wk5sMzlnTDd6UjBuaHBGVGdLOGNmUEVyWjdsZ0VLbGJWcUUyRGZtaEVNTm5xTjlubFBhWjJVdTl2bzdfZHdIMnlxNFBWQ2g?oc=5",
    "source": "The New York Times",
@@ -191,6 +183,14 @@
    "source": "AP News",
    "date": "2026-12-17",
    "kind": "NEWS",
+   "release": false
+  },
+  {
+   "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdzJTUE56MWZiMThMclBJTm52UjRMTnV6eDZzNU40blRpS254eGY0TTRIMUVlalhiODM1X3F1RFV4NVR0OGNnUWxsZjgzV29PbWdkSTRfVmdOc2NKN3VqWFFxUjJKWm9KbEFubWtqcXdlX2pndjNyZFA5MnkxaTBkNlF4M3I0Mk9EZUZJaXhDTGFSZjdRb2NTNHRRbk9tLVJMUUREekU3ZnhiVUg3ay1IVDhQSFJLaWdaWE45Z0hLeFZnTThCd0ZYNEczR19KRUkzSC1Ea0VSUWN5REZaSDJDSnkwRWRHN01Hclh3YXFNbVBmOUR6bk5FV0w1UmVCZTY4OGx4NGxn?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-12-17",
+   "kind": "PROBLEM",
    "release": false
   }
  ],
@@ -265,9 +265,9 @@
   "Google News %22AI%22+drummer": 2,
   "Google News %22AI+music%22": 49,
   "Google News Suno+OR+Udio": 30,
-  "Google News %22AI%22+music+lawsuit+OR+copyright": 26,
-  "Google News %22AI%22+music+producer+plugin": 4,
-  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 1,
+  "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
+  "Google News %22AI%22+music+producer+plugin": 3,
+  "Google News %22AI%22+drum+plugin+OR+%22drum+machine%22": 2,
   "Google News %22AI%22+stem+separation": 3,
   "Google News %22AI%22+DAW+OR+%22Logic+Pro%22+OR+Ableton+OR+%22FL+Studio%22": 0,
   "Google News %22AI%22+MIDI+generator+OR+%22session+drummer%22": 0
