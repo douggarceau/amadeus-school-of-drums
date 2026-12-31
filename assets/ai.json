@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:22Z",
+ "updated": "2026-12-31T20:22Z",
  "items": [
   {
    "title": "DJ Jazzy Jeff: AI music is no different from the drum machine",
@@ -54,6 +54,14 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQnk2Z2Mwdk9NOGdhNHJtV3VZRTU1TkplazZydC0xaWstX2ZvRk9sbWM4R1lBUzV2cmxEQ1NINlU3dEJoWXowdXJLclNFZFdlcUpONjRoV3dQRDlGOTVIN3hNOURRblJHQXJKMngwZ0I?oc=5",
    "source": "Billboard",
    "date": "2026-12-15",
+   "kind": "PRODUCT",
+   "release": false
+  },
+  {
+   "title": "Musicians\u2019 Union warns of AI risks to performers in online toolkit",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUZJbjUwU0VranhSS3VRTHpEYm5kVjRuejlRVnNFUTZZZTVPVDR0a2dSUDNTNE1DdkpULVBqU0d6T2l1QVE0Y3VyZ3VhRENnSERJdHRBcDF2TXdNZEhxcWxybndqZ1UyVjJWN3phaXVGOHdfNUExU1lOVG1qS242clNaNGhuTXFVQks0dWlB?oc=5",
+   "source": "Mixmag Asia",
+   "date": "2026-12-04",
    "kind": "PRODUCT",
    "release": false
   },
@@ -184,14 +192,6 @@
    "date": "2026-12-17",
    "kind": "NEWS",
    "release": false
-  },
-  {
-   "title": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdzJTUE56MWZiMThMclBJTm52UjRMTnV6eDZzNU40blRpS254eGY0TTRIMUVlalhiODM1X3F1RFV4NVR0OGNnUWxsZjgzV29PbWdkSTRfVmdOc2NKN3VqWFFxUjJKWm9KbEFubWtqcXdlX2pndjNyZFA5MnkxaTBkNlF4M3I0Mk9EZUZJaXhDTGFSZjdRb2NTNHRRbk9tLVJMUUREekU3ZnhiVUg3ay1IVDhQSFJLaWdaWE45Z0hLeFZnTThCd0ZYNEczR19KRUkzSC1Ea0VSUWN5REZaSDJDSnkwRWRHN01Hclh3YXFNbVBmOUR6bk5FV0w1UmVCZTY4OGx4NGxn?oc=5",
-   "source": "Music Business Worldwide",
-   "date": "2026-12-17",
-   "kind": "PROBLEM",
-   "release": false
   }
  ],
  "releases": [
@@ -257,7 +257,7 @@
   "Attack Magazine www.attackmagazine.com": 0,
   "Billboard www.billboard.com": 0,
   "Modern Drummer www.moderndrummer.com": 0,
-  "Drumming News Network drummingnewsnetwork.com": 0,
+  "Drumming News Network drummingnewsnetwork.com/feed/": "error: The read operation timed out",
   "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 1,
   "Ars Technica feeds.arstechnica.com": 0,

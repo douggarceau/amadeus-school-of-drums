@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-31T16:22Z",
+ "updated": "2026-12-31T20:21Z",
  "sources": [
   "Modern Drummer (8)",
-  "Drumming News Network (8)",
   "Drummer's Review (8)",
   "Drumeo (8)",
   "Sick Drummer Magazine (8)",
@@ -16,16 +15,11 @@
   "MusicRadar (8)"
  ],
  "errors": {
+  "Drumming News Network": "The read operation timed out",
   "Beat It": "HTTP Error 502: Bad Gateway"
  },
- "raw_count": 59,
+ "raw_count": 51,
  "items": [
-  {
-   "title": "Stryper\u2019s Robert Sweet Offers Autographed Yamaha Tour Drum Set for Sale \u2013 Donn\u2019s Drum Vault",
-   "link": "https://www.drummingnewsnetwork.com/strypers-robert-sweet-offers-autographed-yamaha-tour-drum-set-for-sale-donns-drum-vault/",
-   "source": "Drumming News Network",
-   "date": "2026-12-30"
-  },
   {
    "title": "Don\u2019t Speak Drum Transcription",
    "link": "https://thedrumninja.com/dont-speak-drum-transcription/",
@@ -33,52 +27,10 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Keith Keough Launches Keough Drum Co., Bringing His Passion for Drumming to a New Venture",
-   "link": "https://www.drummingnewsnetwork.com/keith-keough-launches-keough-drum-co-bringing-his-passion-for-drumming-to-a-new-venture/",
-   "source": "Drumming News Network",
-   "date": "2026-12-28"
-  },
-  {
    "title": "Gretsch Catalina Evo Electronic Drum Kit Review",
    "link": "https://drummersreview.com/news/gretsch-catalina-evo-electronic-drum-kit-review/",
    "source": "Drummer's Review",
    "date": "2026-12-28"
-  },
-  {
-   "title": "Auden Musical Instrument Company acquires the Historic British Drum Brand Natal Drums",
-   "link": "https://www.drummingnewsnetwork.com/auden-musical-instrument-company-acquires-the-historic-british-drum-brand-natal-drums/",
-   "source": "Drumming News Network",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Canopus Unveils \u201cThe Maple\u201d 50th Anniversary Edition",
-   "link": "https://www.drummingnewsnetwork.com/canopus-unveils-the-maple-50th-anniversary-edition/",
-   "source": "Drumming News Network",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "The Story Behind John Bonham\u2019s Legendary \u201cMoby Dick\u201d Drum Solo",
-   "link": "https://www.drummingnewsnetwork.com/the-story-behind-john-bonhams-legendary-moby-dick-drum-solo/",
-   "source": "Drumming News Network",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Drummer Kayvon Gordon Explores Rhythm, Improvisation and Musical Identity",
-   "link": "https://www.drummingnewsnetwork.com/drummer-kayvon-gordon-explores-rhythm-improvisation-and-musical-identity/",
-   "source": "Drumming News Network",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "From Cleveland Churches to Viral Fame: The Drumming Journey of Tha Cover Girl",
-   "link": "https://www.drummingnewsnetwork.com/from-cleveland-churches-to-viral-fame-the-drumming-journey-of-tha-cover-girl/",
-   "source": "Drumming News Network",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Kenny Aronoff Discusses Joey Kramer\u2019s Limited Return to Aerosmith",
-   "link": "https://www.drummingnewsnetwork.com/kenny-aronoff-discusses-joey-kramers-limited-return-to-aerosmith/",
-   "source": "Drumming News Network",
-   "date": "2026-12-22"
   },
   {
    "title": "Protected: Sick Drummer Magazine \u2013 Favorite Drumming Albums of 2026",
@@ -259,6 +211,54 @@
    "link": "https://thedrumninja.com/efnote-pro-501-review/",
    "source": "The Drum Ninja",
    "date": "2026-10-30"
+  },
+  {
+   "title": "By the Way Drum Transcription",
+   "link": "https://thedrumninja.com/by-the-way-drum-transcription/",
+   "source": "The Drum Ninja",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Roland Updates the Popular TD-07 Series V-Drums Lineup",
+   "link": "https://theukdrumshow.com/product-news/roland-updates-the-popular-td-07-series-v-drums-lineup/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-16"
+  },
+  {
+   "title": "The 6 Best Room Mics for Drums (2026)",
+   "link": "https://www.electronicdrumadvisor.com/best-room-mics-for-drums/",
+   "source": "Electronic Drum Advisor",
+   "date": "2026-10-15"
+  },
+  {
+   "title": "Medeli to make debut at The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/medeli-to-make-debut-at-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "150 Only: Drumeo \u00d7 SABIAN Bundle Lands at The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/150-only-drumeo-x-sabian-bundle-lands-at-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-07"
+  },
+  {
+   "title": "SWISS DRUM WORLD IS COMING TO THE UK DRUM SHOW 2026!",
+   "link": "https://theukdrumshow.com/show-news/swiss-drum-world-is-coming-to-the-uk-drum-show-2026/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "CJ HOKDAL: From \u201cThat Swedish Drummer\u201d to The UK Drum Show",
+   "link": "https://theukdrumshow.com/show-news/cj-hokdal-from-that-swedish-drummer-to-the-uk-drum-show/",
+   "source": "The UK Drum Show",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "Ohana Festival",
+   "link": "https://www.moderndrummer.com/2026/10/ohana-festival/",
+   "source": "Modern Drummer",
+   "date": "2026-10-02"
   }
  ]
 }
