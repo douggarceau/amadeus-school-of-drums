@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:22Z",
+ "updated": "2027-01-01T00:42Z",
  "items": [
   {
    "title": "DJ Jazzy Jeff: AI music is no different from the drum machine",
@@ -257,12 +257,12 @@
   "Attack Magazine www.attackmagazine.com": 0,
   "Billboard www.billboard.com": 0,
   "Modern Drummer www.moderndrummer.com": 0,
-  "Drumming News Network drummingnewsnetwork.com/feed/": "error: The read operation timed out",
+  "Drumming News Network drummingnewsnetwork.com": 0,
   "The Verge www.theverge.com": 0,
   "TechCrunch techcrunch.com": 1,
   "Ars Technica feeds.arstechnica.com": 0,
   "Google News %22AI%22+drums": 1,
-  "Google News %22AI%22+drummer": 2,
+  "Google News %22AI%22+drummer": 1,
   "Google News %22AI+music%22": 49,
   "Google News Suno+OR+Udio": 30,
   "Google News %22AI%22+music+lawsuit+OR+copyright": 24,
